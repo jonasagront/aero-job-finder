@@ -1243,13 +1243,13 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 6,
+  "fails": 7,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
   "error": "HTTP 404",
   "fail_since": "2026-11-26",
-  "next_try": "2026-12-06"
+  "next_try": "2026-12-12"
  },
  "greenhouse:defenseunicorns": {
   "kind": "greenhouse",
@@ -4698,14 +4698,11 @@
   "site": "external_career_page",
   "name": "ABB",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-09",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:aero.wd5.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -4713,13 +4710,10 @@
   "site": "external",
   "name": "The Aerospace Corporation",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:ag.wd3.myworkdayjobs.com/airbus": {
   "kind": "workday",
@@ -4727,13 +4721,10 @@
   "site": "Airbus",
   "name": "Airbus",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:airproducts.wd5.myworkdayjobs.com/ap0001": {
   "kind": "workday",
@@ -4741,18 +4732,15 @@
   "site": "AP0001",
   "name": "Air Products",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Summer Intern/Co-op-Mechanical Engineering (2027))",
   "engineering": true,
   "last_seen": "2026-08-27",
   "label": "Air Products",
   "tried": "2026-11-23",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-23",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-23"
  },
  "workday:allegion.wd5.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -4760,14 +4748,11 @@
   "site": "careers",
   "name": "Allegion",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-02",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:allegion.wd5.myworkdayjobs.com/earlytalent_careers": {
   "kind": "workday",
@@ -4775,17 +4760,14 @@
   "site": "EarlyTalent_Careers",
   "name": "Allegion",
   "first_seen": "2026-11-22",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Engineering Intern - Product Lifecycle Engineering)",
   "engineering": true,
   "last_seen": "2026-09-11",
-  "last_ok": "2026-11-27",
+  "last_ok": "2026-11-28",
   "validated": "2026-11-22",
-  "label": "Allegion (EarlyTalent_Careers)",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "label": "Allegion (EarlyTalent_Careers)"
  },
  "workday:alliance.wd3.myworkdayjobs.com/nissanjobs": {
   "kind": "workday",
@@ -4793,14 +4775,11 @@
   "site": "nissanjobs",
   "name": "Nissan",
   "first_seen": "2026-11-14",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-19",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:amainc.wd12.myworkdayjobs.com/ama_careers": {
   "kind": "workday",
@@ -4819,14 +4798,11 @@
   "site": "External",
   "name": "Applied Materials",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:ambarella.wd108.myworkdayjobs.com/ambarella": {
   "kind": "workday",
@@ -4847,18 +4823,15 @@
   "site": "amcor_external_career_site",
   "name": "Amcor",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Product Development Engineer Intern)",
   "engineering": true,
   "last_seen": "2026-10-20",
   "label": "Amcor",
   "tried": "2026-11-23",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-23",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-23"
  },
  "workday:analogdevices.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -4866,15 +4839,12 @@
   "site": "External",
   "name": "Analog Devices",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-23",
-  "state": "repair",
+  "state": "active",
   "label": "Analog Devices",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:aptiv.wd5.myworkdayjobs.com/aptiv_careers": {
   "kind": "workday",
@@ -4882,16 +4852,13 @@
   "site": "APTIV_CAREERS",
   "name": "Aptiv",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern - Tooling)",
   "engineering": true,
   "last_seen": "2026-10-08",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-20",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-20"
  },
  "workday:asml.wd3.myworkdayjobs.com/asmlext1": {
   "kind": "workday",
@@ -4899,15 +4866,12 @@
   "site": "asmlext1",
   "name": "ASML",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-25",
-  "state": "repair",
+  "state": "active",
   "label": "ASML",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:austalusa.wd1.myworkdayjobs.com/austal": {
   "kind": "workday",
@@ -4915,16 +4879,13 @@
   "site": "austal",
   "name": "Austal USA",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-10-27",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-20",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-20"
  },
  "workday:avav.wd1.myworkdayjobs.com/avav": {
   "kind": "workday",
@@ -4932,13 +4893,10 @@
   "site": "avav",
   "name": "AeroVironment",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:axiomspace.wd5.myworkdayjobs.com/external_career_site": {
   "kind": "workday",
@@ -4946,13 +4904,10 @@
   "site": "External_Career_Site",
   "name": "Axiom Space",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-25",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:badgermeter.wd5.myworkdayjobs.com/us_careersite": {
   "kind": "workday",
@@ -4960,18 +4915,15 @@
   "site": "US_CareerSite",
   "name": "Badger Meter",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering NPD Intern)",
   "engineering": true,
   "last_seen": "2026-10-06",
   "label": "Badger Meter",
   "tried": "2026-11-23",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-23",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-23"
  },
  "workday:bah.wd1.myworkdayjobs.com/bah_jobs": {
   "kind": "workday",
@@ -4979,13 +4931,10 @@
   "site": "BAH_Jobs",
   "name": "Booz Allen Hamilton",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-06",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:barr.wd1.myworkdayjobs.com/barrcareers": {
   "kind": "workday",
@@ -4993,18 +4942,15 @@
   "site": "barrcareers",
   "name": "Barr",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Internship – Mechanical Engineer (Hybrid))",
   "engineering": true,
   "last_seen": "2026-11-25",
   "label": "Barr",
   "tried": "2026-11-23",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-23",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-23"
  },
  "workday:biotechne.wd5.myworkdayjobs.com/biotechne": {
   "kind": "workday",
@@ -5012,18 +4958,15 @@
   "site": "Biotechne",
   "name": "Bio-Techne",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Hardware Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-02-19",
   "label": "Bio-Techne",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers": {
   "kind": "workday",
@@ -5031,18 +4974,15 @@
   "site": "bloomenergycareers",
   "name": "Bloom Energy",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Test Engineering Intern)",
   "engineering": true,
   "last_seen": "2025-11-25",
   "label": "Bloom Energy",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:blueorigin.wd5.myworkdayjobs.com/blueorigin": {
   "kind": "workday",
@@ -5050,13 +4990,10 @@
   "site": "blueorigin",
   "name": "Blue Origin",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:boeing.wd1.myworkdayjobs.com/external_careers": {
   "kind": "workday",
@@ -5085,13 +5022,10 @@
   "site": "INTERN",
   "name": "The Boeing Company",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-23",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:borgwarner.wd5.myworkdayjobs.com/borgwarner_careers": {
   "kind": "workday",
@@ -5099,14 +5033,11 @@
   "site": "BorgWarner_Careers",
   "name": "BorgWarner",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:bostondynamics.wd1.myworkdayjobs.com/boston_dynamics": {
   "kind": "workday",
@@ -5114,14 +5045,11 @@
   "site": "Boston_Dynamics",
   "name": "Boston Dynamics",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-24",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:brunswick.wd1.myworkdayjobs.com/search": {
   "kind": "workday",
@@ -5129,14 +5057,11 @@
   "site": "search",
   "name": "Brunswick",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-09-03",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:caci.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -5144,13 +5069,10 @@
   "site": "external",
   "name": "CACI",
   "first_seen": "2026-10-28",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:cadence.wd1.myworkdayjobs.com/external_careers": {
   "kind": "workday",
@@ -5158,18 +5080,15 @@
   "site": "External_Careers",
   "name": "Cadence Design Systems",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. SSG Design Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-11-25",
   "label": "Cadence Design Systems",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:cadence.wd1.myworkdayjobs.com/univ_careers": {
   "kind": "workday",
@@ -5177,18 +5096,15 @@
   "site": "Univ_Careers",
   "name": "Cadence Design Systems",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. SSG Design Engineering Intern - Summer 2026)",
   "engineering": true,
   "last_seen": "2026-02-27",
   "label": "Cadence Design Systems (Univ_Careers)",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:cadence.wd1.myworkdayjobs.com/university_talent": {
   "kind": "workday",
@@ -5196,18 +5112,15 @@
   "site": "University_Talent",
   "name": "Cadence Design Systems",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. SSG Design Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-02-27",
   "label": "Cadence Design Systems (University_Talent)",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:cadence.wd1.myworkdayjobs.com/university_talent_intern": {
   "kind": "workday",
@@ -5215,18 +5128,15 @@
   "site": "University_Talent_Intern",
   "name": "Cadence Design Systems",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. SSG Design Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-02-27",
   "label": "Cadence Design Systems (University_Talent_Intern)",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:cae.wd3.myworkdayjobs.com/career": {
   "kind": "workday",
@@ -5234,13 +5144,10 @@
   "site": "career",
   "name": "CAE",
   "first_seen": "2026-11-02",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:carrier.wd5.myworkdayjobs.com/jobs": {
   "kind": "workday",
@@ -5259,16 +5166,13 @@
   "site": "CTCExternal",
   "name": "Carpenter Technology",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Maintenance Intern - Mechanical)",
   "engineering": true,
   "last_seen": "2026-10-06",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-20",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-20"
  },
  "workday:cat.wd5.myworkdayjobs.com/caterpillarcareers": {
   "kind": "workday",
@@ -5288,14 +5192,11 @@
   "site": "solarturbines",
   "name": "Solar Turbines",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-24",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:chartermfg.wd5.myworkdayjobs.com/charter_careers": {
   "kind": "workday",
@@ -5303,18 +5204,15 @@
   "site": "Charter_Careers",
   "name": "Charter Manufacturing",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Mechanical Engineer Intern (Year-Round))",
   "engineering": true,
   "last_seen": "2026-10-14",
   "label": "Charter Manufacturing",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:ciena.wd5.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -5322,15 +5220,12 @@
   "site": "Careers",
   "name": "Ciena",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-16",
-  "state": "repair",
+  "state": "active",
   "label": "Ciena",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:cisco.wd5.myworkdayjobs.com/cisco_careers": {
   "kind": "workday",
@@ -5338,15 +5233,12 @@
   "site": "cisco_careers",
   "name": "Cisco",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-17",
-  "state": "repair",
+  "state": "active",
   "label": "Cisco",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:citjpl.wd5.myworkdayjobs.com/jobs": {
   "kind": "workday",
@@ -5354,13 +5246,10 @@
   "site": "Jobs",
   "name": "NASA Jet Propulsion Laboratory",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:cranecompany.wd5.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -5368,13 +5257,10 @@
   "site": "Careers",
   "name": "Crane",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-23",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:cubic.wd1.myworkdayjobs.com/cubic_global_careers": {
   "kind": "workday",
@@ -5382,14 +5268,11 @@
   "site": "cubic_global_careers",
   "name": "Cubic",
   "first_seen": "2026-10-30",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-04",
-  "state": "repair",
+  "state": "active",
   "label": "Cubic (cubic_global_careers)",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:cubic.wd1.myworkdayjobs.com/cubic_usa_careers": {
   "kind": "workday",
@@ -5397,13 +5280,10 @@
   "site": "cubic_USA_careers",
   "name": "Cubic",
   "first_seen": "2026-10-30",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-09",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:curtisswright.wd1.myworkdayjobs.com/cw_external_career_site": {
   "kind": "workday",
@@ -5411,13 +5291,10 @@
   "site": "cw_external_career_site",
   "name": "Curtiss-Wright",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-16",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:danaher.wd1.myworkdayjobs.com/danaherjobs": {
   "kind": "workday",
@@ -5425,15 +5302,12 @@
   "site": "danaherjobs",
   "name": "Danaher Corporation",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-09-17",
-  "state": "repair",
+  "state": "active",
   "label": "Danaher Corporation",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:dell.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -5459,18 +5333,15 @@
   "site": "disneycareerdc",
   "name": "The Walt Disney Company",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechatronics Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-02-17",
   "label": "The Walt Disney Company",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:draper.wd5.myworkdayjobs.com/draper_careers": {
   "kind": "workday",
@@ -5478,13 +5349,10 @@
   "site": "Draper_Careers",
   "name": "Draper",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:dtna.wd5.myworkdayjobs.com/dtna_external": {
   "kind": "workday",
@@ -5492,15 +5360,12 @@
   "site": "DTNA_external",
   "name": "Daimler Truck",
   "first_seen": "2026-11-12",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-17",
-  "state": "repair",
+  "state": "active",
   "label": "Daimler Truck",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:ebi.wd5.myworkdayjobs.com/ebadcareers": {
   "kind": "workday",
@@ -5508,13 +5373,10 @@
   "site": "ebadcareers",
   "name": "Ensign-Bickford Aerospace & Defense",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-10",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:elkay.wd1.myworkdayjobs.com/elkay_external": {
   "kind": "workday",
@@ -5522,15 +5384,12 @@
   "site": "Elkay_External",
   "name": "Zurn Elkay Water Solutions",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-03",
-  "state": "repair",
+  "state": "active",
   "label": "Zurn Elkay Water Solutions",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:entegris.wd1.myworkdayjobs.com/entegriscareers": {
   "kind": "workday",
@@ -5538,15 +5397,12 @@
   "site": "entegriscareers",
   "name": "Entegris",
   "first_seen": "2026-11-13",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-13",
-  "state": "repair",
+  "state": "active",
   "label": "Entegris",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:entrust.wd1.myworkdayjobs.com/entrustcareers": {
   "kind": "workday",
@@ -5554,18 +5410,15 @@
   "site": "entrustcareers",
   "name": "Entrust",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Mechanical Engineering Co-Op)",
   "engineering": true,
   "last_seen": "2026-10-16",
   "label": "Entrust",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:everestre.wd5.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -5573,18 +5426,15 @@
   "site": "careers",
   "name": "Everest",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. 2027 Everest Design Engineering Internship Program)",
   "engineering": true,
   "last_seen": "2026-09-15",
   "label": "Everest",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:fermilab.wd5.myworkdayjobs.com/fermilabcareers": {
   "kind": "workday",
@@ -5592,16 +5442,13 @@
   "site": "FermilabCareers",
   "name": "Fermilab",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. VALOR VetTech Mechanical Internship - Summer 2027)",
   "engineering": true,
   "last_seen": "2026-10-05",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-20",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-20"
  },
  "workday:fireflyspace.wd115.myworkdayjobs.com/firefly": {
   "kind": "workday",
@@ -5620,15 +5467,12 @@
   "site": "Careers",
   "name": "Flextronics International",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-04",
-  "state": "repair",
+  "state": "active",
   "label": "Flextronics International",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:flir.wd1.myworkdayjobs.com/flircareers": {
   "kind": "workday",
@@ -5646,18 +5490,15 @@
   "site": "FOX",
   "name": "FOX",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Product Development Engineer Intern)",
   "engineering": true,
   "last_seen": "2025-11-01",
   "label": "FOX",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:freseniusmedicalcare.wd3.myworkdayjobs.com/fme": {
   "kind": "workday",
@@ -5665,15 +5506,12 @@
   "site": "fme",
   "name": "Fresenius Medical Care",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-04-08",
-  "state": "repair",
+  "state": "active",
   "label": "Fresenius Medical Care",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:gafsgi.wd5.myworkdayjobs.com/gaf_careers": {
   "kind": "workday",
@@ -5681,18 +5519,15 @@
   "site": "GAF_Careers",
   "name": "GAF",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. R&D Commercial Product Development Engineer Intern)",
   "engineering": true,
   "last_seen": "2026-10-28",
   "label": "GAF",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:gdit.wd5.myworkdayjobs.com/external_career_site": {
   "kind": "workday",
@@ -5710,14 +5545,11 @@
   "site": "gdit_earlytalent",
   "name": "General Dynamics Information Technology",
   "first_seen": "2026-10-28",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
+  "state": "active",
   "label": "General Dynamics Information Technology",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:geaerospace.wd5.myworkdayjobs.com/ge_externalsite": {
   "kind": "workday",
@@ -5725,13 +5557,10 @@
   "site": "ge_externalsite",
   "name": "GE Aerospace",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-27",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:gehc.wd5.myworkdayjobs.com/gehc_externalsite": {
   "kind": "workday",
@@ -5739,16 +5568,13 @@
   "site": "GEHC_ExternalSite",
   "name": "GE HealthCare",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Internship Mechanical Design)",
   "engineering": true,
   "last_seen": "2026-11-10",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-20",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-20"
  },
  "workday:generac.wd5.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -5756,14 +5582,11 @@
   "site": "external",
   "name": "Generac",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-26",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:generalmotors.wd5.myworkdayjobs.com/careers_gm": {
   "kind": "workday",
@@ -5771,14 +5594,11 @@
   "site": "Careers_GM",
   "name": "General Motors",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-17",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting": {
   "kind": "workday",
@@ -5786,18 +5606,15 @@
   "site": "only_confidential_executive_recruiting",
   "name": "GE Vernova",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Automation and Test Engineering Intern - Spring/Sum)",
   "engineering": true,
   "last_seen": "2026-09-09",
   "label": "GE Vernova (only_confidential_executive_recruiting)",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:gevernova.wd5.myworkdayjobs.com/vernova_externalsite": {
   "kind": "workday",
@@ -5805,16 +5622,13 @@
   "site": "vernova_externalsite",
   "name": "GE Vernova",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Hardware Automation and Test Engineering Intern - Spring/Sum)",
   "engineering": true,
   "last_seen": "2026-10-20",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-20",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-20"
  },
  "workday:gi.wd1.myworkdayjobs.com/global_infrastructure": {
   "kind": "workday",
@@ -5822,15 +5636,12 @@
   "site": "Global_Infrastructure",
   "name": "Global Infrastructure",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-06",
-  "state": "repair",
+  "state": "active",
   "label": "Global Infrastructure",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:globalfoundries.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -5838,15 +5649,12 @@
   "site": "External",
   "name": "GlobalFoundries",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-02",
-  "state": "repair",
+  "state": "active",
   "label": "GlobalFoundries",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway": {
   "kind": "workday",
@@ -5877,18 +5685,15 @@
   "site": "careers",
   "name": "Granite Construction",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Intern - Design Engineer)",
   "engineering": true,
   "last_seen": "2026-11-06",
   "label": "Granite Construction",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:gtsgbu.wd3.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -5913,14 +5718,11 @@
   "site": "GE_Appliances",
   "name": "GE Appliances",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-30",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:harman.wd3.myworkdayjobs.com/harman": {
   "kind": "workday",
@@ -5928,15 +5730,12 @@
   "site": "HARMAN",
   "name": "HARMAN International",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-04-20",
-  "state": "repair",
+  "state": "active",
   "label": "HARMAN International",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site": {
   "kind": "workday",
@@ -5944,18 +5743,15 @@
   "site": "global_hm_career_site",
   "name": "Heidelberg Materials",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineer Intern)",
   "engineering": true,
   "last_seen": "2026-10-13",
   "label": "Heidelberg Materials",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:hendrick.wd5.myworkdayjobs.com/hmscareers": {
   "kind": "workday",
@@ -5963,13 +5759,10 @@
   "site": "HMSCareers",
   "name": "Hendrick Motorsports",
   "first_seen": "2026-11-14",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:hexcel.wd5.myworkdayjobs.com/hexcelcareers": {
   "kind": "workday",
@@ -5977,13 +5770,10 @@
   "site": "HexcelCareers",
   "name": "Hexcel",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-10-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:highmarkhealth.wd1.myworkdayjobs.com/highmark": {
   "kind": "workday",
@@ -5991,18 +5781,15 @@
   "site": "highmark",
   "name": "Highmark Health",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Data Test Engineering Intern - Multiple Teams)",
   "engineering": true,
   "last_seen": "2025-10-02",
   "label": "Highmark Health",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:hitachi.wd1.myworkdayjobs.com/hitachi": {
   "kind": "workday",
@@ -6010,14 +5797,11 @@
   "site": "hitachi",
   "name": "Hitachi Energy",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-06",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:hntb.wd5.myworkdayjobs.com/hntb_careers": {
   "kind": "workday",
@@ -6025,15 +5809,12 @@
   "site": "hntb_careers",
   "name": "HNTB",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-27",
-  "state": "repair",
+  "state": "active",
   "label": "HNTB",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:hp.wd5.myworkdayjobs.com/externalcareersite": {
   "kind": "workday",
@@ -6041,15 +5822,12 @@
   "site": "externalcareersite",
   "name": "Hewlett Packard",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-09-28",
-  "state": "repair",
+  "state": "active",
   "label": "Hewlett Packard",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:hp.wd5.myworkdayjobs.com/exteu-ac-careersite": {
   "kind": "workday",
@@ -6057,15 +5835,12 @@
   "site": "EXTEU-AC-CareerSite",
   "name": "Hewlett Packard",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-09-28",
-  "state": "repair",
+  "state": "active",
   "label": "Hewlett Packard (EXTEU-AC-CareerSite)",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:hpe.wd5.myworkdayjobs.com/jobsathpe": {
   "kind": "workday",
@@ -6073,15 +5848,12 @@
   "site": "jobsathpe",
   "name": "Hewlett Packard Enterprise",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-19",
-  "state": "repair",
+  "state": "active",
   "label": "Hewlett Packard Enterprise",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:hypertherm.wd503.myworkdayjobs.com/hypertherm-careers": {
   "kind": "workday",
@@ -6106,15 +5878,12 @@
   "tenant": "imeg",
   "name": "IMEG",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-30",
-  "state": "repair",
+  "state": "active",
   "label": "IMEG",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:intel.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -6122,14 +5891,11 @@
   "site": "External",
   "name": "Intel",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-12",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:interpublic.wd5.myworkdayjobs.com/omc": {
   "kind": "workday",
@@ -6137,18 +5903,15 @@
   "site": "omc",
   "name": "Omnicom Group",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Experience Design Engineer Intern Consultant - Design Engine)",
   "engineering": true,
   "last_seen": "2026-09-01",
   "label": "Omnicom Group",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:irhythmtech.wd5.myworkdayjobs.com/irhythm": {
   "kind": "workday",
@@ -6156,18 +5919,15 @@
   "site": "irhythm",
   "name": "iRhythm Technologies",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Electrical Test Engineering Co-op)",
   "engineering": true,
   "last_seen": "2026-04-17",
   "label": "iRhythm Technologies",
   "tried": "2026-11-24",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-24",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-24"
  },
  "workday:jabil.wd5.myworkdayjobs.com/jabil_careers": {
   "kind": "workday",
@@ -6175,14 +5935,11 @@
   "site": "Jabil_Careers",
   "name": "Jabil",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-05",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:jci.wd5.myworkdayjobs.com/jci": {
   "kind": "workday",
@@ -6190,18 +5947,15 @@
   "site": "JCI",
   "name": "Johnson Controls",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Embedded Firmware Engineering Intern - Embedded Systems - HV)",
   "engineering": true,
   "last_seen": "2026-11-25",
   "label": "Johnson Controls",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:jj.wd5.myworkdayjobs.com/jj": {
   "kind": "workday",
@@ -6209,14 +5963,11 @@
   "site": "JJ",
   "name": "Johnson & Johnson",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-09-23",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:kbr.wd5.myworkdayjobs.com/kbr_careers": {
   "kind": "workday",
@@ -6224,13 +5975,10 @@
   "site": "KBR_Careers",
   "name": "KBR",
   "first_seen": "2026-10-28",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:kiongroup.wd3.myworkdayjobs.com/kion_scs": {
   "kind": "workday",
@@ -6238,18 +5986,15 @@
   "site": "KION_SCS",
   "name": "KION Group",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. RSD Intern - Test Engineering)",
   "engineering": true,
   "last_seen": "2026-11-09",
   "label": "KION Group",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:kiongroup.wd3.myworkdayjobs.com/kiongroup": {
   "kind": "workday",
@@ -6257,18 +6002,15 @@
   "site": "kiongroup",
   "name": "KION Group",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. RSD Intern - Test Engineering)",
   "engineering": true,
   "last_seen": "2026-11-09",
   "label": "KION Group (kiongroup)",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:kla.wd1.myworkdayjobs.com/annarbor": {
   "kind": "workday",
@@ -6276,17 +6018,14 @@
   "site": "AnnArbor",
   "name": "KLA",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Opto-Mechanical Intern)",
   "engineering": true,
   "last_seen": "2026-10-16",
-  "last_ok": "2026-11-27",
+  "last_ok": "2026-11-28",
   "validated": "2026-11-20",
-  "label": "KLA",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "label": "KLA"
  },
  "workday:kla.wd1.myworkdayjobs.com/search": {
   "kind": "workday",
@@ -6294,15 +6033,12 @@
   "site": "Search",
   "name": "KLA",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-19",
-  "state": "repair",
+  "state": "active",
   "label": "KLA (Search)",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:kla.wd1.myworkdayjobs.com/ur": {
   "kind": "workday",
@@ -6310,15 +6046,12 @@
   "site": "UR",
   "name": "KLA",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-20",
-  "state": "repair",
+  "state": "active",
   "label": "KLA (UR)",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:labcorp.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -6326,18 +6059,15 @@
   "site": "external",
   "name": "LabCorp",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Intern - Mechanical Engineer)",
   "engineering": true,
   "last_seen": "2026-09-14",
   "label": "LabCorp",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:leidos.wd5.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -6345,13 +6075,10 @@
   "site": "External",
   "name": "Leidos",
   "first_seen": "2026-11-03",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:lifefitness.wd1.myworkdayjobs.com/searchlfn": {
   "kind": "workday",
@@ -6359,18 +6086,15 @@
   "site": "searchLFN",
   "name": "Life Fitness",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Mechanical Engineering Intern - Ramsey, MN)",
   "engineering": true,
   "last_seen": "2026-10-12",
   "label": "Life Fitness",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:lumentum.wd5.myworkdayjobs.com/lite": {
   "kind": "workday",
@@ -6378,18 +6102,15 @@
   "site": "LITE",
   "name": "Lumentum",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Internship - Mechanical Engineer)",
   "engineering": true,
   "last_seen": "2026-10-19",
   "label": "Lumentum",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:magna.wd3.myworkdaysite.com/magna": {
   "kind": "workday",
@@ -6398,18 +6119,15 @@
   "tenant": "magna",
   "name": "Magna",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Infrared Systems & Test Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-09-14",
   "label": "Magna",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:marvell.wd1.myworkdayjobs.com/marvellcareers": {
   "kind": "workday",
@@ -6417,15 +6135,12 @@
   "site": "MarvellCareers",
   "name": "Marvell",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-19",
-  "state": "repair",
+  "state": "active",
   "label": "Marvell",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:marvell.wd1.myworkdayjobs.com/marvellcareers2": {
   "kind": "workday",
@@ -6433,15 +6148,12 @@
   "site": "MarvellCareers2",
   "name": "Marvell",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-05",
-  "state": "repair",
+  "state": "active",
   "label": "Marvell (MarvellCareers2)",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:masco.wd1.myworkdayjobs.com/deltafaucet": {
   "kind": "workday",
@@ -6449,18 +6161,15 @@
   "site": "deltafaucet",
   "name": "Delta Faucet",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Engineer Co-op - Electrical Engineering)",
   "engineering": true,
   "last_seen": "2026-09-10",
   "label": "Delta Faucet",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:masco.wd1.myworkdayjobs.com/masco": {
   "kind": "workday",
@@ -6468,18 +6177,15 @@
   "site": "Masco",
   "name": "Masco",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Engineer Co-op - Electrical Engineering)",
   "engineering": true,
   "last_seen": "2026-09-10",
   "label": "Masco",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:maxar.wd1.myworkdayjobs.com/vantor": {
   "kind": "workday",
@@ -6513,18 +6219,15 @@
   "site": "Michelin",
   "name": "Michelin",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Summer 2027 Internship: Mechanical Engineer (Emporia, KS))",
   "engineering": true,
   "last_seen": "2026-08-31",
   "label": "Michelin",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:microchiphr.wd5.myworkdaysite.com/external": {
   "kind": "workday",
@@ -6533,15 +6236,12 @@
   "tenant": "microchiphr",
   "name": "Microchip Technology",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-04-22",
-  "state": "repair",
+  "state": "active",
   "label": "Microchip Technology",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:micron.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -6549,15 +6249,12 @@
   "site": "External",
   "name": "Micron Technology",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-18",
-  "state": "repair",
+  "state": "active",
   "label": "Micron Technology",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:mii.wd5.myworkdayjobs.com/universityrecruiting": {
   "kind": "workday",
@@ -6582,18 +6279,15 @@
   "site": "M_tx",
   "name": "Moderna",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. mRNA Design Engineer Co-op)",
   "engineering": true,
   "last_seen": "2026-11-24",
   "label": "Moderna",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:modmed.wd501.myworkdayjobs.com/modmed12": {
   "kind": "workday",
@@ -6614,18 +6308,15 @@
   "site": "MC",
   "name": "Momentive",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. 2027 Co-Op - Electronics & Aerospace)",
   "engineering": true,
   "last_seen": "2026-11-10",
   "label": "Momentive",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:moog.wd5.myworkdayjobs.com/moog_external_career_site": {
   "kind": "workday",
@@ -6633,13 +6324,10 @@
   "site": "moog_external_career_site",
   "name": "Moog",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:motorolasolutions.wd5.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -6647,15 +6335,12 @@
   "site": "Careers",
   "name": "Motorola",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-17",
-  "state": "repair",
+  "state": "active",
   "label": "Motorola",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:multimatic.wd10.myworkdayjobs.com/mmec": {
   "kind": "workday",
@@ -6674,13 +6359,10 @@
   "site": "Northrop_Grumman_External_Site",
   "name": "Northrop Grumman",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:nidec.wd1.myworkdayjobs.com/nidec": {
   "kind": "workday",
@@ -6688,14 +6370,11 @@
   "site": "nidec",
   "name": "Nidec",
   "first_seen": "2026-11-19",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-19",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:nvent.wd5.myworkdayjobs.com/nvent": {
   "kind": "workday",
@@ -6703,15 +6382,12 @@
   "site": "nVent",
   "name": "nVent",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-04",
-  "state": "repair",
+  "state": "active",
   "label": "nVent",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite": {
   "kind": "workday",
@@ -6719,15 +6395,12 @@
   "site": "NVIDIAExternalCareerSite",
   "name": "NVIDIA",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-19",
-  "state": "repair",
+  "state": "active",
   "label": "NVIDIA",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:nwis.wd12.myworkdayjobs.com/nw": {
   "kind": "workday",
@@ -6762,18 +6435,15 @@
   "tenant": "oatey",
   "name": "OATEY",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Design Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-11-20",
   "label": "OATEY",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh": {
   "kind": "workday",
@@ -6781,14 +6451,11 @@
   "site": "Oshkosh",
   "name": "Oshkosh",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-20",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:pae.wd1.myworkdayjobs.com/amentum_careers": {
   "kind": "workday",
@@ -6796,13 +6463,10 @@
   "site": "amentum_careers",
   "name": "Amentum",
   "first_seen": "2026-10-28",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:parsons.wd5.myworkdayjobs.com/search": {
   "kind": "workday",
@@ -6810,13 +6474,10 @@
   "site": "search",
   "name": "Parsons",
   "first_seen": "2026-10-28",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:philips.wd3.myworkdayjobs.com/jobs-and-careers": {
   "kind": "workday",
@@ -6824,14 +6485,11 @@
   "site": "jobs-and-careers",
   "name": "Philips",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-03",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:plexus.wd5.myworkdayjobs.com/plexus_careers": {
   "kind": "workday",
@@ -6856,18 +6514,15 @@
   "site": "Plug_Power_Inc",
   "name": "Plug Power",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Test Engineering Intern)",
   "engineering": true,
   "last_seen": "2025-12-31",
   "label": "Plug Power",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:radiancetech.wd12.myworkdayjobs.com/radiance_external": {
   "kind": "workday",
@@ -6902,18 +6557,15 @@
   "site": "careers",
   "name": "Regal Rexnord",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Engineering Co-op - Mechanical)",
   "engineering": true,
   "last_seen": "2026-05-23",
   "label": "Regal Rexnord",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:roche.wd3.myworkdayjobs.com/roche-ext": {
   "kind": "workday",
@@ -6921,18 +6573,15 @@
   "site": "roche-ext",
   "name": "Roche",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Intern - Systems Engineer - Systems & Hardware Engineering C)",
   "engineering": true,
   "last_seen": "2026-11-18",
   "label": "Roche",
   "tried": "2026-11-25",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-25",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-25"
  },
  "workday:rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers": {
   "kind": "workday",
@@ -6940,17 +6589,14 @@
   "site": "External-Rockwell-Automation-Early-Careers",
   "name": "Rockwell Automation",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Test Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-10-14",
-  "last_ok": "2026-11-27",
+  "last_ok": "2026-11-28",
   "validated": "2026-11-20",
-  "label": "Rockwell Automation (External-Rockwell-Automation-Early-Careers)",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "label": "Rockwell Automation (External-Rockwell-Automation-Early-Careers)"
  },
  "workday:rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation": {
   "kind": "workday",
@@ -6958,14 +6604,11 @@
   "site": "External_Rockwell_Automation",
   "name": "Rockwell Automation",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-17",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:rollsroyce.wd3.myworkdayjobs.com/intern_graduate": {
   "kind": "workday",
@@ -6973,13 +6616,10 @@
   "site": "Intern_Graduate",
   "name": "Rolls-Royce",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:saputo.wd5.myworkdayjobs.com/saputo_external_careers": {
   "kind": "workday",
@@ -6987,18 +6627,15 @@
   "site": "saputo_external_careers",
   "name": "Saputo",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Packaging Engineering Trainee Intern)",
   "engineering": true,
   "last_seen": "2026-11-11",
   "label": "Saputo",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:sbdinc.wd1.myworkdayjobs.com/stanley_black_decker_career_site": {
   "kind": "workday",
@@ -7006,18 +6643,15 @@
   "site": "Stanley_Black_Decker_Career_Site",
   "name": "Stanley Black & Decker",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern Summer 2027)",
   "engineering": true,
   "last_seen": "2026-11-12",
   "label": "Stanley Black & Decker",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:scj.wd5.myworkdayjobs.com/external_career_site": {
   "kind": "workday",
@@ -7025,18 +6659,15 @@
   "site": "External_Career_Site",
   "name": "SC Johnson",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Packaging Engineer Intern)",
   "engineering": true,
   "last_seen": "2026-05-25",
   "label": "SC Johnson",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:sec.wd3.myworkdayjobs.com/samsung_careers": {
   "kind": "workday",
@@ -7044,17 +6675,14 @@
   "site": "Samsung_Careers",
   "name": "Samsung",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Interoperability – Test Engineering Intern - Iodt)",
   "engineering": true,
   "last_seen": "2026-02-03",
-  "last_ok": "2026-11-27",
+  "last_ok": "2026-11-28",
   "validated": "2026-11-20",
-  "label": "Samsung (Samsung_Careers)",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "label": "Samsung (Samsung_Careers)"
  },
  "workday:selinc.wd1.myworkdayjobs.com/sel": {
   "kind": "workday",
@@ -7062,14 +6690,11 @@
   "site": "SEL",
   "name": "Schweitzer Engineering Laboratories",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-09",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:sensata.wd1.myworkdayjobs.com/sensata-careers": {
   "kind": "workday",
@@ -7077,15 +6702,12 @@
   "site": "Sensata-Careers",
   "name": "Sensata",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-09-16",
-  "state": "repair",
+  "state": "active",
   "label": "Sensata",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:sierraspace.wd1.myworkdayjobs.com/sierra_space_external_career_site": {
   "kind": "workday",
@@ -7093,13 +6715,10 @@
   "site": "Sierra_Space_External_Career_Site",
   "name": "Sierra Space",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:silabs.wd1.myworkdayjobs.com/siliconlabscareers": {
   "kind": "workday",
@@ -7107,15 +6726,12 @@
   "site": "SiliconlabsCareers",
   "name": "Silicon Laboratories",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-01-26",
-  "state": "repair",
+  "state": "active",
   "label": "Silicon Laboratories",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:slihrms.wd3.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -7123,15 +6739,12 @@
   "site": "careers",
   "name": "AtkinsRéalis",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-04",
-  "state": "repair",
+  "state": "active",
   "label": "AtkinsRéalis",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:smithnephew.wd5.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -7139,18 +6752,15 @@
   "site": "External",
   "name": "Smith+Nephew",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Intern Mechanical Engineering)",
   "engineering": true,
   "last_seen": "2026-10-21",
   "label": "Smith+Nephew",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:snc.wd1.myworkdayjobs.com/snc_external_career_site": {
   "kind": "workday",
@@ -7158,13 +6768,10 @@
   "site": "snc_external_career_site",
   "name": "Sierra Nevada Corporation",
   "first_seen": "2026-10-27",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:starfish.wd501.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -7183,14 +6790,11 @@
   "site": "StrykerCareers",
   "name": "Stryker",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-25",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:stvinc.wd5.myworkdayjobs.com/stv": {
   "kind": "workday",
@@ -7198,18 +6802,15 @@
   "site": "stv",
   "name": "STV",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern - Summer 2027)",
   "engineering": true,
   "last_seen": "2026-10-23",
   "label": "STV",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:symbotic.wd1.myworkdayjobs.com/symbotic": {
   "kind": "workday",
@@ -7263,13 +6864,10 @@
   "site": "Careers",
   "name": "Thales",
   "first_seen": "2026-10-30",
-  "fails": 1,
+  "fails": 0,
   "last_seen": "2026-11-28",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:thermofisher.wd5.myworkdayjobs.com/thermofishercareers": {
   "kind": "workday",
@@ -7277,18 +6875,15 @@
   "site": "ThermoFisherCareers",
   "name": "Thermo Fisher Scientific",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Systems Integration and Test Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-11-12",
   "label": "Thermo Fisher Scientific",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers": {
   "kind": "workday",
@@ -7312,18 +6907,15 @@
   "site": "TREK",
   "name": "TREK",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-10-23",
   "label": "TREK",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:trimble.wd1.myworkdayjobs.com/trimblecareers": {
   "kind": "workday",
@@ -7331,18 +6923,15 @@
   "site": "TrimbleCareers",
   "name": "Trimble",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Engineering Intern - CTCT)",
   "engineering": true,
   "last_seen": "2025-10-11",
   "label": "Trimble",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:tsc.wd12.myworkdayjobs.com/tsc-careers": {
   "kind": "workday",
@@ -7366,14 +6955,11 @@
   "site": "Toro_External_Careers",
   "name": "The Toro Company",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-12",
-  "state": "repair",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "state": "active",
+  "last_ok": "2026-11-28"
  },
  "workday:tysonfoods.wd5.myworkdayjobs.com/tsn": {
   "kind": "workday",
@@ -7381,18 +6967,15 @@
   "site": "TSN",
   "name": "Tyson Foods",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Packaging Engineer Intern - Packaging Systems)",
   "engineering": true,
   "last_seen": "2026-06-02",
   "label": "Tyson Foods",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:valeo.wd3.myworkdayjobs.com/valeo_jobs": {
   "kind": "workday",
@@ -7400,15 +6983,12 @@
   "site": "valeo_jobs",
   "name": "Valeo",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-09-21",
-  "state": "repair",
+  "state": "active",
   "label": "Valeo",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:veralto.wd1.myworkdayjobs.com/hachjobs": {
   "kind": "workday",
@@ -7416,18 +6996,15 @@
   "site": "hachjobs",
   "name": "Veralto",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Engineering Intern - Hardware Engineering)",
   "engineering": true,
   "last_seen": "2026-04-13",
   "label": "Veralto",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:verdantas.wd108.myworkdayjobs.com/verdantas": {
   "kind": "workday",
@@ -7451,18 +7028,15 @@
   "site": "externalcareersite",
   "name": "Vermeer",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Test Engineer Intern)",
   "engineering": true,
   "last_seen": "2026-08-31",
   "label": "Vermeer",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:viavisolutions.wd1.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -7470,15 +7044,12 @@
   "site": "careers",
   "name": "Viavi Solutions",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-09",
-  "state": "repair",
+  "state": "active",
   "label": "Viavi Solutions",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  },
  "workday:wonder.wd1.myworkdayjobs.com/wg": {
   "kind": "workday",
@@ -7486,18 +7057,15 @@
   "site": "WG",
   "name": "Wonder",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Robotics Systems Engineer Intern)",
   "engineering": true,
   "last_seen": "2026-09-04",
   "label": "Wonder",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:woodward.wd5.myworkdayjobs.com/woodward": {
   "kind": "workday",
@@ -7515,16 +7083,13 @@
   "site": "External",
   "name": "Xcel Energy",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Substation Design Engineering Intern (Fall/Winter))",
   "engineering": true,
   "last_seen": "2026-10-27",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-20",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-20"
  },
  "workday:xenergy.wd5.myworkdayjobs.com/x-energyus": {
   "kind": "workday",
@@ -7532,18 +7097,15 @@
   "site": "X-energyUS",
   "name": "X-energy",
   "first_seen": "2026-11-20",
-  "fails": 1,
-  "state": "repair",
+  "fails": 0,
+  "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Mechanical Engineering Internship - Summer 2027)",
   "engineering": true,
   "last_seen": "2026-09-17",
   "label": "X-energy",
   "tried": "2026-11-26",
-  "last_ok": "2026-11-27",
-  "validated": "2026-11-26",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28",
+  "validated": "2026-11-26"
  },
  "workday:zebra.wd501.myworkdayjobs.com/zebra_careers": {
   "kind": "workday",
@@ -7580,14 +7142,11 @@
   "site": "ZOLLMedicalCorp",
   "name": "ZOLL Medical Corporation",
   "first_seen": "2026-11-06",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-10-29",
-  "state": "repair",
+  "state": "active",
   "label": "ZOLL Medical Corporation",
-  "last_ok": "2026-11-27",
-  "error": "Expecting value: line 1 column 1 (char 0)",
-  "fail_since": "2026-11-28",
-  "next_try": "2026-11-28"
+  "last_ok": "2026-11-28"
  }
 }
