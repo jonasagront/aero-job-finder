@@ -1,18 +1,14 @@
-# 9 new internships, 2 deadlines soon, 4 sources failing (Nov 29)
+# 5 new internships, 2 deadlines soon, 4 sources failing (Nov 29)
 
 ## New since the last digest (best fits first)
 
+- **73** Parsons: [Co-op Trainee (Mechanical Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Mechanical-Engineering---Saudi-National-_R189120) · SA - Riyadh · posted 2026-11-29 · All engineering
 - **52** L3Harris: [Manufacturing Engineering Intern](https://jobs.l3harris.com/job/Londonderry-Manufacturing-Engineering-Intern-NH-03053/1423614800/) · Londonderry, NH, US, 03053 · posted 2026-11-28 · Summer 2027
-- **46** Servco: [Summer Intern - Vehicle Data](https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Vehicle-Data_R4085) · Honolulu, HI · listed 2026-11-23 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
-- **46** TravisMathew: [Product Development Intern](https://tcbrands.wd1.myworkdayjobs.com/TravisMathew-Careers/job/TM---HQ---Huntington-Beach/Summer-2027-Internship---Product-Development_JR2023-16922) · Huntington Beach, CA · listed 2026-11-20 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
 - **40** General Dynamics Mission Systems: [Electrical Design Intern Engineer -Hardware](https://careers-gdms.icims.com/jobs/82923/electrical-design-intern-engineer--hardware/job) · US-MA-Pittsfield · posted 2026-11-28 · Summer 2027
-- **39** Intel: [Design Verification Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Colorado-Fort-Collins/Design-Verification-Intern-2027_JR0287646) · Austin, TX; Santa Clara, CA; Hillsboro, OR; Fort Collins, CO · listed 2026-11-24 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
-- **38** PTC: [Performance Engineer Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929) · Boston, MA · listed 2026-11-16 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
-- **38** State Street: [Agentic AI Engineering Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801282) · Quincy, MA; Burlington, MA · listed 2026-11-18 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
 - **37** Instana: [IT Lab Technician Apprentice - Power Card](https://careers.ibm.com/careers/JobDetail?jobId=146299) · Poughkeepsie, NY, USA · listed 2026-11-28 on Accel portfolio board · All engineering _(uncertain: Full description not loaded)_
 - **33** L3Harris: [Materials & Processes Engineering Intern (Orange, VA)](https://jobs.l3harris.com/job/Orange-Materials-&-Processes-Engineering-Intern-%28Orange%2C-VA%29-VA-22701-8963/1330385100/) · Orange, VA, US, 22701-8963 · posted 2026-11-28 · All engineering
 
-All 22 newly found (13 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 7 newly found (2 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 

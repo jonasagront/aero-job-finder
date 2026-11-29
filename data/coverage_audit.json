@@ -47,7 +47,7 @@
   "Saputo": "2026-11-25",
   "Amcor": "2026-11-26",
   "Andrenam": "2026-11-26",
-  "Mii": "2026-11-26",
+  "Mii": "2026-11-29",
   "Amentum": "2026-11-26",
   "Anduril": "2026-11-26",
   "Plexus": "2026-11-26",
@@ -62,7 +62,9 @@
   "Arc": "2026-11-28",
   "Arcfield": "2026-11-28",
   "Archer Aviation": "2026-11-29",
-  "Arista Networks": "2026-11-29"
+  "Arista Networks": "2026-11-29",
+  "Array Labs": "2026-11-29",
+  "Astera Labs": "2026-11-29"
  },
  "runs": [
   {
@@ -878,6 +880,37 @@
      "found": 0,
      "misses": [],
      "error": "HTTP 403"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "boards": [
+    {
+     "source": "Array Labs",
+     "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 28
+    },
+    {
+     "source": "Astera Labs",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "Mii",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 401"
     }
    ]
   }
