@@ -1,14 +1,11 @@
-# 5 new internships, 2 deadlines soon, 4 sources failing (Nov 29)
+# 2 new internships, 2 deadlines soon, 4 sources failing (Nov 29)
 
 ## New since the last digest (best fits first)
 
 - **73** Parsons: [Co-op Trainee (Mechanical Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Mechanical-Engineering---Saudi-National-_R189120) · SA - Riyadh · posted 2026-11-29 · All engineering
-- **52** L3Harris: [Manufacturing Engineering Intern](https://jobs.l3harris.com/job/Londonderry-Manufacturing-Engineering-Intern-NH-03053/1423614800/) · Londonderry, NH, US, 03053 · posted 2026-11-28 · Summer 2027
 - **40** General Dynamics Mission Systems: [Electrical Design Intern Engineer -Hardware](https://careers-gdms.icims.com/jobs/82923/electrical-design-intern-engineer--hardware/job) · US-MA-Pittsfield · posted 2026-11-28 · Summer 2027
-- **37** Instana: [IT Lab Technician Apprentice - Power Card](https://careers.ibm.com/careers/JobDetail?jobId=146299) · Poughkeepsie, NY, USA · listed 2026-11-28 on Accel portfolio board · All engineering _(uncertain: Full description not loaded)_
-- **33** L3Harris: [Materials & Processes Engineering Intern (Orange, VA)](https://jobs.l3harris.com/job/Orange-Materials-&-Processes-Engineering-Intern-%28Orange%2C-VA%29-VA-22701-8963/1330385100/) · Orange, VA, US, 22701-8963 · posted 2026-11-28 · All engineering
 
-All 7 newly found (2 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 4 newly found (2 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
