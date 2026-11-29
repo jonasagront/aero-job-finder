@@ -510,7 +510,7 @@
   }
  },
  "report": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "added": [],
   "states": {
    "active": 541,
@@ -521,6 +521,18 @@
   },
   "repair": [
    {
+    "name": "Dawn Aerospace",
+    "kind": "greenhouse",
+    "via": "list link",
+    "link": "https://job-boards.greenhouse.io/dawnaerospace",
+    "fails": 8,
+    "error": "HTTP 404",
+    "next_try": "2026-12-13",
+    "last_ok": "2026-11-25",
+    "since": "2026-11-26",
+    "moved_to": ""
+   },
+   {
     "name": "NXP Semiconductors",
     "kind": "workday",
     "via": "list link",
@@ -530,18 +542,6 @@
     "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-20",
-    "moved_to": ""
-   },
-   {
-    "name": "Dawn Aerospace",
-    "kind": "greenhouse",
-    "via": "list link",
-    "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 7,
-    "error": "HTTP 404",
-    "next_try": "2026-12-12",
-    "last_ok": "2026-11-25",
-    "since": "2026-11-26",
     "moved_to": ""
    },
    {
@@ -638,7 +638,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-11-29",
     "since": "",
     "moved_to": ""
    },
