@@ -11,7 +11,7 @@
   "Atomic Semi": "2026-11-27",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
-  "Archer": "2026-11-27",
+  "Archer": "2026-11-30",
   "ASML": "2026-11-21",
   "AST SpaceMobile": "2026-11-21",
   "Modernizing Medicine": "2026-11-21",
@@ -66,7 +66,9 @@
   "Array Labs": "2026-11-29",
   "Astera Labs": "2026-11-29",
   "Astera Labs (asteraearlycareer2027)": "2026-11-29",
-  "Astra": "2026-11-29"
+  "Astra": "2026-11-29",
+  "Astranis": "2026-11-30",
+  "Astroforge": "2026-11-30"
  },
  "runs": [
   {
@@ -944,6 +946,38 @@
      "found": 0,
      "misses": [],
      "error": "HTTP 422"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "boards": [
+    {
+     "source": "Astranis",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 163
+    },
+    {
+     "source": "Astroforge",
+     "kind": "gem",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 17
+    },
+    {
+     "source": "Archer",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 79
     }
    ]
   }

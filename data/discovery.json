@@ -510,7 +510,7 @@
   }
  },
  "report": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "added": [],
   "states": {
    "active": 541,
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 10,
+    "fails": 11,
     "error": "HTTP 404",
-    "next_try": "2026-12-13",
+    "next_try": "2026-12-14",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -638,7 +638,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-11-29",
+    "last_ok": "2026-11-30",
     "since": "",
     "moved_to": ""
    },
@@ -661,9 +661,9 @@
     "kind": "ashby",
     "via": "2 mechanical/aerospace internships on the lists (e.g. Packaging Engineering Intern)",
     "link": "https://jobs.ashbyhq.com/atomicsemi",
-    "fails": 4,
+    "fails": 5,
     "error": "HTTP 404",
-    "next_try": "2026-11-30",
+    "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-20",
     "moved_to": ""
@@ -673,9 +673,9 @@
     "kind": "greenhouse",
     "via": "2 mechanical/aerospace internships on the lists (e.g. Intern – Instrument Hardware Engineering)",
     "link": "https://job-boards.greenhouse.io/10xgenomics",
-    "fails": 4,
+    "fails": 5,
     "error": "HTTP 404",
-    "next_try": "2026-11-30",
+    "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-20",
     "moved_to": ""
@@ -697,9 +697,9 @@
     "kind": "lever",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Intern – Hardware Engineer - Hardware Engineering)",
     "link": "https://jobs.lever.co/anysignal",
-    "fails": 4,
+    "fails": 5,
     "error": "HTTP 404",
-    "next_try": "2026-11-30",
+    "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-22",
     "moved_to": ""
@@ -721,9 +721,9 @@
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Field Test Engineering Intern)",
     "link": "https://gtsgbu.wd3.myworkdayjobs.com/Careers",
-    "fails": 4,
-    "error": "Expecting value: line 1 column 1 (char 0)",
-    "next_try": "2026-11-30",
+    "fails": 5,
+    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+    "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-24",
     "moved_to": ""
@@ -733,9 +733,9 @@
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Design Engineer Intern (Wood Truss))",
     "link": "https://mii.wd5.myworkdayjobs.com/universityrecruiting",
-    "fails": 4,
-    "error": "Expecting value: line 1 column 1 (char 0)",
-    "next_try": "2026-11-30",
+    "fails": 5,
+    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+    "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-25",
     "moved_to": ""
@@ -745,9 +745,9 @@
     "kind": "workday",
     "via": "2 mechanical/aerospace internships on the lists (e.g. Intern Hardware Engineer)",
     "link": "https://plexus.wd5.myworkdayjobs.com/Plexus_Careers",
-    "fails": 4,
+    "fails": 5,
     "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
-    "next_try": "2026-11-30",
+    "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-25",
     "moved_to": ""

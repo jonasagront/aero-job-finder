@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**291 Summer 2027 aerospace matches** (2 in Motorsports, 14 Fall 2027 near home, 1001 in All engineering, 140 leads without a direct link) as of Nov 29, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**278 Summer 2027 aerospace matches** (2 in Motorsports, 11 Fall 2027 near home, 964 in All engineering, 139 leads without a direct link) as of Nov 30, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -98,10 +98,8 @@ history fills more of that in.
 | 85 | Lockheed Martin | Aeronautical Engineering Intern | 3 of 4 | 3 of 3 | King of Prussia, PA | 2026-11-23 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478125490) |
 | 85 | Sandia National Laboratories | Intern, R&D Graduate Year Round - Concentrating Solar Thermal Technologies, Onsite | – | 2 of 2 | Albuquerque, NM, USA | 2026-11-19 | [Apply](https://sandia.jobs/535112F90DDF471BB17D1255B71A36D925) |
 | 85 | Lockheed Martin | Satellite Operations Intern | 3.5 of 5 | 3 of 3 | Sunnyvale, CA | 2026-11-24 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477890213) |
-| 84 | Howmet Aerospace | Process Engineer Co-Op | 2 of 2 | 2 of 2 | LaPorte, IN, United States | 2026-11-20 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120667) |
 | 84 | Intuitive Machines | Structures and Design Intern | 3 of 5 | 3 of 3 | Houston, TX; Houston, TX | 2026-11-17 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207523114195_165) |
 | 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Vehicle Design and Technologies Intern | – | – | Laurel, Maryland | 2026-11-18 | [Apply](https://careers.jhuapl.edu/jobs/60909) |
-| 82 | Safran Defense & Space | Mechanical Engineering Internship | – | 4 of 4 | Bedford, NH, US, 03110 | 2026-11-14 | [Apply](https://careers.safran-dsi.com/job/Bedford-Mechanical-Engineering-Internship-NH-03110/1431029700/) |
 | 82 | Scout Space | Mechanical Engineering Intern (Summer 2027) | 1 of 1 | 3 of 3 | Reston, VA | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489237008) |
 | 82 | The Aerospace Corporation | 2027 Communication Architectures Modeling and Analysis Engineering Grad Intern | – | 5 of 5 | El Segundo, CA | 2026-11-16 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Grad-Intern_R017010) |
 | 82 | The Aerospace Corporation | 2027 Communication Architectures Modeling and Analysis Engineering Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-11-16 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Undergraduate-Intern_R017009) |
@@ -113,11 +111,13 @@ history fills more of that in.
 | 80 | MIT Lincoln Laboratory | Structural & Thermal-Fluids Engineering Co-Op (Spring/Summer 2027) - Group 07-74 | – | 0.5 of 1 | Lexington, MA, US | 2026-11-18 | [Apply](https://careers.ll.mit.edu/job/Lexington-Structural-&-Thermal-Fluids-Engineering-Co-Op-%28SpringSummer-2027%29-Group-07-74-MA-02420/1451968600/) |
 | 79 | Astrolab | Production Engineering Intern | – | 4 of 4 | Hawthorne, California | 2026-11-24 | [Apply](https://astrolab.pinpointhq.com/en/postings/83e7e8c4-dddf-4884-8b8e-39b03587f5de) |
 | 79 | GE Aerospace | GE Aerospace Research - Composites Internship, 2027 | 6 of 7 | 1 of 2 | Niskayuna | 2026-11-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Composites-Internship--2027_R5043408) |
-| 79 | Lockheed Martin | Materials & Processes (M&P) Engineer - Intern | 2.5 of 3 | 1 of 1 | Marietta, GA | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477177954) |
-| 79 | Lockheed Martin | Manufacturing Engineering Intern | 1 of 1 | 2 of 2 | Courtland, AL | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477909840) |
 | 79 | Lockheed Martin | Service Life Analysis Engineer Intern | 4 of 5 | 1 of 1 | Marietta, GA | 2026-11-17 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477989018) |
 | 76 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Interceptor and Sensor Technology (Group 03-38) | – | – | Lexington, MA, US | 2026-11-21 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Interceptor-and-Sensor-Technology-%28Group-03-38%29-MA-02420/1433606100/) |
 | 76 | Lockheed Martin | Test Engineer Intern | 2 of 3 | 3 of 3 | Littleton, CO | 2026-11-19 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478038620) |
+| 76 | Lockheed Martin | Test Engineer Intern | 2 of 3 | 3 of 3 | Littleton, CO | 2026-11-19 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477892880) |
+| 76 | Intuitive Machines | Mechanisms Engineering Intern | – | 2 of 2 | Glen Burnie, MD | 2026-11-20 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207519357554_251) |
+| 76 | Intuitive Machines | Stress Analysis Intern | 2 of 5 | 3 of 3 | Houston, TX | 2026-11-17 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207571416394_128) |
+| 76 | Shield AI (shield) | 2027 Summer Intern - Aerostructures Intern - 6472 - 6427 - 6415 | 2 of 5 | 3 of 3 | Seattle, WA, US | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/shield/13a615e3-acc0-4e5e-a829-51a54dde80ed) |
 <!-- JOBS:END -->
 
 ## Expected soon
@@ -127,7 +127,6 @@ history fills more of that in.
 
 | Expected | Company | Role | For | Last cycle's posting date | Career site |
 |---|---|---|---|---|---|
-| ~2026-11-08 (due now) | Leidos | AI Explainability Engineer Intern | Summer 2027 | 2024-11-08 | [Open](https://leidos.wd5.myworkdayjobs.com/External) |
 | ~2026-11-13 (due now) | Northrop Grumman | Engineering Intern - Radford VA | Summer 2027 | 2025-11-13 | [Open](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site) |
 | ~2026-11-21 (due now) | Leidos | Aerospace AI/ML Intern | Summer 2027 | 2025-11-11 | [Open](https://leidos.wd5.myworkdayjobs.com/External) |
 | ~2026-11-21 (due now) | Northrop Grumman | Engineering Intern | Summer 2027 | 2025-11-21 | [Open](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site) |
@@ -142,6 +141,7 @@ history fills more of that in.
 | ~2026-12-16 | Draper | Electronics Integration & Test Intern | Summer 2027 | 2025-12-16 | [Open](https://draper.wd5.myworkdayjobs.com/Draper_Careers) |
 | ~2026-12-17 | Parsons | Exploitation – And Analysis Engineer Intern - Test | Summer 2027 | 2024-12-17 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
 | ~2027-01-01 | Parsons | Computer Engineer Intern | Summer 2027 | 2025-11-25 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
+| ~2027-01-02 | Skyryse | Systems Test Engineering Intern | Summer 2027 | 2025-10-24 | [Open](https://job-boards.greenhouse.io/skyryse) |
 <!-- PREDICTED:END -->
 
 ---
