@@ -510,10 +510,10 @@
   }
  },
  "report": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "added": [],
   "states": {
-   "active": 541,
+   "active": 542,
    "candidate": 8,
    "covered": 7,
    "repair": 3,
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 12,
+    "fails": 13,
     "error": "HTTP 404",
-    "next_try": "2026-12-14",
+    "next_try": "2026-12-15",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -638,7 +638,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "since": "",
     "moved_to": ""
    },
@@ -790,15 +790,6 @@
     ]
    },
    {
-    "host": "careers.viasat.com",
-    "count": 3,
-    "companies": [
-     "Inmarsat Plc",
-     "RigNet",
-     "Viasat"
-    ]
-   },
-   {
     "host": "ca.linkedin.com",
     "count": 2,
     "companies": [
@@ -915,6 +906,13 @@
     "count": 1,
     "companies": [
      "Peak Energy"
+    ]
+   },
+   {
+    "host": "amazon.jobs",
+    "count": 1,
+    "companies": [
+     "Amazon"
     ]
    }
   ],

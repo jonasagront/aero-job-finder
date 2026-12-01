@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-11-27",
+  "10x Genomics": "2026-12-01",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2026-11-30",
   "AMCA": "2026-11-21",
@@ -70,7 +70,9 @@
   "Astranis": "2026-11-30",
   "Astroforge": "2026-11-30",
   "Astrolab": "2026-11-30",
-  "Astronics": "2026-11-30"
+  "Astronics": "2026-11-30",
+  "Astroscale": "2026-12-01",
+  "AtkinsRéalis": "2026-12-01"
  },
  "runs": [
   {
@@ -1007,6 +1009,37 @@
     {
      "source": "Atomic Semi",
      "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "boards": [
+    {
+     "source": "Astroscale",
+     "kind": "bamboohr",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 1
+    },
+    {
+     "source": "AtkinsRéalis",
+     "kind": "workday",
+     "in_scope": 2,
+     "found": 2,
+     "misses": [],
+     "read": "full list of every opening",
+     "openings": 2000
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
      "in_scope": 0,
      "found": 0,
      "misses": [],
