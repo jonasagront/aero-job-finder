@@ -299,8 +299,8 @@ def record_results(found: dict, status: list[dict], today: str, company_sites: d
     added = []
     for s in status:
         hit = by_label.get(s["name"])
-        if not hit or s.get("waiting"):
-            continue
+        if not hit or s.get("waiting") or s.get("throttled"):
+            continue  # a board skipped because its hiring system was rate-limiting the run isn't failing
         key, e = hit
         if s["ok"]:
             e.update(fails=0, last_ok=today)

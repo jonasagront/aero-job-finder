@@ -25,6 +25,11 @@ class FetchError(Exception):
         self.status = status  # the HTTP status, when the site answered with an error
 
 
+class Throttled(FetchError):
+    """A hiring system is rate-limiting the whole run (see the breaker below), so the
+    request was skipped. Not the site's fault: it doesn't count as the source failing."""
+
+
 # Hosts that rate-limit busy scans (HTTP 429): at most this many requests at once, spaced at
 # least this many seconds apart, per host. Workday's limit is per company site; reading a
 # big site to its last page is fine at this pace. The gap doubles (up to 3 s) after a 429.
@@ -75,6 +80,67 @@ def backoff(attempt: int, cap: float = 30.0) -> float:
     return min(cap, 1.5 * 2 ** attempt) + random.uniform(0, 0.75)
 
 
+# ---------------------------------------------------------------- breaker
+# Workday sometimes rate-limits the whole cloud machine a run is on (Dec 2 2026: every one of
+# ~190 Workday sites answered 429/503 all run). Each site then spent ~75 s in retries, the
+# run blew through the workflow's 40 minutes and published nothing. So: after TRIP_AFTER
+# throttled answers in a row (429/503) from at least TRIP_HOSTS different sites of one
+# hiring system, its requests fail at once (Throttled) for COOL_OFF seconds; then requests
+# go through again, and one more throttled answer trips it straight back. Any good answer
+# from that system resets the count.
+FAMILIES = {"myworkdayjobs.com": "Workday", "myworkdaysite.com": "Workday"}
+TRIP_AFTER = 10
+TRIP_HOSTS = 3
+COOL_OFF = 240.0
+_streak: dict[str, list[str]] = {}    # family -> hosts of the throttled answers in a row
+_open_until: dict[str, float] = {}    # family -> monotonic time its requests resume
+_tripped: dict[str, int] = {}         # family -> times it tripped this run (for the log)
+
+# time.monotonic() after which a 429/503 isn't waited out and retried (run.py sets it to the
+# end of the collect phase), so a slow run still finishes and publishes
+NO_WAIT_AFTER: float | None = None
+
+
+def _family(url_or_host: str) -> str | None:
+    host = urlparse(url_or_host).netloc.lower() if "/" in url_or_host else url_or_host.lower()
+    return next((f for suffix, f in FAMILIES.items() if host == suffix or host.endswith("." + suffix)), None)
+
+
+def throttled(url: str) -> bool:
+    """True while url's hiring system is rate-limiting the run (the breaker is open)."""
+    fam = _family(url)
+    return bool(fam) and time.monotonic() < _open_until.get(fam, 0.0)
+
+
+def note_answer(url: str, code: int) -> None:
+    """Count a throttled answer (429/503) towards the breaker, or reset it on a good one."""
+    fam = _family(url)
+    if not fam:
+        return
+    with _slots_lock:
+        if code in (429, 503):
+            # The streak outlives the cool-off, so after it one more throttled answer re-trips
+            streak = _streak.setdefault(fam, [])
+            streak.append(urlparse(url).netloc.lower())
+            if len(streak) >= TRIP_AFTER and len(set(streak)) >= TRIP_HOSTS:
+                if time.monotonic() >= _open_until.get(fam, 0.0):
+                    _tripped[fam] = _tripped.get(fam, 0) + 1
+                _open_until[fam] = time.monotonic() + COOL_OFF
+        elif 200 <= code < 400:
+            _streak[fam] = []
+            _open_until[fam] = 0.0
+
+
+def breaker_report() -> dict[str, int]:
+    """{hiring system: times its breaker tripped this run}."""
+    return dict(_tripped)
+
+
+def _throttled_error(url: str) -> Throttled:
+    return Throttled(f"{_family(url)} is rate-limiting the scan's server right now: skipped this run "
+                     "(its postings from the last run stay on the page)", 429)
+
+
 def request(url: str, method: str = "GET", data=None, headers: dict | None = None,
             timeout: int = 25, retries: int = 2) -> str:
     hdrs = {"User-Agent": USER_AGENT, "Accept": "application/json", "Accept-Encoding": "gzip"}
@@ -86,6 +152,8 @@ def request(url: str, method: str = "GET", data=None, headers: dict | None = Non
         hdrs["Content-Type"] = "application/json"
     last: Exception = FetchError("unknown error")
     for attempt in range(retries + 1):
+        if throttled(url):
+            raise _throttled_error(url)
         try:
             req = urllib.request.Request(url, data=body, headers=hdrs, method=method)
             with _slot(url):
@@ -94,17 +162,24 @@ def request(url: str, method: str = "GET", data=None, headers: dict | None = Non
                     raw = resp.read()
                     if resp.headers.get("Content-Encoding") == "gzip":
                         raw = gzip.decompress(raw)
+                    note_answer(url, resp.status)
                     return raw.decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             last = FetchError(f"HTTP {e.code}", e.code)
+            note_answer(url, e.code)
             if e.code in (400, 401, 403, 404, 405, 410, 422):
                 break  # retrying won't help
             if e.code == 429:
                 _slow_down(url)
-            if e.code in (429, 503) and attempt < retries:  # busy or rate limited: wait as asked, then retry
-                wait = e.headers.get("Retry-After", "")
-                time.sleep(min(60, int(wait)) if wait.isdigit() else backoff(attempt + 2))
-                continue
+            if e.code in (429, 503):
+                if throttled(url):
+                    raise _throttled_error(url) from e
+                if NO_WAIT_AFTER is not None and time.monotonic() > NO_WAIT_AFTER:
+                    break  # past the collect phase: not worth waiting out
+                if attempt < retries:  # busy or rate limited: wait as asked, then retry
+                    wait = e.headers.get("Retry-After", "")
+                    time.sleep(min(60, int(wait)) if wait.isdigit() else backoff(attempt + 2))
+                    continue
         except Exception as e:  # timeouts, DNS, bad SSL...
             last = FetchError(str(e) or e.__class__.__name__)
         if attempt < retries:

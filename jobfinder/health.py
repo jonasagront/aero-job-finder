@@ -69,8 +69,8 @@ def update(health: dict, status: list[dict], stamp: str) -> None:
             rec["careers"] = s["careers"]
         if str(s.get("error", "")).startswith("skipped:") and not s.get("waiting"):
             code = "off"
-        elif s.get("waiting"):
-            code = "skip"
+        elif s.get("waiting") or s.get("throttled"):
+            code = "skip"  # waiting for a retry, or its hiring system was rate-limiting the run
         elif not s["ok"]:
             code = "fail"
         else:

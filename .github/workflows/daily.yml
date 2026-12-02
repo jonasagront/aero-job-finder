@@ -2,24 +2,60 @@ name: Daily job scan
 
 on:
   schedule:
-    # Every 5 hours: 00:15, 05:15, 10:15, 15:15 and 20:15 UTC (7:15 PM, 12:15 AM, 5:15 AM, 10:15 AM
-    # and 3:15 PM Eastern in winter, an hour later in summer). A day isn't a multiple of 5 hours,
-    # so the last gap each day is 4 hours. GitHub often starts scheduled runs a few minutes late.
-    - cron: "15 */5 * * *"
-  workflow_dispatch:         # adds a "Run workflow" button in the Actions tab
+    # GitHub only starts scheduled runs when it has spare capacity: with one trigger every
+    # 5 hours, about 3 in 5 never fired (Nov-Dec 2026: 1-2 scans a day). So it knocks every
+    # hour, at an off-peak minute, and the gate below starts a scan only when the last
+    # published one is at least MIN_GAP_MINUTES old. Result: a scan about every 3-4 hours.
+    - cron: "41 * * * *"
+  workflow_dispatch:         # adds a "Run workflow" button in the Actions tab (always scans)
 
 permissions:
   contents: write
+  actions: read              # the gate looks for a scan that's already running
 
-concurrency:
-  group: job-scan
-  cancel-in-progress: false
+env:
+  MIN_GAP_MINUTES: 170
 
 jobs:
-  scan:
+  gate:
     runs-on: ubuntu-latest
-    # A scan takes about 10-15 minutes; run.py skips its optional coverage audit past 22.
-    timeout-minutes: 40
+    timeout-minutes: 3
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - name: Scan now?
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "Started by hand: scanning."; echo "go=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          busy=$(gh run list --workflow daily.yml --limit 20 --json databaseId,status \
+            --jq "[.[] | select(.databaseId != ${{ github.run_id }} and .status != \"completed\")] | length")
+          if [ "$busy" != "0" ]; then
+            echo "A scan is already running or queued: skipping."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          last=$(gh api "repos/$GH_REPO/commits?path=data/last_status.json&per_page=1" --jq '.[0].commit.committer.date')
+          age=$(( ($(date -u +%s) - $(date -u -d "$last" +%s)) / 60 ))
+          echo "Last published scan: $last ($age min ago)."
+          if [ "$age" -lt "$MIN_GAP_MINUTES" ]; then
+            echo "Too soon: skipping."; echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  scan:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: job-scan
+      cancel-in-progress: false
+    # A scan takes about 10-15 minutes. run.py stops turning pages at 24 and stops waiting out
+    # rate limits then too; when Workday rate-limits the runner it skips Workday for the run.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -32,6 +68,7 @@ jobs:
 
       - name: Scan for internships
         env:
+          PYTHONUNBUFFERED: "1"  # log lines show when each source really finished
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
@@ -57,5 +94,5 @@ jobs:
             echo "No changes today."
           else
             git commit -m "Job scan $(date -u +%Y-%m-%d)"
-            git push
+            git push || (git pull --rebase && git push)
           fi

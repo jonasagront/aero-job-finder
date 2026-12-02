@@ -2,7 +2,7 @@
 engineering internship found (All opportunities).
 
 Run locally with:   python run.py
-GitHub Actions runs this every 5 hours and publishes docs/index.html.
+GitHub Actions runs this about every 3 hours and publishes docs/index.html.
 """
 from __future__ import annotations
 
@@ -27,7 +27,8 @@ from jobfinder.quals import QualChecker
 from jobfinder.render import build_page, track_info, update_readme
 from jobfinder.sources import (LIST_ITEMS, fetch_all, fetch_description, fetch_posted_date, posting_closed,
                                source_tasks)
-from jobfinder.util import FetchError, job_key
+from jobfinder import util
+from jobfinder.util import FetchError, Throttled, job_key
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -157,6 +158,7 @@ def main() -> int:
     # Past this point collectors stop turning pages (their sources count as partial), so a run
     # slowed by rate limits still publishes well inside the workflow's 40 minutes
     sources_mod.DEADLINE = time.monotonic() - (time.time() - t0) + COLLECT_MINUTES * 60
+    util.NO_WAIT_AFTER = sources_mod.DEADLINE  # past it, rate-limited requests aren't waited out
     sources_mod.MAX_AGE_DAYS = max_age  # Workday sites are read newest first down to this age
     raw, status = fetch_all(scan_cfg, keep=keep_fetch)
     for s in status:
@@ -165,6 +167,9 @@ def main() -> int:
             s["found"] = True
     status += waiting
     print(f"   sources read in {minutes():.1f} min")
+    n_thr = sum(1 for s in status if s.get("throttled"))
+    for fam, times in util.breaker_report().items():
+        print(f"   {fam} rate-limited this run's server ({times}x): {n_thr} sources skipped, their last postings kept")
 
     # Postings on lists, by company: where each company hires now (for boards that moved)
     # and which hiring systems the scan can't read yet (the discovery report)
@@ -298,6 +303,8 @@ def main() -> int:
     def get_desc(j):
         try:
             return j, fetch_description(j["url"])
+        except Throttled:
+            return j, None  # its site was rate-limiting the run: try again next run
         except (FetchError, ValueError):
             return j, ""
 
@@ -309,7 +316,7 @@ def main() -> int:
                 desc_cache[j["key"]] = text[:12000]
                 misses.pop(j["key"], None)
                 got += 1
-            else:
+            elif text is not None:
                 misses[j["key"]] = today
     print(f"3) Loaded {got} full descriptions ({len(lookup)} tried)")
 
@@ -330,6 +337,8 @@ def main() -> int:
     def get_date(j):
         try:
             return j, fetch_posted_date(j["url"])
+        except Throttled:
+            return j, None  # its site was rate-limiting the run: try again next run
         except (FetchError, ValueError):
             return j, ""
 
@@ -340,7 +349,7 @@ def main() -> int:
                 j["posted"] = posted
                 date_misses.pop(j["key"], None)
                 on_page += 1
-            else:
+            elif posted is not None:
                 date_misses[j["key"]] = today
     from_list = 0
     for j in undated:

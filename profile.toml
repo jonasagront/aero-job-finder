@@ -103,7 +103,7 @@ seasons = ["summer", "fall"]
 # delivery channel's secrets in the repo (see README, "Daily digest"). Every scan writes
 # the digest it would send to data/digest_preview.md either way, so you can check it first.
 enabled = false
-# Sent on the first scan at or after this hour, Eastern time (scans run about every 5 hours)
+# Sent on the first scan at or after this hour, Eastern time (scans run about every 3 hours)
 hour = 9
 
 [ai]

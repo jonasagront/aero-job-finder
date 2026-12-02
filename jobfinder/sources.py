@@ -28,7 +28,8 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from .util import FetchError, _slot, _wait_turn, get_json, html_to_text, parse_ats_url, post_json, request, strip_tracking
+from .util import (FetchError, Throttled, _slot, _wait_turn, get_json, html_to_text, note_answer, parse_ats_url,
+                   post_json, request, strip_tracking, throttled)
 
 
 # sources.toml sections that are one company's own career board
@@ -456,6 +457,8 @@ WD_TERMS = ("intern", "internship", "coop", "student", "trainee")
 def _workday_down(page_root: str, err: FetchError) -> FetchError:
     """A clearer error when Workday shows its maintenance page for the site, which happens
     when a company leaves Workday (Symbotic, Nov 2026) or during outages."""
+    if isinstance(err, Throttled):
+        return err
     code, body = _answer(page_root, accept="text/html")
     if "maintenance-page" in body or ("wdayLogo" in body and code >= 400):
         return FetchError("Workday shows its maintenance page for this site: an outage, or the company "
@@ -2061,6 +2064,8 @@ def run_source(name: str, label: str, fn) -> tuple[list[dict], dict]:
         jobs = []
         st = {"name": name, "kind": label, "ok": False, "complete": False, "count": 0, "interns": 0,
               "error": str(e)[:200], "notes": rep.notes[:6]}
+        if isinstance(e, Throttled) or isinstance(e.__cause__, Throttled):
+            st["throttled"] = True  # skipped, not broken: discovery doesn't count it as a failure
     finally:
         _local.scan = None
     st["seconds"] = round(time.time() - t0, 1)
@@ -2227,13 +2232,17 @@ def fetch_page_description(url: str) -> str:
 def _answer(url: str, accept: str = "application/json") -> tuple[int, str]:
     """(HTTP status, start of the body) without raising on error statuses; (0, "") when the
     site can't be reached."""
+    if throttled(url):
+        return 0, ""  # its hiring system is rate-limiting the run: unclear, like a timeout
     req = urllib.request.Request(url, headers={**_PAGE_HEADERS, "Accept": accept, "Accept-Encoding": "identity"})
     try:
         with _slot(url):
             _wait_turn(url)  # same pacing as request() on sites that rate-limit
         with urllib.request.urlopen(req, timeout=20) as resp:
+            note_answer(url, resp.status)
             return resp.status, resp.read(200_000).decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
+        note_answer(url, e.code)
         try:
             return e.code, e.read(20_000).decode("utf-8", "replace")
         except Exception:  # noqa: BLE001 - the status is what matters

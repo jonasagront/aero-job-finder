@@ -1,6 +1,6 @@
 # Aero Job Finder
 
-Every 5 hours this repo scans company career sites and internship lists for
+About every 3 hours this repo scans company career sites and internship lists for
 engineering internships, scores each one against my resume, and publishes the
 results to a page I can open on my phone.
 
@@ -171,7 +171,7 @@ history fills more of that in.
 2. Click **Daily job scan** on the left, then **Run workflow → Run workflow**.
 3. Wait about 5 minutes for a green check mark. Your page updates a minute or two after that.
 
-From then on it runs by itself every 5 hours.
+From then on it runs by itself about every 3 hours (the workflow checks hourly and scans when the last scan is 3 hours old; GitHub skips some of its scheduled starts, so gaps of 4 hours happen).
 
 ---
 
@@ -198,7 +198,7 @@ pages, and any sources that are failing. Every scan writes what it would send to
 prints the same thing locally). Nothing is ever sent until **both**:
 
 1. `enabled = true` under `[notify]` in `profile.toml` (`hour` sets the earliest Eastern hour it goes
-   out; scans run about every 5 hours, so it goes on the first scan after that hour), and
+   out; scans run about every 3 hours, so it goes on the first scan after that hour), and
 2. at least one channel's secrets are set:
    - **Email:** `SMTP_HOST`, `SMTP_USERNAME`, `SMTP_PASSWORD`, `DIGEST_TO` (optional `SMTP_PORT`,
      default 587 with STARTTLS, and `DIGEST_FROM`). For Gmail: host `smtp.gmail.com` and an
@@ -325,7 +325,7 @@ they don't change the score.
 | `tests/` | Checks for the 15-day limit, pagination, partial sources, low-score retention, undated postings, first-seen dates and duplicates (`python -m unittest discover tests`; the workflow runs them before each scan) |
 | `docs/index.html` | The job page (rebuilt every run) |
 | `data/` | Saved results: `jobs.json` (the page's postings), `seen.json` (when each posting was first found), `history.json` (every posting seen, for the Predicted tab), `source_health.json` and `last_status.json` (how each source did), `discovered_boards.json` and `discovery.json` (found boards, repair queue, name lookups), `coverage_audit.json`, `rejections.json`, `programs.json` (page checks), `digest_preview.md` and `notify_log.json` |
-| `.github/workflows/daily.yml` | The schedule (every 5 hours) |
+| `.github/workflows/daily.yml` | The schedule (checks hourly, scans about every 3 hours) |
 
 **Note:** GitHub pauses scheduled runs in repos with no activity for 60 days. If that ever
 happens, GitHub emails you; open the Actions tab and re-enable the workflow.

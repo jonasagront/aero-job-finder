@@ -1352,7 +1352,7 @@ function renderStat(){
 const STATE = {ok:'read fully', partial:'partial', failed:'failed', stale:'stale', off:'needs setup'};
 function renderStatusBody(){
   const k = C.counts || {}, sus = D.sources.filter(s => s.suspicious);
-  let h = `<p>Last update: <b>${esc(D.updated_label)}</b>. Sources are read every 5 hours. Listings stay for ${D.max_age} days, counted from the posting date or, when no date is known, from the day the scan first found them.</p>`;
+  let h = `<p>Last update: <b>${esc(D.updated_label)}</b>. Sources are read about every 3 hours. Listings stay for ${D.max_age} days, counted from the posting date or, when no date is known, from the day the scan first found them.</p>`;
   h += '<ul class="ds-sum">' + ['ok', 'partial', 'failed', 'stale', 'off'].filter(s => k[s]).map(s => `<li class="c-${s}"><b>${nf(k[s])}</b>&nbsp;${STATE[s]}</li>`).join('') +
     (sus.length ? `<li class="c-failed">${ICON.warn}<b>${sus.length}</b>&nbsp;unexpected drop${sus.length > 1 ? 's' : ''}</li>` : '') + '</ul>';
   const bad = D.sources.filter(s => s.state && s.state !== 'ok' || s.suspicious)
@@ -1831,7 +1831,7 @@ document.addEventListener('keydown', e => {
 // ---------- footer and start
 const okN = D.sources.filter(s => s.ok).length;
 $('browseSub').textContent = D.sources.length ? `Engineering internships from the last ${D.max_age} days, found on ${nf(okN)} career sites and lists and scored against your resume.` : 'Waiting for the first scan.';
-$('foot').textContent = `${nf(D.sources.length)} sources checked every 5 hours. Fit scores are keyword-based estimates. Always read the posting before applying.`;
+$('foot').textContent = `${nf(D.sources.length)} sources checked about every 3 hours. Fit scores are keyword-based estimates. Always read the posting before applying.`;
 renderStat();
 // Come back to the same place after a reload (or after the browser drops the page while you're on a company's site)
 const SKEY = 'ajf-scroll';

@@ -10,7 +10,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from jobfinder import digest, discover, programs, sources  # noqa: E402
+from jobfinder import digest, discover, programs, sources, util  # noqa: E402
 from jobfinder.util import FetchError  # noqa: E402
 
 
@@ -181,6 +181,61 @@ class Pagination(unittest.TestCase):
         self.assertTrue(st["ok"])
         self.assertFalse(st["complete"])
         self.assertEqual(jobs[0]["source_id"], "S")
+
+
+class Breaker(unittest.TestCase):
+    """Workday rate-limiting the whole runner (Dec 2 2026) must not eat the run."""
+
+    def setUp(self):
+        for d in (util._streak, util._open_until, util._tripped):
+            d.clear()
+
+    tearDown = setUp
+
+    def _answers(self, n_hosts: int, per_host: int, code: int = 429):
+        for i in range(per_host):
+            for h in range(n_hosts):
+                util.note_answer(f"https://t{h}.wd1.myworkdayjobs.com/wday/cxs/t{h}/S/jobs", code)
+
+    def test_trips_on_many_sites_and_fails_fast(self):
+        self._answers(n_hosts=5, per_host=2)
+        url = "https://other.wd5.myworkdayjobs.com/wday/cxs/other/S/jobs"
+        self.assertTrue(util.throttled(url))
+        with mock.patch("urllib.request.urlopen") as op, mock.patch("time.sleep") as sl:
+            with self.assertRaises(util.Throttled):
+                util.post_json(url, {}, retries=4)
+        op.assert_not_called()
+        sl.assert_not_called()
+        self.assertFalse(util.throttled("https://boards-api.greenhouse.io/v1/boards/x/jobs"))
+
+    def test_one_busy_site_does_not_trip(self):
+        self._answers(n_hosts=1, per_host=20)
+        self.assertFalse(util.throttled("https://t0.wd1.myworkdayjobs.com/x"))
+
+    def test_good_answer_resets(self):
+        self._answers(n_hosts=5, per_host=1)
+        util.note_answer("https://t9.wd1.myworkdayjobs.com/x", 200)
+        self._answers(n_hosts=5, per_host=1)
+        self.assertFalse(util.throttled("https://t0.wd1.myworkdayjobs.com/x"))
+
+    def test_cool_off_then_one_more_retrips(self):
+        self._answers(n_hosts=5, per_host=2)
+        util._open_until["Workday"] = 0.5  # cool-off over
+        self.assertFalse(util.throttled("https://t0.wd1.myworkdayjobs.com/x"))
+        self._answers(n_hosts=1, per_host=1)
+        self.assertTrue(util.throttled("https://t0.wd1.myworkdayjobs.com/x"))
+        self.assertEqual(util.breaker_report(), {"Workday": 2})
+
+    def test_throttled_source_is_skipped_not_failed(self):
+        self._answers(n_hosts=5, per_host=2)
+        _, st = sources.run_source("Acme", "Workday", lambda: sources.fetch_workday("a.wd1.myworkdayjobs.com", "E", "A"))
+        self.assertFalse(st["ok"])
+        self.assertTrue(st["throttled"])
+        self.assertIn("rate-limiting", st["error"])
+        found = {"workday:a/E": {"kind": "workday", "name": "Acme", "fails": 0, "state": "active",
+                                 "first_seen": "2026-11-01", "last_seen": "2026-11-01"}}
+        discover.record_results(found, [st], "2026-12-02")
+        self.assertEqual(found["workday:a/E"]["fails"], 0)
 
 
 class Discovery(unittest.TestCase):
