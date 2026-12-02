@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**302 Summer 2027 aerospace matches** (2 in Motorsports, 11 Fall 2027 near home, 1031 in All engineering, 154 leads without a direct link) as of Dec 1, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**301 Summer 2027 aerospace matches** (2 in Motorsports, 11 Fall 2027 near home, 1022 in All engineering, 183 leads without a direct link) as of Dec 2, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -99,9 +99,9 @@ history fills more of that in.
 | 85 | Busek | Northeastern University Coop - Engineering | 1 of 1 | 2.5 of 3 | Natick, MA | 2026-11-25 | [Apply](https://busek.applytojob.com/apply/9aQfqVda4Q/Northeastern-University-Coop--Engineering) |
 | 85 | Lockheed Martin | Satellite Operations Intern | 3.5 of 5 | 3 of 3 | Sunnyvale, CA | 2026-11-24 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477890213) |
 | 84 | Intuitive Machines | Structures and Design Intern | 3 of 5 | 3 of 3 | Houston, TX; Houston, TX | 2026-11-17 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207523114195_165) |
+| 83 | Lockheed Martin | Aerospace or Industrial Engineer (Aviation Safety & Airworthiness) - Intern 🆕 | 2 of 3 | 3 of 3 | Marietta, GA | 2026-12-02 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477970297) |
 | 82 | Scout Space | Mechanical Engineering Intern (Summer 2027) | 1 of 1 | 3 of 3 | Reston, VA | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489237008) |
-| 82 | The Aerospace Corporation | 2027 Communication Architectures Modeling and Analysis Engineering Grad Intern | – | 5 of 5 | El Segundo, CA | 2026-11-16 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Grad-Intern_R017010) |
-| 82 | The Aerospace Corporation | 2027 Communication Architectures Modeling and Analysis Engineering Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-11-16 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Undergraduate-Intern_R017009) |
+| 82 | Castelion | Spring/Summer 2027 Engineering Internships | 1 of 1 | 3.5 of 4 | Rio Rancho, NM; Torrance, CA | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4464192009) |
 | 81 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Space Systems Analysis and Test (Group 09-95) | 3 of 3 | – | Lexington, MA, US | 2026-11-17 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Space-Systems-Analysis-and-Test-%28Group-09-95%29-MA-02420/1441316600/) |
 | 81 | Airbus | #Discover I 2027-2028 Aerodynamics Intern | – | 4 of 4 | Getafe | 2026-11-17 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Aerodynamics-Intern_JR10458142) |
 | 80 | Lockheed Martin | Mechanical Engineer Intern | 3.5 of 6 | 4 of 4 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477812765) |
@@ -109,21 +109,21 @@ history fills more of that in.
 | 80 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Structural & Thermal-Fluids Engineering (Group Group 07-74) | – | 0.5 of 1 | Lexington, MA, US | 2026-11-19 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Structural-&-Thermal-Fluids-Engineering-%28Group-Group-07-74%29-MA-02420/1442417400/) |
 | 80 | MIT Lincoln Laboratory | Rapid Prototyping Aero/Mech Co-Op - Group 77 | – | 2 of 2 | Lexington, MA, US | 2026-11-20 | [Apply](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-AeroMech-Co-Op-Group-77-MA-02420/1423005300/) |
 | 80 | MIT Lincoln Laboratory | Structural & Thermal-Fluids Engineering Co-Op (Spring/Summer 2027) - Group 07-74 | – | 0.5 of 1 | Lexington, MA, US | 2026-11-18 | [Apply](https://careers.ll.mit.edu/job/Lexington-Structural-&-Thermal-Fluids-Engineering-Co-Op-%28SpringSummer-2027%29-Group-07-74-MA-02420/1451968600/) |
-| 79 | The Aerospace Corporation | 2027 Thermostructures Undergraduate Intern 🆕 | – | 5 of 5 | El Segundo, CA | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
-| 79 | Astrolab | Production Engineering Intern | 2 of 3 | 2 of 2 | Hawthorne, California | 2026-11-24 | [Apply](https://astrolab.pinpointhq.com/en/postings/83e7e8c4-dddf-4884-8b8e-39b03587f5de) |
+| 79 | The Aerospace Corporation | 2027 Thermostructures Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
+| 79 | Los Alamos National Laboratory | Mechanical Engineering Post-Bachelor Intern 🆕 | 3 of 5 | 3 of 3 | Los Alamos, NM | 2026-12-01 | [Apply](https://lanl.jobs/search/jobdetails/mechanical-engineering-post-bachelor-intern/3535e9e4-c560-44f8-bd8b-a90df3dd2d20) |
 | 79 | GE Aerospace | GE Aerospace Research - Composites Internship, 2027 | 6 of 7 | 1 of 2 | Niskayuna | 2026-11-17 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Composites-Internship--2027_R5043408) |
-| 79 | Lockheed Martin | Materials & Processes (M&P) Engineer - Intern | 2.5 of 3 | 1 of 1 | Marietta, GA | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477177954) |
-| 79 | Lockheed Martin | Manufacturing Engineering Intern | 1 of 1 | 2 of 2 | Courtland, AL | 2026-11-16 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477909840) |
 | 79 | Lockheed Martin | Service Life Analysis Engineer Intern | 4 of 5 | 1 of 1 | Marietta, GA | 2026-11-17 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477989018) |
 | 78 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 5 of 5 | US-FL-MELBOURNE-308 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886463) |
 | 78 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 5 of 5 | US-FL-MELBOURNE-311 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-311--1100-W-Hibiscus-Blvd--BLDG-311/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886455) |
 | 78 | The Aerospace Corporation | 2027 Mechanical Systems Undergraduate Intern | – | 5.5 of 7 | El Segundo, CA | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Mechanical-Systems-Undergraduate-Intern_R017302) |
+| 77 | ICEYE | Engineering Intern - HAPS | 2.5 of 4 | 2 of 2 | Valencia | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61) |
+| 76 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Interceptor and Sensor Technology (Group 03-38) | – | – | Lexington, MA, US | 2026-11-21 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Interceptor-and-Sensor-Technology-%28Group-03-38%29-MA-02420/1433606100/) |
 <!-- JOBS:END -->
 
 ## Expected soon
 
 <!-- PREDICTED:START -->
-**21 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
+**22 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
 
 | Expected | Company | Role | For | Last cycle's posting date | Career site |
 |---|---|---|---|---|---|
