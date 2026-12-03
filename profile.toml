@@ -23,8 +23,7 @@ coursework = []
 #   New this week    everything below that was posted in the last 7 days
 #   Summer 2027      aerospace (and mechanical) internships      -> [search]
 #   Motorsports      racing teams and motorsport companies      -> [motorsport]
-#   Fall 2027        any engineering, near home                  -> [fall]
-#   Fall 2027 co-ops any engineering, anywhere in the U.S.      -> [coop]
+#   Fall 2027 co-ops any engineering, within a 1 h drive of home -> [fall]
 #   All engineering  any engineering major, mechanical first     -> [broad]
 #   All opportunities  every engineering internship in the last max_age_days, any score,
 #                    term or U.S. place, with its own filters (min_score doesn't apply)
@@ -51,33 +50,29 @@ us_only = true
 aerospace_companies_only = true
 
 [fall]
-# Fall 2027 internships and co-ops within a radius of home, any engineering
-# discipline (mechanical and aerospace score highest). Fall co-ops are mostly
-# posted January to April, so expect this tab to be short until then.
+# The Fall 2027 co-op section (Summer 2027 is set: Raytheon, Tucson). Fall 2027
+# co-ops and internships within a 1-hour drive of home, any company, any engineering
+# discipline (mechanical and aerospace score highest). Postings that don't name a
+# term are kept when the title says co-op or fall ("Mechanical Engineering Co-op").
+# Fall co-ops are mostly posted January to April, so expect it to be short until then.
 enabled = true
 season = "fall"
 year = 2027
-home_name = "UCF"
-home_lat = 28.6024
-home_lon = -81.2001
-# Straight-line miles. 55 reaches Melbourne (51 mi: L3Harris, Northrop, Collins,
-# Embraer) and Palm Bay (54 mi); Titusville/KSC 24-34, Cape Canaveral 39, Daytona 43.
-radius_miles = 55
-# Remote postings can be done from anywhere, so they're included and tagged "Remote".
-include_remote = true
-min_score = 30
-
-[coop]
-# Fall 2027 co-ops and internships anywhere in the U.S. (Summer 2027 is set:
-# Raytheon, Tucson), any company, any engineering discipline with aerospace and
-# mechanical ranked first. Postings that don't name a term are kept only when the
-# title says co-op or fall ("Mechanical Engineering Co-op"), since those are
-# usually fall or spring/fall rotations. Use the search box and the State filter
-# on the page to narrow it. Most fall co-ops are posted January to April.
-enabled = true
-season = "fall"
-year = 2027
+# A rough point in east Orlando, not the street address (this repo is public)
+home_name = "home"
+home_lat = 28.52
+home_lon = -81.16
+# Drive time is estimated from straight-line miles: miles x road_factor / avg_mph,
+# plus overhead_minutes to get onto the highway. With these numbers 60 min is about
+# 46 straight-line miles: Melbourne (~59 min) is in; Palm Bay (~63), Daytona (~63),
+# Lakeland (~75) and Tampa are out. Raise max_drive_minutes to widen it.
+max_drive_minutes = 60
+road_factor = 1.3
+avg_mph = 65
+overhead_minutes = 5
 include_unstated_coop = true
+# Remote postings need no drive, so they're included and tagged "Remote".
+include_remote = true
 min_score = 30
 
 [broad]

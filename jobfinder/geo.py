@@ -48,6 +48,25 @@ def miles_between(a: tuple[float, float], b: tuple[float, float]) -> float:
     return 3958.8 * 2 * math.asin(math.sqrt(h))
 
 
+def drive_settings(fa: dict) -> tuple[float, float]:
+    """(minutes per straight-line mile, fixed minutes) from the [fall] section."""
+    return float(fa.get("road_factor", 1.3)) * 60 / float(fa.get("avg_mph", 65)), float(fa.get("overhead_minutes", 5))
+
+
+def drive_minutes(miles: float, fa: dict) -> int:
+    """A rough drive time for a straight-line distance (no traffic, highways where they go)."""
+    per_mile, fixed = drive_settings(fa)
+    return round(fixed + miles * per_mile)
+
+
+def radius_for(fa: dict) -> float:
+    """Straight-line miles for the section: from max_drive_minutes when set, else radius_miles."""
+    if fa.get("max_drive_minutes"):
+        per_mile, fixed = drive_settings(fa)
+        return (float(fa["max_drive_minutes"]) - fixed) / per_mile
+    return float(fa.get("radius_miles", 50))
+
+
 def nearest(location: str, home: tuple[float, float]) -> tuple[float, str] | None:
     """(miles, place) for the closest known place in a location string, or None."""
     best = None

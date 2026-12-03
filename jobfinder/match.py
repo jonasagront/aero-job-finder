@@ -4,8 +4,8 @@ it fits your resume.
 Sections ("tracks"):
   summer  Summer 2027, aerospace (and mechanical) work, aerospace companies
   motor   any 2027 term, engineering at racing teams and motorsport companies
-  fall    Fall 2027, any engineering, within a radius of home (or remote)
-  coop    Fall 2027, any engineering, anywhere in the U.S. (co-op titles with no term kept)
+  fall    Fall 2027 co-ops, any engineering, within a drive time of home (or remote);
+          co-op titles that name no term are kept
   broad   Summer 2027, any engineering major, mechanical ranked first
 
 Score out of 100, mostly from the posting's own qualification lists (quals.py):
@@ -31,7 +31,7 @@ from __future__ import annotations
 import datetime as dt
 import re
 
-from .geo import is_remote, nearest
+from .geo import drive_minutes, is_remote, nearest, radius_for
 from .sources import BOARD_KINDS
 from .util import compile_terms, hits
 
@@ -237,21 +237,16 @@ class Matcher:
                       "min_score": int(br.get("min_score", 30)), "relevance": "eng", "aero_only": False},
         }
         if fa.get("enabled", True) and "home_lat" in fa:
+            coop = bool(fa.get("include_unstated_coop", False))
             self.tracks["fall"] = {
                 "season": fa.get("season", "fall").lower(), "year": int(fa.get("year", self.year)),
-                # Kept so the page can offer them behind a checkbox, off by default
-                "keep_unstated": True, "min_score": int(fa.get("min_score", 30)), "relevance": "eng",
+                # Without the co-op rule, kept so the page can offer them behind a term filter;
+                # with it, a posting with no term stays only when its title says co-op or fall
+                "keep_unstated": not coop, "min_score": int(fa.get("min_score", 30)), "relevance": "eng",
                 "aero_only": False, "home": (float(fa["home_lat"]), float(fa["home_lon"])),
-                "radius": float(fa.get("radius_miles", 50)), "remote": bool(fa.get("include_remote", True)),
-            }
-        co = profile.get("coop", {})
-        if co.get("enabled", False):
-            # Fall co-ops anywhere: a posting with no term stays only when its title says co-op or fall
-            self.tracks["coop"] = {
-                "season": co.get("season", "fall").lower(), "year": int(co.get("year", self.year)),
-                "keep_unstated": False, "min_score": int(co.get("min_score", 30)), "relevance": "eng",
-                "aero_only": False,
-                **({"unstated_title": COOP_TITLE_RX} if co.get("include_unstated_coop", True) else {}),
+                "radius": radius_for(fa), "remote": bool(fa.get("include_remote", True)),
+                **({"unstated_title": COOP_TITLE_RX} if coop else {}),
+                **({"drive": fa} if fa.get("max_drive_minutes") else {}),
             }
         if mo.get("enabled", True) and (motor_names or self.motor_exact):
             # Race teams hire interns for the spring and fall too, so this section takes several terms
@@ -647,7 +642,7 @@ class Matcher:
                     continue
             status, label = self.season_for(job, full, tr)
             if status == "unstated" and tr.get("unstated_title") and tr["unstated_title"].search(title):
-                pass  # "Mechanical Engineering Co-op" with no term named: kept for the co-op section
+                pass  # "Mechanical Engineering Co-op" with no term named: kept for the Fall co-op section
             elif status == "other" or (status == "unstated" and not tr["keep_unstated"]):
                 reasons[name] = "different season" if status == "other" else "season not stated"
                 continue
@@ -670,6 +665,7 @@ class Matcher:
                 "season": status,
                 "season_label": label,
                 **({"miles": miles if miles is not None else "remote"} if "home" in tr else {}),
+                **({"drive_min": drive_minutes(miles, tr["drive"])} if miles is not None and "drive" in tr else {}),
             }
 
         # ---- All opportunities: the same score with no minimum, any term, any U.S. place

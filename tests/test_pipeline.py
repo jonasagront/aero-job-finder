@@ -135,20 +135,29 @@ class Matching(unittest.TestCase):
     def test_fall_coop_section(self):
         m = matcher()
         desc = "Currently enrolled students pursuing a degree in Aerospace Engineering. Design fixtures in SolidWorks."
-        far = dict(company="Generic Aero Co", location="Seattle, WA", description=desc)
-        # Fall 2027 anywhere in the U.S.: in the co-op section, not the near-home one
-        a, _ = m.analyze(job(title="Aerospace Engineering Co-op - Fall 2027", **far))
-        self.assertIn("coop", a["tracks"])
-        self.assertNotIn("fall", a["tracks"])
+        near = dict(company="Generic Aero Co", location="Orlando, FL", description=desc)
+        a, _ = m.analyze(job(title="Aerospace Engineering Co-op - Fall 2027", **near))
+        self.assertIn("fall", a["tracks"])
+        self.assertLessEqual(a["tracks"]["fall"]["drive_min"], 60)
+        # Within about an hour's drive: Melbourne yes; Palm Bay, Lakeland, Tampa, Seattle no
+        title = "Aerospace Engineering Co-op - Fall 2027"
+        a, _ = m.analyze(job(title=title, **{**near, "location": "Melbourne, FL"}))
+        self.assertIn("fall", a["tracks"])
+        for loc in ("Palm Bay, FL", "Lakeland, FL", "Tampa, FL", "Seattle, WA"):
+            a, _ = m.analyze(job(title=title, **{**near, "location": loc}))
+            self.assertNotIn("fall", a["tracks"], loc)
+        # Remote needs no drive
+        a, _ = m.analyze(job(title=title, **{**near, "location": "Remote"}))
+        self.assertIn("fall", a["tracks"])
         # A co-op title with no term named is kept; a plain intern title with no term is not
-        a, _ = m.analyze(job(title="Mechanical Engineering Co-op", **far))
-        self.assertIn("coop", a["tracks"])
-        a, _ = m.analyze(job(title="Mechanical Engineering Intern", **far))
-        self.assertNotIn("coop", a["tracks"])
+        a, _ = m.analyze(job(title="Mechanical Engineering Co-op", **near))
+        self.assertIn("fall", a["tracks"])
+        a, _ = m.analyze(job(title="Mechanical Engineering Intern", **near))
+        self.assertNotIn("fall", a["tracks"])
         # Another term named: out
         for t in ("Mechanical Engineering Co-op - Spring 2027", "Mechanical Engineering Intern - Summer 2027"):
-            a, _ = m.analyze(job(title=t, **far))
-            self.assertNotIn("coop", a["tracks"], t)
+            a, _ = m.analyze(job(title=t, **near))
+            self.assertNotIn("fall", a["tracks"], t)
 
     def test_terms(self):
         m = matcher()
