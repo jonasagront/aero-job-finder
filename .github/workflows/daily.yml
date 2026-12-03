@@ -6,7 +6,9 @@ on:
     # 5 hours, about 3 in 5 never fired (Nov-Dec 2026: 1-2 scans a day). So it knocks every
     # hour, at an off-peak minute, and the gate below starts a scan only when the last
     # published one is at least MIN_GAP_MINUTES old. Result: a scan about every 3-4 hours.
-    - cron: "41 * * * *"
+    # If scheduled runs stop showing up in the Actions tab (Dec 2-3 2026: none for a day after
+    # this cron was changed), edit this line and push: that makes GitHub register it again.
+    - cron: "47 * * * *"
   workflow_dispatch:         # adds a "Run workflow" button in the Actions tab (always scans)
 
 permissions:
