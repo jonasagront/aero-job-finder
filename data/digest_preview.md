@@ -1,4 +1,4 @@
-# 74 new internships, 1 deadline soon, 191 sources failing (Dec 3)
+# 77 new internships, 1 deadline soon, 191 sources failing (Dec 3)
 
 ## New since the last digest (best fits first)
 
@@ -17,9 +17,9 @@
 - **65** Toyota Research Institute: [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) · Cambridge, MA · posted 2026-12-03 · All engineering
 - **64** Starfish Space: [Mechanical Engineering Intern](https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d) · Tukwila, Washington · posted 2026-12-03 · All engineering
 - **63** First Citizens BancShares: [Model Risk/Validation Intern - Model Risk Management/Validation](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) · Raleigh, NC · listed 2026-12-03 on Simplify Summer 2027 list · All engineering
-- ...and 59 more
+- ...and 62 more
 
-All 93 newly found (19 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 95 newly found (18 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -47,7 +47,6 @@ All 93 newly found (19 only in All opportunities): https://jonasagront.github.io
 - General Dynamics IT: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://gdit.wd5.myworkdayjobs.com/External_Career_Site
 - Booz Allen Hamilton: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://bah.wd1.myworkdayjobs.com/BAH_Jobs
 - CACI: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://caci.wd1.myworkdayjobs.com/External
-- Siemens Energy: dropped from about 28 postings to 0
 - 2 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/
