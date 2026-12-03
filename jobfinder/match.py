@@ -247,7 +247,13 @@ class Matcher:
                 "radius": radius_for(fa), "remote": bool(fa.get("include_remote", True)),
                 **({"unstated_title": COOP_TITLE_RX} if coop else {}),
                 **({"drive": fa} if fa.get("max_drive_minutes") else {}),
+                # Roles your resume covers even when the title isn't engineering (see resume_fit)
+                **({"resume": True} if fa.get("resume_fit") else {}),
             }
+        # ---- Fall section only: titles outside engineering that it still takes when the
+        # description asks for enough of your skills ("Software Co-op" wanting Python and C++)
+        self.resume_titles = compile_terms(fa.get("resume_titles", [])) if fa.get("resume_fit") else []
+        self.resume_min = int(fa.get("resume_min_skill_points", 10))
         if mo.get("enabled", True) and (motor_names or self.motor_exact):
             # Race teams hire interns for the spring and fall too, so this section takes several terms
             terms = [(t.split()[0].lower(), int(t.split()[1])) for t in mo.get("terms", [f"summer {self.year}"])]
@@ -276,6 +282,53 @@ class Matcher:
         if hits(self.exclude, t) and not hits(self.t_strong, t):
             return False, "not an engineering role"
         return True, ""
+
+    def resume_title(self, title: str) -> bool:
+        """A title the normal checks call non-engineering that the Fall section can still take
+        on your skills (resume_titles in [fall]), e.g. software, data or analytics roles."""
+        t = (title or "").lower()
+        return bool(self.resume_titles) and bool(hits(self.resume_titles, t)) and not hits(self.exclude_always, t)
+
+    def near_home(self, location: str) -> bool:
+        """Within the Fall section's drive of home, or remote (when it takes remote)."""
+        tr = self.tracks.get("fall")
+        if not tr:
+            return False
+        near = nearest(location or "", tr["home"])
+        return bool(near and near[0] <= tr["radius"]) or (tr["remote"] and is_remote(location or ""))
+
+    def skill_points(self, full: str, d: str) -> tuple[list, list, list, int]:
+        """(matched, related, gaps, points 0-35): how much of your resume a posting asks for."""
+        matched, related, gaps = [], [], []
+        related_terms = set()
+        weight = 0.0
+        for s in self.skills:
+            found = hits(s["aliases"], full)
+            if found:
+                matched.append(s["name"])
+                # A posting that mentions a skill several ways leans on it hard
+                weight += s["weight"] * (1 + 0.5 * min(2, len(found) - 1))
+            else:
+                rel = hits(s["related"], full)
+                if rel:
+                    tool = rel[0].rstrip("*")
+                    tool = tool.upper() if len(tool) <= 5 else tool.title()
+                    related.append(f"{tool} (close to {s['name']})")
+                    related_terms.update(r.rstrip("*") for r in rel)
+                    weight += s["weight"] / 2
+        for g in self.gaps:
+            g_hits = hits(g["aliases"], d)
+            if g_hits and not (set(h.rstrip("*") for h in g_hits) <= related_terms):
+                gaps.append(g["name"])
+        return matched, related, gaps, min(35, round(weight * 3.5))
+
+    def resume_fits(self, title: str, desc: str, location: str) -> bool:
+        """Cheap pre-check for the Fall section's skills path: near home, with a description
+        that asks for at least resume_min_skill_points of your skills."""
+        if not (self.resume_titles and desc and self.near_home(location)):
+            return False
+        d = desc.lower()
+        return self.skill_points(f"{(title or '').lower()}\n{d}", d)[3] >= self.resume_min
 
     @staticmethod
     def intern_status(title: str, desc: str = "", emp: str = "") -> tuple[str, str]:
@@ -515,7 +568,9 @@ class Matcher:
         if istatus == "no":
             return None, inote or "not an internship"
         ok, why = self.title_excluded(title)
-        if not ok:
+        # "Software Engineering Co-op": not engineering by title, but the Fall section can take it on skills
+        via_resume = not ok and why == "not an engineering role" and self.resume_title(title)
+        if not ok and not via_resume:
             return None, why
 
         # Too old?
@@ -533,30 +588,10 @@ class Matcher:
             return None, "outside the U.S."
 
         # ---- skills (0-35)
-        matched, related, gaps = [], [], []
-        related_terms = set()
         if desc:
-            weight = 0.0
-            for s in self.skills:
-                found = hits(s["aliases"], full)
-                if found:
-                    matched.append(s["name"])
-                    # A posting that mentions a skill several ways leans on it hard
-                    weight += s["weight"] * (1 + 0.5 * min(2, len(found) - 1))
-                else:
-                    rel = hits(s["related"], full)
-                    if rel:
-                        tool = rel[0].rstrip("*")
-                        tool = tool.upper() if len(tool) <= 5 else tool.title()
-                        related.append(f"{tool} (close to {s['name']})")
-                        related_terms.update(r.rstrip("*") for r in rel)
-                        weight += s["weight"] / 2
-            for g in self.gaps:
-                g_hits = hits(g["aliases"], d)
-                if g_hits and not (set(h.rstrip("*") for h in g_hits) <= related_terms):
-                    gaps.append(g["name"])
-            skills_pts = min(35, round(weight * 3.5))
+            matched, related, gaps, skills_pts = self.skill_points(full, d)
         else:
+            matched, related, gaps = [], [], []
             skills_pts = 12  # unknown: neutral
 
         # ---- eligibility (0-25), before the season (which differs by section)
@@ -620,7 +655,11 @@ class Matcher:
                 disc = (inferred, pts, 0)
                 rel_note = "Field taken from the majors the description lists"
         tracks, reasons = {}, {}
+        used_resume = False
         for name, tr in self.tracks.items():
+            if via_resume and not tr.get("resume"):
+                reasons[name] = "not an engineering role"
+                continue
             if istatus != "yes":
                 # Possible student programs stay out of the curated sections (All opportunities only)
                 reasons[name] = "unclear whether it's a student role"
@@ -647,7 +686,12 @@ class Matcher:
                 reasons[name] = "different season" if status == "other" else "season not stated"
                 continue
             fit = (self.aero_relevance(t, d, bool(desc), aero_co) if tr["relevance"] == "aero"
-                   else self.eng_relevance(disc, d, motor if tr.get("motor_only") else aero_co))
+                   else None if via_resume else self.eng_relevance(disc, d, motor if tr.get("motor_only") else aero_co))
+            resume_here = False
+            if fit is None and tr.get("resume") and desc and skills_pts >= self.resume_min:
+                # Not an engineering title, but it asks for enough of your skills: ranked below
+                # engineering work (fit capped at 30 of 40)
+                fit, resume_here = min(30, skills_pts), True
             if fit is None:
                 reasons[name] = "not aerospace" if tr["relevance"] == "aero" else "not engineering"
                 continue
@@ -657,6 +701,7 @@ class Matcher:
             if score < tr["min_score"]:
                 reasons[name] = f"low score ({score}; this section starts at {tr['min_score']})"
                 continue
+            used_resume = used_resume or resume_here
             tracks[name] = {
                 "score": score,
                 "tier": tier_of(score),
@@ -669,10 +714,15 @@ class Matcher:
             }
 
         # ---- All opportunities: the same score with no minimum, any term, any U.S. place
-        fits = [f for f in (self.aero_relevance(t, d, bool(desc), aero_co),
-                            self.eng_relevance(disc, d, aero_co or motor)) if f is not None]
+        fits = [] if via_resume else [f for f in (self.aero_relevance(t, d, bool(desc), aero_co),
+                                                  self.eng_relevance(disc, d, aero_co or motor)) if f is not None]
         if not fits and not tracks:
             return None, "not engineering"
+        if used_resume:
+            # The page shows why a non-engineering title is here
+            flags.append({"kind": "good", "label": "Fits your skills: " + ", ".join(matched[:3])})
+            if via_resume or not disc[0]:
+                disc = ("Software & data" if via_resume else "Other roles that fit your skills", 0, 0)
         terms = self.terms_of(job, full)
         fit_pts = round(max(fits or [0]) * FIT_MAX / 40)
         e = round(max(0, elig - (0 if terms else 3)) * ELIG_MAX / 25)

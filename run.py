@@ -112,11 +112,15 @@ def main() -> int:
         return matcher.title_ok(title)[0] and bool(
             matcher.discipline(title)[0] or matcher.aero_relevance(title.lower(), "", False, True) is not None)
 
-    def keep_fetch(title: str) -> bool:
+    def keep_fetch(title: str, location: str | None = None) -> bool:
         """Which internship-looking titles collectors open for their text: any that isn't a
         grad-student or clearly non-engineering role, so a plain "Summer 2027 Intern" gets
-        judged on its description instead of its title."""
-        return matcher.title_excluded(title)[0]
+        judged on its description instead of its title. When the collector knows the location
+        (Workday), software/data titles near home are opened too, for the Fall section's skills
+        check; elsewhere they'd add too many lookups."""
+        if matcher.title_excluded(title)[0]:
+            return True
+        return bool(location) and matcher.resume_title(title) and matcher.near_home(location)
 
     def wanted_co(company: str) -> bool:
         """Aerospace and motorsport companies get their whole career site scanned once a list
@@ -230,7 +234,10 @@ def main() -> int:
             reject(j, "no link or title", "title and link checks", "parse")
             continue
         ok, why = matcher.title_excluded(title)
-        if not ok:
+        # Software/data titles near home stay for the Fall section's skills check (resume_fit)
+        resume = (not ok and why == "not an engineering role" and matcher.resume_title(title)
+                  and matcher.near_home(j.get("location", "")))
+        if not ok and not resume:
             reject(j, why, "title and link checks")
             continue
         istatus, inote = matcher.intern_status(title, desc, j.get("emp_type") or "")
@@ -240,7 +247,8 @@ def main() -> int:
         eng_title = bool(matcher.discipline(title)[0] or matcher.aero_relevance(title.lower(), "", False, True) is not None)
         # A title with no field at an aerospace or motorsport company, or one whose description
         # lists engineering majors, gets judged on its description
-        if not (eng_title or wanted_co(company) or (desc and matcher.disc_from_text(desc))):
+        if not (eng_title or wanted_co(company) or (desc and matcher.disc_from_text(desc)) or resume
+                or matcher.resume_fits(title, desc, j.get("location", ""))):
             reject(j, "not engineering (title)" if not desc else "not engineering (title or majors listed)",
                    "title and link checks")
             continue

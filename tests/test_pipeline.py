@@ -160,6 +160,37 @@ class Matching(unittest.TestCase):
             a, _ = m.analyze(job(title=t, **near))
             self.assertNotIn("fall", a["tracks"], t)
 
+    def test_fall_section_takes_roles_that_fit_the_resume(self):
+        m = matcher()
+        skills = ("Currently enrolled students. Write Python and C++ tools for test data, "
+                  "build Arduino fixtures and do data analysis in Excel.")
+        # A software co-op near home that asks for your skills: Fall only, tagged
+        a, why = m.analyze(job(title="Software Engineering Co-op - Fall 2027", description=skills))
+        self.assertIsNotNone(a, why)
+        self.assertIn("fall", a["tracks"])
+        self.assertNotIn("summer", a["tracks"])
+        self.assertNotIn("broad", a["tracks"])
+        self.assertTrue(any(f["label"].startswith("Fits your skills") for f in a["flags"]))
+        self.assertEqual(a["discipline"], "Software & data")
+        # A non-engineering title with no field (student lab job) gets in on skills too
+        a, why = m.analyze(job(title="Student Lab Assistant - Fall 2027", description=skills))
+        self.assertIsNotNone(a, why)
+        self.assertIn("fall", a["tracks"])
+        # Not enough of your skills, too far away, or a title the skills path doesn't cover: out
+        a, _ = m.analyze(job(title="Software Engineering Co-op - Fall 2027",
+                             description="Currently enrolled students. Build React and Java web apps."))
+        self.assertTrue(a is None or "fall" not in a["tracks"])
+        a, _ = m.analyze(job(title="Software Engineering Co-op - Fall 2027", location="Seattle, WA",
+                             description=skills))
+        self.assertTrue(a is None or "fall" not in a["tracks"])
+        a, why = m.analyze(job(title="Marketing Co-op - Fall 2027", description=skills))
+        self.assertIsNone(a)
+        # The fetch and title checks agree
+        self.assertTrue(m.resume_title("Data Analytics Intern"))
+        self.assertFalse(m.resume_title("Finance Intern"))
+        self.assertTrue(m.near_home("Orlando, FL"))
+        self.assertFalse(m.near_home("Tampa, FL"))
+
     def test_terms(self):
         m = matcher()
         self.assertEqual(m.terms_of({"title": "Intern - Fall 2027"}, ""), ["Fall 2027"])

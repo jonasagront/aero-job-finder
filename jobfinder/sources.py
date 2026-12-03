@@ -377,7 +377,7 @@ def _workday_detail(host: str, tenant: str, site: str, path: str) -> dict:
     return data.get("jobPostingInfo") or {}
 
 
-def _keep_all(title: str) -> bool:
+def _keep_all(title: str, location: str | None = None) -> bool:
     return True
 
 
@@ -577,7 +577,9 @@ def fetch_workday(host: str, site: str, company: str, max_pages: int = WD_MAX_PA
     # Workday's list has no descriptions, so only open internship-looking ones (and skip
     # titles the scan would drop anyway, like "Finance Intern", and ones past the age limit)
     limit = MAX_AGE_DAYS + WD_AGE_MARGIN if MAX_AGE_DAYS else 10 ** 6
-    wanted = [p for p in postings.values() if _INTERNISH.search(p.get("title", "")) and keep(p.get("title", ""))
+    # The location lets keep() also open software/data titles near home (the Fall section's skills check)
+    wanted = [p for p in postings.values() if _INTERNISH.search(p.get("title", ""))
+              and keep(p.get("title", ""), p.get("locationsText") or "")
               and (_wd_age(p.get("postedOn", "")) or 0) <= limit]
 
     def detail(p):
