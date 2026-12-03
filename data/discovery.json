@@ -510,10 +510,10 @@
   }
  },
  "report": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "added": [],
   "states": {
-   "active": 542,
+   "active": 544,
    "candidate": 8,
    "covered": 7,
    "repair": 3,
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 14,
+    "fails": 15,
     "error": "HTTP 404",
-    "next_try": "2026-12-16",
+    "next_try": "2026-12-17",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -638,7 +638,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-02",
+    "last_ok": "2026-12-03",
     "since": "",
     "moved_to": ""
    },
