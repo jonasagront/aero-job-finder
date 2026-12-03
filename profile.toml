@@ -71,6 +71,10 @@ road_factor = 1.3
 avg_mph = 65
 overhead_minutes = 5
 include_unstated_coop = true
+# Also keep nearby internships that don't say which term at all (most are summer, but
+# local employers often take a fall co-op too: ask). Tagged "Term not stated" and
+# ranked a little lower. false = only Fall 2027 and co-op titles with no term.
+include_unstated_season = true
 # Open it up to anything your resume covers, not only engineering titles: a co-op near
 # home whose description asks for enough of your skills (the [[skill]] list below:
 # Python, C++, CAD, Excel/data analysis, Arduino, prototyping...) gets in, tagged

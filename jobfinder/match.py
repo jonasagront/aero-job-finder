@@ -242,7 +242,7 @@ class Matcher:
                 "season": fa.get("season", "fall").lower(), "year": int(fa.get("year", self.year)),
                 # Without the co-op rule, kept so the page can offer them behind a term filter;
                 # with it, a posting with no term stays only when its title says co-op or fall
-                "keep_unstated": not coop, "min_score": int(fa.get("min_score", 30)), "relevance": "eng",
+                "keep_unstated": bool(fa.get("include_unstated_season", not coop)), "min_score": int(fa.get("min_score", 30)), "relevance": "eng",
                 "aero_only": False, "home": (float(fa["home_lat"]), float(fa["home_lon"])),
                 "radius": radius_for(fa), "remote": bool(fa.get("include_remote", True)),
                 **({"unstated_title": COOP_TITLE_RX} if coop else {}),

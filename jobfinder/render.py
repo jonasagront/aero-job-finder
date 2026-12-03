@@ -1905,7 +1905,11 @@ def track_info(profile: dict) -> dict:
             "note": f"{fall} co-ops and internships {reach} of {home} (about {radius} straight-line miles)"
                     + (", plus remote ones" if fa.get("include_remote", True) else "") + ". Any company, any engineering "
                     "discipline, mechanical and aerospace first."
-                    + (" Co-op titles that don't name a term are included." if coop else ""),
+                    + (" Nearby internships that don't name a term are included too (marked “Term not stated”): "
+                       "ask whether a fall co-op works." if coop and fa.get("include_unstated_season")
+                       else " Co-op titles that don't name a term are included." if coop else "")
+                    + (" Non-engineering roles whose descriptions ask for your skills are tagged “Fits your skills”."
+                       if fa.get("resume_fit") else ""),
             "empty": f"No {fall} postings {reach} of {home} yet. Fall co-ops are mostly posted January to April; "
                      "new ones show up here as soon as a scan finds them."
                      + ("" if coop else f" Remove the {fall} term filter to see nearby postings that don't name a season."),

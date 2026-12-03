@@ -150,11 +150,15 @@ class Matching(unittest.TestCase):
         # Remote needs no drive
         a, _ = m.analyze(job(title=title, **{**near, "location": "Remote"}))
         self.assertIn("fall", a["tracks"])
-        # A co-op title with no term named is kept; a plain intern title with no term is not
+        # No term named: kept (a co-op title always; any nearby internship with include_unstated_season)
         a, _ = m.analyze(job(title="Mechanical Engineering Co-op", **near))
         self.assertIn("fall", a["tracks"])
         a, _ = m.analyze(job(title="Mechanical Engineering Intern", **near))
+        self.assertEqual(a["tracks"]["fall"]["season"], "unstated")
+        m.tracks["fall"]["keep_unstated"] = False
+        a, _ = m.analyze(job(title="Mechanical Engineering Intern", **near))
         self.assertNotIn("fall", a["tracks"])
+        m.tracks["fall"]["keep_unstated"] = True
         # Another term named: out
         for t in ("Mechanical Engineering Co-op - Spring 2027", "Mechanical Engineering Intern - Summer 2027"):
             a, _ = m.analyze(job(title=t, **near))
