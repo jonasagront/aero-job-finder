@@ -138,12 +138,13 @@ class Matching(unittest.TestCase):
         near = dict(company="Generic Aero Co", location="Orlando, FL", description=desc)
         a, _ = m.analyze(job(title="Aerospace Engineering Co-op - Fall 2027", **near))
         self.assertIn("fall", a["tracks"])
-        self.assertLessEqual(a["tracks"]["fall"]["drive_min"], 60)
-        # Within about an hour's drive: Melbourne yes; Palm Bay, Lakeland, Tampa, Seattle no
+        self.assertLessEqual(a["tracks"]["fall"]["drive_min"], 65)
+        # Within about 65 min: Melbourne, Palm Bay, Daytona yes; Lakeland, Tampa, Seattle no
         title = "Aerospace Engineering Co-op - Fall 2027"
-        a, _ = m.analyze(job(title=title, **{**near, "location": "Melbourne, FL"}))
-        self.assertIn("fall", a["tracks"])
-        for loc in ("Palm Bay, FL", "Lakeland, FL", "Tampa, FL", "Seattle, WA"):
+        for loc in ("Melbourne, FL", "Palm Bay, FL", "Daytona Beach, FL"):
+            a, _ = m.analyze(job(title=title, **{**near, "location": loc}))
+            self.assertIn("fall", a["tracks"], loc)
+        for loc in ("Lakeland, FL", "Tampa, FL", "Seattle, WA"):
             a, _ = m.analyze(job(title=title, **{**near, "location": loc}))
             self.assertNotIn("fall", a["tracks"], loc)
         # Remote needs no drive

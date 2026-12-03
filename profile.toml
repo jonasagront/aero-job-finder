@@ -63,10 +63,10 @@ home_name = "home"
 home_lat = 28.52
 home_lon = -81.16
 # Drive time is estimated from straight-line miles: miles x road_factor / avg_mph,
-# plus overhead_minutes to get onto the highway. With these numbers 60 min is about
-# 46 straight-line miles: Melbourne (~59 min) is in; Palm Bay (~63), Daytona (~63),
-# Lakeland (~75) and Tampa are out. Raise max_drive_minutes to widen it.
-max_drive_minutes = 60
+# plus overhead_minutes to get onto the highway. With these numbers 65 min is about
+# 50 straight-line miles: Melbourne (~59 min), Palm Bay, Daytona and Leesburg (~63)
+# are in; Sebastian (~82), Lakeland (~75) and Tampa are out.
+max_drive_minutes = 65
 road_factor = 1.3
 avg_mph = 65
 overhead_minutes = 5
