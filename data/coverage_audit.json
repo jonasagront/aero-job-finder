@@ -41,7 +41,7 @@
   "Johnson Controls": "2026-11-24",
   "Allegion (EarlyTalent_Careers)": "2026-11-25",
   "Allen Control Systems": "2026-11-25",
-  "Hitachi": "2026-11-29",
+  "Hitachi": "2026-12-03",
   "Alloy Enterprises": "2026-11-25",
   "Ambarella": "2026-11-25",
   "Saputo": "2026-11-25",
@@ -76,7 +76,9 @@
   "Atomos Space": "2026-12-02",
   "Austal USA": "2026-12-02",
   "Auterion": "2026-12-03",
-  "Avery Dennison": "2026-12-03"
+  "Avery Dennison": "2026-12-03",
+  "Axiom Space": "2026-12-03",
+  "Axis Automation": "2026-12-03"
  },
  "runs": [
   {
@@ -1104,6 +1106,36 @@
     },
     {
      "source": "Caterpillar Inc.",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "boards": [
+    {
+     "source": "Axiom Space",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Axis Automation",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 11
+    },
+    {
+     "source": "Hitachi",
      "kind": "workday",
      "in_scope": 0,
      "found": 0,

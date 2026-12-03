@@ -1,23 +1,24 @@
 {
  "date": "2026-12-03",
- "read": 45347,
- "kept": 1460,
+ "read": 54235,
+ "kept": 1466,
  "counts": {
   "title and link checks": {
-   "not an internship": 16561,
-   "not an engineering role": 11380,
-   "not engineering (title)": 1716,
-   "not engineering (title or majors listed)": 1422,
-   "graduate-student role": 640,
+   "not an internship": 16678,
+   "not an engineering role": 11729,
+   "not engineering (title or majors listed)": 2478,
+   "not engineering (title)": 1711,
+   "graduate-student role": 777,
    "full-time, new-grad or trade role (not a student program)": 72
   },
   "basic checks": {
-   "posting too old": 4722,
+   "posting too old": 4874,
    "outside the U.S.": 335,
-   "not engineering": 154
+   "not engineering": 162
   },
   "other": {
-   "lead (no company link) at a company outside aerospace and motorsport": 4507
+   "lead (no company link) at a company outside aerospace and motorsport": 10419,
+   "closed on the company's own site (still on a list)": 1
   }
  },
  "examples": {
@@ -29,16 +30,16 @@
     "source": "Whirlpool"
    },
    {
-    "company": "John Deere",
-    "title": "Customer Support & Order Management Apprentice",
-    "url": "https://careers.deere.com/careers/job/137484524939",
-    "source": "John Deere"
-   },
-   {
     "company": "Huntington Ingalls Industries",
     "title": "APPRENTICE",
     "url": "https://careers.huntingtoningalls.com/job/Newport-News-APPRENTICE-Virg/1430778500/",
     "source": "Huntington Ingalls Industries"
+   },
+   {
+    "company": "John Deere",
+    "title": "Customer Support & Order Management Apprentice",
+    "url": "https://careers.deere.com/careers/job/137484524939",
+    "source": "John Deere"
    },
    {
     "company": "Eaton",
@@ -77,16 +78,16 @@
     "source": "Paccar"
    },
    {
-    "company": "Honeywell",
-    "title": "Fitter Apprentice",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162005",
-    "source": "Honeywell"
-   },
-   {
     "company": "Michael Baker International",
     "title": "Civil Associate I, Summer 2027",
     "url": "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309888",
     "source": "Michael Baker International"
+   },
+   {
+    "company": "Honeywell",
+    "title": "Fitter Apprentice",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162005",
+    "source": "Honeywell"
    },
    {
     "company": "Cummins",
@@ -107,10 +108,10 @@
     "source": "Honeywell (CX_1)"
    },
    {
-    "company": "SpaceX",
-    "title": "Apprentice Controls Technician",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8676188002?gh_jid=8676188002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Apprentice Propulsion Test Technician",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8756352002?gh_jid=8756352002",
+    "source": "Relativity Space"
    }
   ],
   "not engineering (title or majors listed)": [
@@ -122,8 +123,8 @@
    },
    {
     "company": "John Deere",
-    "title": "Part-Time Student - Electrification - Morrisville, NC",
-    "url": "https://careers.deere.com/careers/job/137483235535",
+    "title": "Part-Time Student - Supply Management Specialist - Horicon, WI",
+    "url": "https://careers.deere.com/careers/job/137483619425",
     "source": "John Deere"
    },
    {
@@ -134,8 +135,8 @@
    },
    {
     "company": "John Deere",
-    "title": "Part-Time Student - Supply Management Specialist - Horicon, WI",
-    "url": "https://careers.deere.com/careers/job/137483619425",
+    "title": "Part-Time Student - Electrification - Morrisville, NC",
+    "url": "https://careers.deere.com/careers/job/137483235535",
     "source": "John Deere"
    },
    {
@@ -155,18 +156,6 @@
     "title": "Student Intern - Naval Architect (Winter 2027)",
     "url": "https://jobs.nassco.com/job/San-Diego-Student-Intern-Naval-Architect-%28Winter-2027%29-CA-92108/1449146100/",
     "source": "NASSCO"
-   },
-   {
-    "company": "Westinghouse",
-    "title": "Summer Intern - Compliance",
-    "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Compliance-PA-16066/1439182900/",
-    "source": "Westinghouse"
-   },
-   {
-    "company": "Westinghouse",
-    "title": "APX PMO Process & Standards Intern",
-    "url": "https://careers.westinghousenuclear.com/job/Krakow-APX-PMO-Process-&-Standards-Intern-MA-30-701/1387985100/",
-    "source": "Westinghouse"
    },
    {
     "company": "BWXT",
@@ -193,6 +182,18 @@
     "source": "BWXT"
    },
    {
+    "company": "Westinghouse",
+    "title": "Summer Intern - Compliance",
+    "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Compliance-PA-16066/1439182900/",
+    "source": "Westinghouse"
+   },
+   {
+    "company": "Westinghouse",
+    "title": "APX PMO Process & Standards Intern",
+    "url": "https://careers.westinghousenuclear.com/job/Krakow-APX-PMO-Process-&-Standards-Intern-MA-30-701/1387985100/",
+    "source": "Westinghouse"
+   },
+   {
     "company": "Leggett & Platt",
     "title": "FP&A Intern",
     "url": "https://careers.leggett.com/job/Wilmington-FP&A-Intern-NC/1427738100/",
@@ -207,103 +208,97 @@
   ],
   "not engineering (title)": [
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Controlling Intern",
-    "url": "https://jobs.bmwgroup.com/job/Controlling-Intern/200311-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "AMER Public Relations Intern - Summer 2027",
+    "url": "https://seagatecareers.com/job/AMER-Public-Relations-Intern-Summer-2027/15490-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Motorcycle Intern",
-    "url": "https://jobs.bmwgroup.com/job/Motorcycle-Intern/200044-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "AI Adoption Intern",
+    "url": "https://seagatecareers.com/job/AI-Adoption-Intern/15158-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Programs & Market Insight Intern",
-    "url": "https://jobs.bmwgroup.com/job/Programs-&-Market-Insight-Intern/200440-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Intern - Surface Processing & Failure Analysis",
+    "url": "https://seagatecareers.com/job/Intern-Surface-Processing-&-Failure-Analysis/15589-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Intern THE NEW RETAIL (f/m/x)",
-    "url": "https://jobs.bmwgroup.com/job/Intern-THE-NEW-RETAIL-%28fmx%29/199226-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Revenue Operations Account Management Intern, Supply & Demand",
+    "url": "https://seagatecareers.com/job/Revenue-Operations-Account-Management-Intern%2C-Supply-&-Demand/15045-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Human Resource Operations Intern",
-    "url": "https://jobs.bmwgroup.com/job/Human-Resource-Operations-Intern/198596-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Summer Intern - Cryptography and Security",
+    "url": "https://seagatecareers.com/job/Summer-Intern-Cryptography-and-Security/15266-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Intern IT Communication and CIO Office (f/m/x)",
-    "url": "https://jobs.bmwgroup.com/job/Intern-IT-Communication-and-CIO-Office-%28fmx%29/200064-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Data Trust Security Analysis Intern (Postgraduate Internship)",
+    "url": "https://seagatecareers.com/job/Data-Trust-Security-Analysis-Intern-%28Postgraduate-Internship%29/13494-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "SF1-CS-S-GR,Collections Intern",
-    "url": "https://jobs.bmwgroup.com/job/SF1-CS-S-GR%2CCollections-Intern/190793-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Reader Characterization Intern - Summer 2027",
+    "url": "https://seagatecareers.com/job/Reader-Characterization-Intern-Summer-2027/15410-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "SF-O-CS-GR,CIC Intern",
-    "url": "https://jobs.bmwgroup.com/job/SF-O-CS-GR%2CCIC-Intern/201178-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Data Trust Security Analysis Intern, Cryptography (Postgraduate Internship)",
+    "url": "https://seagatecareers.com/job/Data-Trust-Security-Analysis-Intern%2C-Cryptography-%28Postgraduate-Internship%29/15500-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Dealer Development Intern",
-    "url": "https://jobs.bmwgroup.com/job/Dealer-Development-Intern/194446-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Seagate Total Rewards Summer 2027 Intern - Americas",
+    "url": "https://seagatecareers.com/job/Seagate-Total-Rewards-Summer-2027-Intern-Americas/15514-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Project Management Intern",
-    "url": "https://jobs.bmwgroup.com/job/Project-Management-Intern/193923-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Account Management Intern - Summer 2027",
+    "url": "https://seagatecareers.com/job/Account-Management-Intern-Summer-2027/15673-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Intern, Customer Support",
-    "url": "https://jobs.bmwgroup.com/job/Intern%2C-Customer-Support/197754-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Advanced Data Storage Device Physics Intern",
+    "url": "https://seagatecareers.com/job/Advanced-Data-Storage-Device-Physics-Intern/15529-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Intern, Scouting and Academia - Spring 2027",
-    "url": "https://jobs.bmwgroup.com/job/Intern%2C-Scouting-and-Academia-Spring-2027/194209-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Drive PPE Intern",
+    "url": "https://seagatecareers.com/job/Drive-PPE-Intern/14634-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Intern, Luxury Class Customer Experience - Spring 2027",
-    "url": "https://jobs.bmwgroup.com/job/Intern%2C-Luxury-Class-Customer-Experience-Spring-2027/200443-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Intern - Wafer Thin Film Development (Vacuum Deposition)",
+    "url": "https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Vacuum-Deposition%29/15683-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Intern MINI Performance Management (f/m/x)",
-    "url": "https://jobs.bmwgroup.com/job/Intern-MINI-Performance-Management-%28fmx%29/199325-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Intern - Wafer Thin Film Development (Plating Deposition)",
+    "url": "https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Plating-Deposition%29/15684-en_US",
+    "source": "Seagate Technology"
    },
    {
-    "company": "Rolls-Royce Motorcars",
-    "title": "Compliance Intern (12 Months)",
-    "url": "https://jobs.bmwgroup.com/job/Compliance-Intern-%2812-Months%29/198877-en_US",
-    "source": "Rolls-Royce Motorcars"
+    "company": "Seagate Technology",
+    "title": "Occupational Health Intern",
+    "url": "https://seagatecareers.com/job/Occupational-Health-Intern/15165-en_US",
+    "source": "Seagate Technology"
    }
   ],
   "not an engineering role": [
-   {
-    "company": "Eulerity",
-    "title": "Mobile iOS Developer Intern",
-    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4671025006",
-    "source": "Simplify Summer 2027 list"
-   },
    {
     "company": "Perplexity AI",
     "title": "Intern - Search Machine Learning Engineer",
@@ -386,6 +381,12 @@
     "company": "TMEIC",
     "title": "Intern - Applications, AI and Machine Learning",
     "url": "https://apply.workable.com/tmeic-corporation-americas/j/FD4C9770FF/",
+    "source": "Simplify Summer 2027 list"
+   },
+   {
+    "company": "Mechanize",
+    "title": "Software Engineer Intern",
+    "url": "https://www.mechanize.work/apply/software-engineer/?role=intern",
     "source": "Simplify Summer 2027 list"
    }
   ],
@@ -483,185 +484,185 @@
   ],
   "not an internship": [
    {
-    "company": "SpaceX",
-    "title": "Accountant",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8643277002?gh_jid=8643277002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Additive Manufacturing Engineer II, PBF",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8615771002?gh_jid=8615771002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Accountant, SI Operations",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8786430002?gh_jid=8786430002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Additive Post Processing Technician I, First Shift",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8925714002?gh_jid=8925714002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Account Executive, Commercial",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8946043002?gh_jid=8946043002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Additive Post Processing Technician I, Second Shift",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8925631002?gh_jid=8925631002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Account Executive, Commercial Expansion",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934257002?gh_jid=8934257002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Asset Maintenance Technician II, Second Shift",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8801441002?gh_jid=8801441002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Account Executive, Commercial Expansion",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8931482002?gh_jid=8931482002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Avionics Harness Technician II, First Shift",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8904645002?gh_jid=8904645002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934409002?gh_jid=8934409002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Avionics Integration Lead",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8967887002?gh_jid=8967887002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934411002?gh_jid=8934411002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Avionics Material Planner",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8900093002?gh_jid=8900093002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934419002?gh_jid=8934419002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Avionics Mechanical Engineer II",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8822916002?gh_jid=8822916002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Accounts Payable Manager",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8927122002?gh_jid=8927122002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Avionics Production Supervisor, Electro Mechanical",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8968660002?gh_jid=8968660002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Accounts Payable Specialist",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8904563002?gh_jid=8904563002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Build Reliability Engineer I",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8911813002?gh_jid=8911813002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Additive Manufacturing Engineer (Raptor)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8816517002?gh_jid=8816517002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "Build Reliability Engineer II",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8918048002?gh_jid=8918048002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Additive Manufacturing Specialist (Starlink Development)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8694545002?gh_jid=8694545002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "CNC Machine Operator I",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8885614002?gh_jid=8885614002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Additive Technician (Raptor)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8942659002?gh_jid=8942659002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "CNC Machinist II, Second Shift",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8494018002?gh_jid=8494018002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Aerodynamics Engineer (Starship)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8945991002?gh_jid=8945991002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "CNC Operator II, First Shift",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8893495002?gh_jid=8893495002",
+    "source": "Relativity Space"
    },
    {
-    "company": "SpaceX",
-    "title": "Aerospace Software Engineer (Starfall)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8939698002?gh_jid=8939698002",
-    "source": "SpaceX"
+    "company": "Relativity Space",
+    "title": "CNC Operator II, Second Shift",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8900299002?gh_jid=8900299002",
+    "source": "Relativity Space"
    }
   ],
   "lead (no company link) at a company outside aerospace and motorsport": [
    {
-    "company": "CARIAD, Inc.",
-    "title": "Contract - Intern Engineer, I VLA Data",
-    "url": "https://www.google.com/search?q=CARIAD%2C+Inc.+%22Contract+-+Intern+Engineer%2C+I+VLA+Data%22",
+    "company": "Clark Associates",
+    "title": "Accessibility Engineering Intern (Remote)",
+    "url": "https://www.google.com/search?q=Clark+Associates+%22Accessibility+Engineering+Intern+%28Remote%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "CARIAD, Inc.",
-    "title": "Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization",
-    "url": "https://www.google.com/search?q=CARIAD%2C+Inc.+%22Contract+-+Intern+Engineer%2C+I+VLA+Triage+%26++Infrastructure+Optimization%22",
+    "company": "Whitestone Associates, Inc.",
+    "title": "Geotechnical Intern",
+    "url": "https://www.google.com/search?q=Whitestone+Associates%2C+Inc.+%22Geotechnical+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Black & Veatch",
-    "title": "Structural Engineer Intern, Transmission Line (Bloomington)",
-    "url": "https://www.google.com/search?q=Black+%26+Veatch+%22Structural+Engineer+Intern%2C+Transmission+Line+%28Bloomington%29%22",
+    "company": "BAC (Baltimore Aircoil Company, Inc.)",
+    "title": "Refrigeration Intern",
+    "url": "https://www.google.com/search?q=BAC+%28Baltimore+Aircoil+Company%2C+Inc.%29+%22Refrigeration+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "SanCrest",
-    "title": "Construction Intern",
-    "url": "https://www.google.com/search?q=SanCrest+%22Construction+Intern%22",
+    "company": "Texas Gas Transmission",
+    "title": "Environmental Compliance Intern",
+    "url": "https://www.google.com/search?q=Texas+Gas+Transmission+%22Environmental+Compliance+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Ambu",
-    "title": "Intern, Product Development Engineering",
-    "url": "https://www.google.com/search?q=Ambu+%22Intern%2C+Product+Development+Engineering%22",
+    "company": "Luck Stone",
+    "title": "Summer Intern - Civil Engineering",
+    "url": "https://www.google.com/search?q=Luck+Stone+%22Summer+Intern+-+Civil+Engineering%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Reworld Waste",
-    "title": "JR14227 2027 Summer Intern, Operations/Engineering",
-    "url": "https://www.google.com/search?q=Reworld+Waste+%22JR14227+2027+Summer+Intern%2C+Operations%2FEngineering%22",
+    "company": "River City Construction",
+    "title": "Estimating Assistant - Intern",
+    "url": "https://www.google.com/search?q=River+City+Construction+%22Estimating+Assistant+-+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Qualus",
-    "title": "Engineering Intern - Substation Design",
-    "url": "https://www.google.com/search?q=Qualus+%22Engineering+Intern+-+Substation+Design%22",
+    "company": "Jabil",
+    "title": "Plastics Engineering Intern",
+    "url": "https://www.google.com/search?q=Jabil+%22Plastics+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "KPFF Consulting Engineers",
-    "title": "Civil Engineering Intern - 2027",
-    "url": "https://www.google.com/search?q=KPFF+Consulting+Engineers+%22Civil+Engineering+Intern+-+2027%22",
+    "company": "Coughlin Porter Lundeen",
+    "title": "Civil Engineer Internship: Spokane",
+    "url": "https://www.google.com/search?q=Coughlin+Porter+Lundeen+%22Civil+Engineer+Internship%3A+Spokane%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Bloom Energy",
-    "title": "RMCC Systems Engineering Intern",
-    "url": "https://www.google.com/search?q=Bloom+Energy+%22RMCC+Systems+Engineering+Intern%22",
+    "company": "Marvin",
+    "title": "Quality Engineering Internship",
+    "url": "https://www.google.com/search?q=Marvin+%22Quality+Engineering+Internship%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Idaho National Laboratory",
-    "title": "Fuels PIE Intern - Summer 2027",
-    "url": "https://www.google.com/search?q=Idaho+National+Laboratory+%22Fuels+PIE+Intern+-+Summer+2027%22",
+    "company": "Keystone Consulting Engineers, Inc.",
+    "title": "Intern - Civil Engineer",
+    "url": "https://www.google.com/search?q=Keystone+Consulting+Engineers%2C+Inc.+%22Intern+-+Civil+Engineer%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Enclave",
-    "title": "Construction Intern",
-    "url": "https://www.google.com/search?q=Enclave+%22Construction+Intern%22",
+    "company": "Carlson Consulting Engineers, Inc.",
+    "title": "Civil Engineer - Summer Internship",
+    "url": "https://www.google.com/search?q=Carlson+Consulting+Engineers%2C+Inc.+%22Civil+Engineer+-+Summer+Internship%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Skanska",
-    "title": "2027 Project Engineer Intern",
-    "url": "https://www.google.com/search?q=Skanska+%222027+Project+Engineer+Intern%22",
+    "company": "The American Housing Corporation",
+    "title": "Construction Management Internship (Spring & Summer 2027)",
+    "url": "https://www.google.com/search?q=The+American+Housing+Corporation+%22Construction+Management+Internship+%28Spring+%26+Summer+2027%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Skanska",
-    "title": "CAD Summer 2027 Intern",
-    "url": "https://www.google.com/search?q=Skanska+%22CAD+Summer+2027+Intern%22",
+    "company": "Metron Inc.",
+    "title": "Technical Summer Internship - Electrical Engineering & Applied Computing",
+    "url": "https://www.google.com/search?q=Metron+Inc.+%22Technical+Summer+Internship+-+Electrical+Engineering+%26+Applied+Computing%22",
     "source": "intern-list.com"
    },
    {
-    "company": "WD",
-    "title": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer",
-    "url": "https://www.google.com/search?q=WD+%22Summer+2027+Intern-+Material+Scientist+%2F+Thin+Film+Processes+Engineer%22",
+    "company": "BHC",
+    "title": "Civil Engineer Intern - Wichita",
+    "url": "https://www.google.com/search?q=BHC+%22Civil+Engineer+Intern+-+Wichita%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Dixon Valve",
-    "title": "Engineering Intern",
-    "url": "https://www.google.com/search?q=Dixon+Valve+%22Engineering+Intern%22",
+    "company": "ByteDance",
+    "title": "ASIC Design Engineer Intern (Video Silicon IP) - 2027 Summer",
+    "url": "https://www.google.com/search?q=ByteDance+%22ASIC+Design+Engineer+Intern+%28Video+Silicon+IP%29+-+2027+Summer%22",
     "source": "intern-list.com"
    }
   ],
@@ -670,6 +671,12 @@
     "company": "Whirlpool",
     "title": "Manufacturing Controls Engineering LDP Intern",
     "url": "https://jobs.whirlpool.com/careers/job/34403012876",
+    "source": "Whirlpool"
+   },
+   {
+    "company": "Whirlpool",
+    "title": "Intern, Engineering",
+    "url": "https://jobs.whirlpool.com/careers/job/34403698253",
     "source": "Whirlpool"
    },
    {
@@ -685,76 +692,70 @@
     "source": "Whirlpool"
    },
    {
-    "company": "Whirlpool",
-    "title": "Intern, Engineering",
-    "url": "https://jobs.whirlpool.com/careers/job/34403698253",
-    "source": "Whirlpool"
+    "company": "United Launch Alliance",
+    "title": "Video Editing Internship Summer 2027",
+    "url": "https://jobs.ulalaunch.com/job/Centennial-Video-Editing-Internship-Summer-2027-CO-80112/1427399000/",
+    "source": "United Launch Alliance"
    },
    {
-    "company": "John Deere",
-    "title": "2027 Intern - Engineering - Weld",
-    "url": "https://careers.deere.com/careers/job/137482622514",
-    "source": "John Deere"
+    "company": "United Launch Alliance",
+    "title": "Weld Engineering Internship - Summer 2027",
+    "url": "https://jobs.ulalaunch.com/job/Decatur-Weld-Engineering-Internship-Summer-2027-AL-35601/1427397200/",
+    "source": "United Launch Alliance"
    },
    {
-    "company": "John Deere",
-    "title": "2027 Intern - Manufacturing Engineering",
-    "url": "https://careers.deere.com/careers/job/137482746964",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "2027 COLLEGE SUMMER INTERN-NAVAL ARCHITECTURE ENGINEERING",
+    "url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-NAVAL-ARCHITECTURE-ENGINEERING-Miss/1430055600/",
+    "source": "Huntington Ingalls Industries"
    },
    {
-    "company": "John Deere",
-    "title": "2027 Intern - Electrification Engineering",
-    "url": "https://careers.deere.com/careers/job/137482769306",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "2027 COLLEGE SUMMER INTERN- MECHANICAL ENGINEERING",
+    "url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-MECHANICAL-ENGINEERING-Miss/1430054800/",
+    "source": "Huntington Ingalls Industries"
    },
    {
-    "company": "John Deere",
-    "title": "Intern Crop Care Production System (m/f/d)",
-    "url": "https://careers.deere.com/careers/job/137484257622",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "PROJECT MANAGEMENT ANALYST SKILLBRIDGE INTERN",
+    "url": "https://careers.huntingtoningalls.com/job/Newport-News-PROJECT-MANAGEMENT-ANALYST-SKILLBRIDGE-INTERN-Virg/1314827300/",
+    "source": "Huntington Ingalls Industries"
    },
    {
-    "company": "John Deere",
-    "title": "Part-Time Student - JDPS Application Engineering - Waterloo, IA",
-    "url": "https://careers.deere.com/careers/job/137483157846",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "PRODUCT TRAINER INTERN (SKILLBRIDGE)",
+    "url": "https://careers.huntingtoningalls.com/job/Newport-News-PRODUCT-TRAINER-INTERN-%28SKILLBRIDGE%29-Virg/1280740000/",
+    "source": "Huntington Ingalls Industries"
    },
    {
-    "company": "John Deere",
-    "title": "Part-Time Student - Factory Engineering - East Moline,IL",
-    "url": "https://careers.deere.com/careers/job/137483509631",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "2027 SUMMER COLLEGE INTERN - CONTRACTS & PRICING",
+    "url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-CONTRACTS-&-PRICING-Miss/1430056700/",
+    "source": "Huntington Ingalls Industries"
    },
    {
-    "company": "John Deere",
-    "title": "Part Time Student - Industrial Engineer - Waterloo, IA",
-    "url": "https://careers.deere.com/careers/job/137481864167",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "2027 COLLEGE SUMMER INTERN-COMPUTER ENGINEERING",
+    "url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMPUTER-ENGINEERING-Miss/1430053700/",
+    "source": "Huntington Ingalls Industries"
    },
    {
-    "company": "John Deere",
-    "title": "Part Time Student - Industrial Engineer - Waterloo, IA",
-    "url": "https://careers.deere.com/careers/job/137482175640",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "2027 COLLEGE SUMMER INTERN ENG - STRUCTURAL & AEROSPACE ENGINEERING",
+    "url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-ENG-STRUCTURAL-&-AEROSPACE-ENGINEERING-Miss/1430053500/",
+    "source": "Huntington Ingalls Industries"
    },
    {
-    "company": "John Deere",
-    "title": "Part-Time Student - Manufacturing Engineer - Moline, IL",
-    "url": "https://careers.deere.com/careers/job/137483761763",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "2027 COLLEGE SUMMER INTERN- ELECTRICAL ENGINEERING",
+    "url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-ELECTRICAL-ENGINEERING-Miss/1430055000/",
+    "source": "Huntington Ingalls Industries"
    },
    {
-    "company": "John Deere",
-    "title": "Part-Time Student - Product Engineering - Urbandale, IA",
-    "url": "https://careers.deere.com/careers/job/137483675893",
-    "source": "John Deere"
-   },
-   {
-    "company": "John Deere",
-    "title": "Part-Time Student - Test Automation Engineering - Silvis, IL",
-    "url": "https://careers.deere.com/careers/job/137484298451",
-    "source": "John Deere"
+    "company": "Huntington Ingalls Industries",
+    "title": "SAFETY TECH SKILLBRIDGE INTERN",
+    "url": "https://careers.huntingtoningalls.com/job/Newport-News-SAFETY-TECH-SKILLBRIDGE-INTERN-Virg/1350392800/",
+    "source": "Huntington Ingalls Industries"
    }
   ],
   "not engineering": [
@@ -844,18 +845,12 @@
    },
    {
     "company": "Lockheed Martin",
-    "title": "College Student - Non-Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478150025",
+    "title": "Detail Asmb Trainee",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478145603",
     "source": "Lockheed Martin"
    }
   ],
   "outside the U.S.": [
-   {
-    "company": "Westinghouse",
-    "title": "Mechanical Engineering Intern",
-    "url": "https://careers.westinghousenuclear.com/job/burlington-Mechanical-Engineering-Intern-ON-L7L-0E6/1454125500/",
-    "source": "Westinghouse"
-   },
    {
     "company": "L3Harris",
     "title": "Program Management Co-Op (Waterdown, CAN)",
@@ -899,10 +894,10 @@
     "source": "L3Harris"
    },
    {
-    "company": "L3Harris",
-    "title": "Manufacturing Engineering Co-op (Waterdown, CAN)",
-    "url": "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435254800/",
-    "source": "L3Harris"
+    "company": "Westinghouse",
+    "title": "Mechanical Engineering Intern",
+    "url": "https://careers.westinghousenuclear.com/job/burlington-Mechanical-Engineering-Intern-ON-L7L-0E6/1454125500/",
+    "source": "Westinghouse"
    },
    {
     "company": "TE Connectivity",
@@ -929,16 +924,30 @@
     "source": "Bombardier"
    },
    {
-    "company": "Honeywell",
-    "title": "Intern Bachelor's Cust Exp",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163332",
-    "source": "Honeywell"
+    "company": "Skyworks",
+    "title": "Visual Inspection (VI) Equipment Engineering Intern",
+    "url": "https://careers.skyworksinc.com/job/Visual-Inspection-%28VI%29-Equipment-Engineering-Intern/79165-en_US",
+    "source": "Skyworks"
    },
    {
-    "company": "Honeywell",
-    "title": "Intern (Bachelor's) Contracts",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163308",
-    "source": "Honeywell"
+    "company": "Skyworks",
+    "title": "Visual Inspection (VI) Process Engineering Intern",
+    "url": "https://careers.skyworksinc.com/job/Visual-Inspection-%28VI%29-Process-Engineering-Intern/79171-en_US",
+    "source": "Skyworks"
+   },
+   {
+    "company": "Skyworks",
+    "title": "Product Test Engineering Intern",
+    "url": "https://careers.skyworksinc.com/job/Product-Test-Engineering-Intern/78559-en_US",
+    "source": "Skyworks"
+   }
+  ],
+  "closed on the company's own site (still on a list)": [
+   {
+    "company": "Scout",
+    "title": "Embedded Firmware Engineering Intern (Summer 2027)",
+    "url": "https://boards.greenhouse.io/scoutspace/jobs/5489232008",
+    "source": "Space Capital job board"
    }
   ]
  }
