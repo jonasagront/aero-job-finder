@@ -5,6 +5,7 @@ Sections ("tracks"):
   summer  Summer 2027, aerospace (and mechanical) work, aerospace companies
   motor   any 2027 term, engineering at racing teams and motorsport companies
   fall    Fall 2027, any engineering, within a radius of home (or remote)
+  coop    Fall 2027, any engineering, anywhere in the U.S. (co-op titles with no term kept)
   broad   Summer 2027, any engineering major, mechanical ranked first
 
 Score out of 100, mostly from the posting's own qualification lists (quals.py):
@@ -41,6 +42,8 @@ STRONG, GOOD = 72, 56  # tier cut-offs
 INTERN_RX = re.compile(r"(?i)(?<![a-z])(intern|interns|internship|internships|co-?ops?|co op|coop|"
                        r"cooperative education|student trainee|students?|undergraduate research(?:er)?|"
                        r"summer research)(?![a-z])")
+# Titles that say co-op or fall, for the Fall co-op section's postings with no term named
+COOP_TITLE_RX = re.compile(r"(?i)(?<![a-z])(co-?ops?|co op|coop|cooperative education|fall|autumn)(?![a-z])")
 # Titles that might be a student program: trainee, research assistant and apprentice roles are
 # sometimes full-time jobs, and a role named for a school term ("Propulsion Engineer - Summer 2027")
 # is almost always an internship. The description decides; without one they stay, marked uncertain.
@@ -240,6 +243,15 @@ class Matcher:
                 "keep_unstated": True, "min_score": int(fa.get("min_score", 30)), "relevance": "eng",
                 "aero_only": False, "home": (float(fa["home_lat"]), float(fa["home_lon"])),
                 "radius": float(fa.get("radius_miles", 50)), "remote": bool(fa.get("include_remote", True)),
+            }
+        co = profile.get("coop", {})
+        if co.get("enabled", False):
+            # Fall co-ops anywhere: a posting with no term stays only when its title says co-op or fall
+            self.tracks["coop"] = {
+                "season": co.get("season", "fall").lower(), "year": int(co.get("year", self.year)),
+                "keep_unstated": False, "min_score": int(co.get("min_score", 30)), "relevance": "eng",
+                "aero_only": False,
+                **({"unstated_title": COOP_TITLE_RX} if co.get("include_unstated_coop", True) else {}),
             }
         if mo.get("enabled", True) and (motor_names or self.motor_exact):
             # Race teams hire interns for the spring and fall too, so this section takes several terms
@@ -634,7 +646,9 @@ class Matcher:
                     reasons[name] = "not near home"
                     continue
             status, label = self.season_for(job, full, tr)
-            if status == "other" or (status == "unstated" and not tr["keep_unstated"]):
+            if status == "unstated" and tr.get("unstated_title") and tr["unstated_title"].search(title):
+                pass  # "Mechanical Engineering Co-op" with no term named: kept for the co-op section
+            elif status == "other" or (status == "unstated" and not tr["keep_unstated"]):
                 reasons[name] = "different season" if status == "other" else "season not stated"
                 continue
             fit = (self.aero_relevance(t, d, bool(desc), aero_co) if tr["relevance"] == "aero"

@@ -24,6 +24,7 @@ coursework = []
 #   Summer 2027      aerospace (and mechanical) internships      -> [search]
 #   Motorsports      racing teams and motorsport companies      -> [motorsport]
 #   Fall 2027        any engineering, near home                  -> [fall]
+#   Fall 2027 co-ops any engineering, anywhere in the U.S.      -> [coop]
 #   All engineering  any engineering major, mechanical first     -> [broad]
 #   All opportunities  every engineering internship in the last max_age_days, any score,
 #                    term or U.S. place, with its own filters (min_score doesn't apply)
@@ -64,6 +65,19 @@ home_lon = -81.2001
 radius_miles = 55
 # Remote postings can be done from anywhere, so they're included and tagged "Remote".
 include_remote = true
+min_score = 30
+
+[coop]
+# Fall 2027 co-ops and internships anywhere in the U.S. (Summer 2027 is set:
+# Raytheon, Tucson), any company, any engineering discipline with aerospace and
+# mechanical ranked first. Postings that don't name a term are kept only when the
+# title says co-op or fall ("Mechanical Engineering Co-op"), since those are
+# usually fall or spring/fall rotations. Use the search box and the State filter
+# on the page to narrow it. Most fall co-ops are posted January to April.
+enabled = true
+season = "fall"
+year = 2027
+include_unstated_coop = true
 min_score = 30
 
 [broad]

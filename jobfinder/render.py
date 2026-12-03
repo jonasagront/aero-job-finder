@@ -692,10 +692,10 @@ const best = j => j._best || (j._best = (() => { const e = Object.entries(j.trac
 for(const j of D.jobs) j._big = BIG.some(p => coMatch(j.company, p.match || []));
 const TIERL = {strong:'Strong match', good:'Good match', look:'Possible match'};
 const gone = j => status[j.key] === 'applied' || status[j.key] === 'dismissed';
-const forYou = j => !!(j.tracks.summer || j.tracks.motor || j.tracks.fall || (j.tracks.broad && j.tracks.broad.tier !== 'look'));
+const forYou = j => !!(j.tracks.summer || j.tracks.motor || j.tracks.fall || j.tracks.coop || (j.tracks.broad && j.tracks.broad.tier !== 'look'));
 const VIEWS = {
   foryou: {name:'For you', test: j => !j.lead && forYou(j), sort:'score', what:'matched to your profile',
-    title:'Summer 2027 aerospace, motorsport and Fall near-home listings, plus strong and good engineering matches'},
+    title:'Summer 2027 aerospace, motorsport, Fall co-op and Fall near-home listings, plus strong and good engineering matches'},
   new: {name:'New this week', test: j => !j.lead && postedThisWeek(j), sort:'new', what:'posted in the last 7 days',
     title:'Posting date (from the employer or an internship list) in the last 7 days'},
   all: {name:'All opportunities', short:'All', test: j => !j.lead && !!j.tracks.all, sort:'score', what:'',
@@ -704,6 +704,7 @@ const VIEWS = {
 const POOL = {}; for(const v in VIEWS) POOL[v] = D.jobs.filter(VIEWS[v].test);
 const LEADS = D.jobs.filter(j => j.lead);
 const PRESETS = [
+  T.coop && {id:'coop', name:T.coop.tab, track:'coop', desc:T.coop.note},
   T.summer && {id:'summer', name:T.summer.tab, track:'summer', desc:T.summer.note},
   T.motor && {id:'motor', name:T.motor.tab, track:'motor', desc:T.motor.note},
   T.fall && {id:'fall', name:T.fall.tab, track:'fall', term:T.fall.season_label, desc:T.fall.note},
@@ -734,6 +735,7 @@ const OUT_HASH = {programs:'programs', predicted:'predicted', leads:'leads', big
 // Links from the old page (README, digest, bookmarks) still land somewhere sensible
 const LEGACY = {
   'summer': {view:'foryou', preset:'summer'}, 'motorsports': {view:'foryou', preset:'motor'}, 'fall': {view:'foryou', preset:'fall'},
+  'fall-co-ops': {view:'foryou', preset:'coop'},
   'all': {view:'all', preset:'broad'}, 'new-internships': {view:'all', added:'3', sort:'found'},
   'unread': {view:'all', unreadOnly:true, sort:'found'}, 'date-unknown': {view:'all', posted:'unknown'}, 'my-list': {section:'saved'},
 };
@@ -1126,6 +1128,7 @@ function emptyBrowse(pool){
   if(ui.view === 'new' && !pool.length) [title, msg] = ['Nothing posted in the last 7 days', 'Listings with a posting date this week will show up here.'];
   else if(P0 && P0.id === 'motor' && T.motor && !pool.some(j => j.tracks.motor)) [title, msg] = ['No motorsport listings right now', T.motor.empty];
   else if(P0 && P0.id === 'fall' && T.fall && ui.f.term === T.fall.season_label) [title, msg] = [`No ${T.fall.tab} listings yet`, T.fall.empty];
+  else if(P0 && P0.id === 'coop' && T.coop && !pool.some(j => j.tracks.coop)) [title, msg] = [`No ${T.coop.tab} yet`, T.coop.empty];
   return `<li class="empty"><b>${esc(title)}</b><p>${esc(msg)}</p><button type="button" class="btn" data-clear="all">Clear all filters</button></li>`;
 }
 
@@ -1891,6 +1894,17 @@ def track_info(profile: dict) -> dict:
             "empty": f"No {fall} postings within {radius} miles of {home} yet. Fall co-ops are mostly posted "
                      f"January to April. Remove the {fall} term filter to see nearby postings that don't name a season.",
         }
+    co = profile.get("coop", {})
+    if co.get("enabled", False):
+        term = f"{co.get('season', 'fall').title()} {co.get('year', 2027)}"
+        info["coop"] = {
+            "tab": f"{term} co-ops", "season_label": term,
+            "note": f"{term} co-ops and internships anywhere in the U.S., any company and any engineering discipline "
+                    "(aerospace and mechanical first). Co-op titles that don't name a term are included. "
+                    "Use the search box and the State filter to narrow it.",
+            "empty": f"No {term} co-ops found yet. Most fall co-ops are posted January to April; new ones show up "
+                     "here as soon as a scan finds them. The Predicted tab shows which companies posted fall roles last cycle.",
+        }
     return info
 
 
@@ -2009,7 +2023,7 @@ def update_readme(path: Path, jobs: list[dict], page_url: str, now: dt.datetime,
     jobs = [j for j in jobs if not j.get("lead")]
     summer = [j for j in jobs if "summer" in j["tracks"]]
     others = ", ".join(f"{sum(1 for j in jobs if t in j['tracks'])} {name}"
-                       for t, name in (("motor", "in Motorsports"), ("fall", "Fall 2027 near home"),
+                       for t, name in (("motor", "in Motorsports"), ("coop", "Fall 2027 co-ops"), ("fall", "Fall 2027 near home"),
                                        ("broad", "in All engineering")))
     if leads:
         others += f", {leads} leads without a direct link"

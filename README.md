@@ -15,6 +15,7 @@ results to a page I can open on my phone.
 | **New this week** | Everything from the other tabs posted in the last 7 days |
 | **Summer 2027** | Aerospace and mechanical internships at aerospace companies (the main list) |
 | **Motorsports** | Engineering internships at racing teams and motorsport companies (NASCAR, IndyCar, F1 and sports car teams, race engine builders), plus racing roles at any company, for spring, summer or fall 2027, since race teams hire for every part of the season |
+| **Fall 2027 co-ops** | Fall 2027 co-ops and internships anywhere in the U.S., any company and any engineering discipline (aerospace and mechanical ranked first). Co-op titles that don't name a term are included. Search box and State filter narrow it. Link: `#fall-co-ops` |
 | **Fall 2027 near UCF** | Fall 2027 internships and co-ops within 55 miles of UCF (Orlando to the Space Coast, Melbourne included), plus remote ones, any engineering discipline |
 | **All engineering** | Every Summer 2027 engineering internship from any company or major, with mechanical and aerospace ranked first and a discipline filter |
 | **All opportunities** | Every engineering internship and student program the scan found in the last 15 days, at any fit score, any term and anywhere in the U.S., with its own filters: term and year, state, remote, distance from UCF, posted date known or not, uncertain or not, and eligibility problems hidden or not. Active filters show as chips with a Reset button; they don't change the other tabs |

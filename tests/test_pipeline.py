@@ -132,6 +132,24 @@ class Matching(unittest.TestCase):
         self.assertEqual(a["discipline"], "Mechanical")
         self.assertIn("Field taken from the majors the description lists", a["uncertain"])
 
+    def test_fall_coop_section(self):
+        m = matcher()
+        desc = "Currently enrolled students pursuing a degree in Aerospace Engineering. Design fixtures in SolidWorks."
+        far = dict(company="Generic Aero Co", location="Seattle, WA", description=desc)
+        # Fall 2027 anywhere in the U.S.: in the co-op section, not the near-home one
+        a, _ = m.analyze(job(title="Aerospace Engineering Co-op - Fall 2027", **far))
+        self.assertIn("coop", a["tracks"])
+        self.assertNotIn("fall", a["tracks"])
+        # A co-op title with no term named is kept; a plain intern title with no term is not
+        a, _ = m.analyze(job(title="Mechanical Engineering Co-op", **far))
+        self.assertIn("coop", a["tracks"])
+        a, _ = m.analyze(job(title="Mechanical Engineering Intern", **far))
+        self.assertNotIn("coop", a["tracks"])
+        # Another term named: out
+        for t in ("Mechanical Engineering Co-op - Spring 2027", "Mechanical Engineering Intern - Summer 2027"):
+            a, _ = m.analyze(job(title=t, **far))
+            self.assertNotIn("coop", a["tracks"], t)
+
     def test_terms(self):
         m = matcher()
         self.assertEqual(m.terms_of({"title": "Intern - Fall 2027"}, ""), ["Fall 2027"])
