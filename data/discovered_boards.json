@@ -799,6 +799,21 @@
   "state": "active",
   "last_ok": "2026-12-04"
  },
+ "ashby:sunday": {
+  "kind": "ashby",
+  "board": "sunday",
+  "name": "Sunday Robotics",
+  "first_seen": "2026-12-04",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Systems Engineer Intern)",
+  "engineering": true,
+  "last_seen": "2026-12-04",
+  "label": "Sunday Robotics",
+  "tried": "2026-12-04",
+  "last_ok": "2026-12-04",
+  "validated": "2026-12-04"
+ },
  "ashby:swarmaero": {
   "kind": "ashby",
   "board": "swarmaero",
@@ -1281,7 +1296,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 18,
+  "fails": 19,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -4261,15 +4276,18 @@
   "host": "seagatecareers.com",
   "name": "Seagate Technology",
   "first_seen": "2026-11-20",
-  "fails": 0,
-  "state": "active",
+  "fails": 1,
+  "state": "repair",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Systems Hardware Engineering Intern)",
   "engineering": true,
   "last_seen": "2025-11-30",
   "label": "Seagate Technology",
   "tried": "2026-11-23",
   "last_ok": "2026-12-04",
-  "validated": "2026-11-23"
+  "validated": "2026-11-23",
+  "error": "HTTP 500",
+  "fail_since": "2026-12-04",
+  "next_try": "2026-12-04"
  },
  "ukg:https://recruiting.ultipro.com/app1010arai/jobboard/07442cec-d18e-4589-ab15-8342edc29af7": {
   "kind": "ukg",
@@ -4894,7 +4912,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-03",
   "state": "active",
   "label": "Analog Devices",
   "last_ok": "2026-12-01"

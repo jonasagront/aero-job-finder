@@ -516,7 +516,7 @@
    "active": 545,
    "candidate": 8,
    "covered": 7,
-   "repair": 3,
+   "repair": 4,
    "moved": 1
   },
   "repair": [
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 18,
+    "fails": 19,
     "error": "HTTP 404",
     "next_try": "2026-12-18",
     "last_ok": "2026-11-25",
@@ -554,6 +554,18 @@
     "next_try": "2026-12-06",
     "last_ok": "2026-11-20",
     "since": "2026-11-20",
+    "moved_to": ""
+   },
+   {
+    "name": "Seagate Technology",
+    "kind": "successfactors",
+    "via": "2 mechanical/aerospace internships on the lists (e.g. Systems Hardware Engineering Intern)",
+    "link": "https://seagatecareers.com/search/?q=intern",
+    "fails": 1,
+    "error": "HTTP 500",
+    "next_try": "2026-12-04",
+    "last_ok": "2026-12-04",
+    "since": "2026-12-04",
     "moved_to": ""
    }
   ],
