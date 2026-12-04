@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**285 Summer 2027 aerospace matches** (2 in Motorsports, 12 Fall 2027 co-ops near home, 979 in All engineering, 92 leads without a direct link) as of Dec 3, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**268 Summer 2027 aerospace matches** (1 in Motorsports, 8 Fall 2027 co-ops near home, 909 in All engineering, 167 leads without a direct link) as of Dec 4, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -97,14 +97,13 @@ history fills more of that in.
 | 85 | Sandia National Laboratories | Intern, R&D Graduate Year Round - Concentrating Solar Thermal Technologies, Onsite | – | 2 of 2 | Albuquerque, NM, USA | 2026-11-19 | [Apply](https://sandia.jobs/535112F90DDF471BB17D1255B71A36D925) |
 | 85 | Busek | Northeastern University Coop - Engineering | 1 of 1 | 2.5 of 3 | Natick, MA | 2026-11-25 | [Apply](https://busek.applytojob.com/apply/9aQfqVda4Q/Northeastern-University-Coop--Engineering) |
 | 85 | Lockheed Martin | Satellite Operations Intern | 3.5 of 5 | 3 of 3 | Sunnyvale, CA | 2026-11-24 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477890213) |
+| 85 | MIT Lincoln Laboratory | CAD Design Specialist CO-OP / Group 07-71 / June - November 2026 🆕 | 2 of 3 | – | Lexington, MA, US | 2026-12-04 | [Apply](https://careers.ll.mit.edu/job/Lexington-CAD-Design-Specialist-CO-OP-Group-07-71-June-November-2026-MA-02420/1391103300/) |
 | 83 | Lockheed Martin | Aerospace or Industrial Engineer (Aviation Safety & Airworthiness) - Intern | 2 of 3 | 3 of 3 | Marietta, GA | 2026-12-02 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477970297) |
 | 82 | Scout Space | Mechanical Engineering Intern (Summer 2027) | 1 of 1 | 3 of 3 | Reston, VA | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489237008) |
-| 82 | Castelion | Spring/Summer 2027 Engineering Internships | 1 of 1 | 3.5 of 4 | Rio Rancho, NM; Torrance, CA | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4464192009) |
 | 80 | Lockheed Martin | Mechanical Engineer Intern | 3.5 of 6 | 4 of 4 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477812765) |
 | 80 | Apex Space | Mechanical Ground Systems Engineering Internship (Summer 2027) | 3.5 of 7 | 6 of 6 | Los Angeles | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627) |
 | 80 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Structural & Thermal-Fluids Engineering (Group Group 07-74) | – | 0.5 of 1 | Lexington, MA, US | 2026-11-19 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Structural-&-Thermal-Fluids-Engineering-%28Group-Group-07-74%29-MA-02420/1442417400/) |
 | 80 | MIT Lincoln Laboratory | Rapid Prototyping Aero/Mech Co-Op - Group 77 | – | 2 of 2 | Lexington, MA, US | 2026-11-20 | [Apply](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-AeroMech-Co-Op-Group-77-MA-02420/1423005300/) |
-| 80 | MIT Lincoln Laboratory | Structural & Thermal-Fluids Engineering Co-Op (Spring/Summer 2027) - Group 07-74 | – | 0.5 of 1 | Lexington, MA, US | 2026-11-18 | [Apply](https://careers.ll.mit.edu/job/Lexington-Structural-&-Thermal-Fluids-Engineering-Co-Op-%28SpringSummer-2027%29-Group-07-74-MA-02420/1451968600/) |
 | 79 | The Aerospace Corporation | 2027 Thermostructures Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
 | 79 | Los Alamos National Laboratory | Mechanical Engineering Post-Bachelor Intern | 3 of 5 | 3 of 3 | Los Alamos, NM | 2026-12-01 | [Apply](https://lanl.jobs/search/jobdetails/mechanical-engineering-post-bachelor-intern/3535e9e4-c560-44f8-bd8b-a90df3dd2d20) |
 | 78 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 5 of 5 | US-FL-MELBOURNE-308 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886463) |
@@ -118,12 +117,13 @@ history fills more of that in.
 | 76 | First Order Effects | Engineering Intern (Summer 2027) | 2 of 3 | 3 of 3 | Austin | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/landfall/6c674ecd-766d-4ae2-b3b6-cb68dfe1554f) |
 | 75 | Lockheed Martin | College Student - Technical - N3 | 2 of 3 | 4 of 4 | Fort Worth, TX | 2026-12-01 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478013927) |
 | 75 | BAE Systems | Mechanical Engineer Intern Summer 2027 | 2.5 of 6 | 2 of 2 | Kingsport, Tennessee, United States | 2026-12-02 | [Apply](https://jobs.baesystems.com/global/en/job/132333BR) |
+| 75 | Airbus | Discover I 2027-2028 Structural Dynamics and Aeroelasticity Intern | – | 2 of 2 | Getafe Area | 2026-11-24 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Discover-I-2027-2028-Structural-Dynamics-and-Aeroelasticity-Intern_JR10458278) |
 <!-- JOBS:END -->
 
 ## Expected soon
 
 <!-- PREDICTED:START -->
-**22 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
+**23 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
 
 | Expected | Company | Role | For | Last cycle's posting date | Career site |
 |---|---|---|---|---|---|

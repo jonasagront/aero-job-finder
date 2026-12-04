@@ -510,7 +510,7 @@
   }
  },
  "report": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "added": [],
   "states": {
    "active": 545,
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 17,
+    "fails": 18,
     "error": "HTTP 404",
-    "next_try": "2026-12-17",
+    "next_try": "2026-12-18",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -638,7 +638,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-03",
+    "last_ok": "2026-12-04",
     "since": "",
     "moved_to": ""
    },
@@ -661,9 +661,9 @@
     "kind": "ashby",
     "via": "2 mechanical/aerospace internships on the lists (e.g. Packaging Engineering Intern)",
     "link": "https://jobs.ashbyhq.com/atomicsemi",
-    "fails": 5,
+    "fails": 6,
     "error": "HTTP 404",
-    "next_try": "2026-12-04",
+    "next_try": "2026-12-12",
     "last_ok": "",
     "since": "2026-11-20",
     "moved_to": ""
@@ -673,9 +673,9 @@
     "kind": "greenhouse",
     "via": "2 mechanical/aerospace internships on the lists (e.g. Intern – Instrument Hardware Engineering)",
     "link": "https://job-boards.greenhouse.io/10xgenomics",
-    "fails": 5,
+    "fails": 6,
     "error": "HTTP 404",
-    "next_try": "2026-12-04",
+    "next_try": "2026-12-12",
     "last_ok": "",
     "since": "2026-11-20",
     "moved_to": ""
@@ -697,9 +697,9 @@
     "kind": "lever",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Intern – Hardware Engineer - Hardware Engineering)",
     "link": "https://jobs.lever.co/anysignal",
-    "fails": 5,
+    "fails": 6,
     "error": "HTTP 404",
-    "next_try": "2026-12-04",
+    "next_try": "2026-12-12",
     "last_ok": "",
     "since": "2026-11-22",
     "moved_to": ""
@@ -830,14 +830,6 @@
     ]
    },
    {
-    "host": "eaton.eightfold.ai",
-    "count": 2,
-    "companies": [
-     "Eaton",
-     "Eaton Corporation"
-    ]
-   },
-   {
     "host": "careers.jhuapl.edu",
     "count": 2,
     "companies": [
@@ -857,13 +849,6 @@
     "count": 1,
     "companies": [
      "Jane Street"
-    ]
-   },
-   {
-    "host": "lifeattiktok.com",
-    "count": 1,
-    "companies": [
-     "TikTok"
     ]
    },
    {
@@ -913,6 +898,20 @@
     "count": 1,
     "companies": [
      "Amazon"
+    ]
+   },
+   {
+    "host": "google.com",
+    "count": 1,
+    "companies": [
+     "Google"
+    ]
+   },
+   {
+    "host": "globalhr.wd5.myworkdayjobs.com",
+    "count": 1,
+    "companies": [
+     "RTX"
     ]
    }
   ],
