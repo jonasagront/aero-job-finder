@@ -89,11 +89,12 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**254 Summer 2027 aerospace matches** (1 in Motorsports, 8 Fall 2027 co-ops near home, 830 in All engineering, 166 leads without a direct link) as of Dec 5, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**254 Summer 2027 aerospace matches** (1 in Motorsports, 8 Fall 2027 co-ops near home, 832 in All engineering, 177 leads without a direct link) as of Dec 5, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | 88 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Mechanical Engineering (Group 07-71) | – | – | Lexington, MA, US | 2026-11-25 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Mechanical-Engineering-%28Group-07-71%29-MA-02420/1434255400/) |
+| 87 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Fabrication Engineering Integration (Group 07-72) | 5 of 7 | 4 of 4 | Lexington, MA, US | 2026-12-05 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Fabrication-Engineering-Integration-%28Group-07-72%29-MA-02420/1448734700/) |
 | 85 | Busek | Northeastern University Coop - Engineering | 1 of 1 | 2.5 of 3 | Natick, MA | 2026-11-25 | [Apply](https://busek.applytojob.com/apply/9aQfqVda4Q/Northeastern-University-Coop--Engineering) |
 | 85 | Lockheed Martin | Satellite Operations Intern | 3.5 of 5 | 3 of 3 | Sunnyvale, CA | 2026-11-24 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477890213) |
 | 85 | MIT Lincoln Laboratory | CAD Design Specialist CO-OP / Group 07-71 / June - November 2026 | 2 of 3 | – | Lexington, MA, US | 2026-12-04 | [Apply](https://careers.ll.mit.edu/job/Lexington-CAD-Design-Specialist-CO-OP-Group-07-71-June-November-2026-MA-02420/1391103300/) |
@@ -117,7 +118,6 @@ history fills more of that in.
 | 75 | Lockheed Martin | College Student - Technical - N3 | 2 of 3 | 4 of 4 | Fort Worth, TX | 2026-12-01 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478013927) |
 | 75 | BAE Systems | Mechanical Engineer Intern Summer 2027 | 2.5 of 6 | 2 of 2 | Kingsport, Tennessee, United States | 2026-12-02 | [Apply](https://jobs.baesystems.com/global/en/job/132333BR) |
 | 75 | Space Dynamics Laboratory | Student: Chemical Analysis Lab Engineering Assistant 🆕 | 2 of 2 | 3 of 4 | North Logan, UT | 2026-12-04 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/mOFpM9hYxY/Student-Chemical-Analysis-Lab-Engineering-Assistant) |
-| 75 | Airbus | Discover I 2027-2028 Structural Dynamics and Aeroelasticity Intern | – | 2 of 2 | Getafe Area | 2026-11-24 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Discover-I-2027-2028-Structural-Dynamics-and-Aeroelasticity-Intern_JR10458278) |
 <!-- JOBS:END -->
 
 ## Expected soon

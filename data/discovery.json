@@ -513,10 +513,10 @@
   "date": "2026-12-05",
   "added": [],
   "states": {
-   "active": 545,
+   "active": 546,
    "candidate": 8,
    "covered": 7,
-   "repair": 4,
+   "repair": 3,
    "moved": 1
   },
   "repair": [
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 20,
+    "fails": 21,
     "error": "HTTP 404",
     "next_try": "2026-12-19",
     "last_ok": "2026-11-25",
@@ -554,18 +554,6 @@
     "next_try": "2026-12-06",
     "last_ok": "2026-11-20",
     "since": "2026-11-20",
-    "moved_to": ""
-   },
-   {
-    "name": "Shure",
-    "kind": "icims",
-    "via": "3 mechanical/aerospace internships on the lists (e.g. Audio Test Engineering Intern)",
-    "link": "https://careersus-shure.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 1,
-    "error": "HTTP 502",
-    "next_try": "2026-12-05",
-    "last_ok": "2026-12-04",
-    "since": "2026-12-05",
     "moved_to": ""
    }
   ],
