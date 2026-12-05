@@ -1,35 +1,35 @@
-# 35 new internships, 198 sources failing (Dec 5)
+# 28 new internships, 194 sources failing (Dec 5)
 
 ## New since the last digest (best fits first)
 
 - **90** Peak Energy: [Mechanical Design Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5317339007) · Burlingame, California · posted 2026-12-04 · All engineering
-- **88** Johns Hopkins Applied Physics Laboratory: [2027 Internship - Mechanical Engineer, Shipboard Systems](https://careers.jhuapl.edu/jobs/60048) · Laurel, Maryland · posted 2026-12-04 · All engineering
-- **84** Howmet Aerospace: [Product Engineer Co-Op](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875) · LaPorte, IN, United States · posted 2026-12-04 · Summer 2027
-- **84** Redwire: [Mechanical Engineering Intern - Summer 2027](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-longmont-colorado-united-states) · Longmont, Colorado, US · posted 2026-12-04 · Summer 2027
-- **81** Clean Harbors: [Chemical Engineer Intern - Summer 2027](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166915) · East Chicago, IN, United States · posted 2026-12-04 · All engineering
-- **77** Impulse Space: [Materials Engineering Internship (Summer 2027)](https://impulsespace.pinpointhq.com/en/postings/7d043c9d-a30e-42ab-ab28-3f25017f7700) · Redondo Beach  · posted 2026-12-04 · Summer 2027
 - **77** Space Dynamics Laboratory: [Student: Chemical Analysis Lab Engineering Assistant](https://spacedynamicslaboratory.applytojob.com/apply/mOFpM9hYxY/Student-Chemical-Analysis-Lab-Engineering-Assistant) · North Logan, UT · posted 2026-12-04 · All engineering
+- **64** Tactile Medical: [Digital Firmware Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) · Minneapolis, MN · listed 2026-12-04 on Simplify Summer 2027 list · All engineering
 - **60** Neptune Medical: [Robotics Project Management Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4761101005) · Burlingame, California, United States · posted 2026-12-04 · All engineering
 - **59** Rivian and Volkswagen Group Technologies: [Mechanical Lab Engineering Intern (May/June - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61) · Palo Alto, California · posted 2026-12-04 · All engineering
-- **56** AbbVie: [2027 mRNA Process Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017248506-2027-mrna-process-development-intern) · North Chicago, IL, United States · posted 2026-12-04 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **56** Skyworks: [Test Engineering Summer Intern (May-Aug '27)](https://careers.skyworksinc.com/job/Test-Engineering-Summer-Intern-%28May-Aug-'27%29/78424-en_US) · Hillsboro, OR, USA · posted 2026-12-04 · All engineering
-- **51** Honeywell Aerospace: [High School Intern (AZ) - Engineering (US Persons)](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121350) · Phoenix, AZ, United States · posted 2026-12-04 · Summer 2027
 - **51** Redwire: [Mechanical Engineering Intern](https://www.google.com/search?q=Redwire+%22Mechanical+Engineering+Intern%22) · Longmont, CO, United States · listed 2026-12-04 on intern-list.com · All engineering
-- **48** ASML: [Electrical Connectivity Design Engineering Intern - Electronics Development](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) · Wilton, CT · listed 2026-12-04 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
-- **48** Redwire: [Mechanical Engineering Intern - Summer 2027](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states) ·  · posted 2026-12-04 · All engineering _(uncertain: Full description not loaded)_
-- ...and 20 more
+- **50** Jacobs: [Piping Engineering Intern - Summer 2027](https://jacobs.jobs/1775E4993709498088C85788983671DA25) · Moon Township, PA, USA · posted 2026-12-05 · All engineering
+- **50** Jacobs: [Piping Engineering Intern - Summer 2027](https://jacobs.jobs/5A5B3EF6958E4C6FAB680BCF2B4A197125) · Tempe, AZ, USA · posted 2026-12-05 · All engineering
+- **50** Jacobs: [Piping Engineering Intern - Summer 2027](https://jacobs.jobs/672A8670C65D4082BB99A305D01FE79B25) · Portland, OR, USA · posted 2026-12-05 · All engineering
+- **48** WSP: [Construction Engineering Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100599) · West Palm Beach, FL, United States · posted 2026-12-04 · All engineering
+- **43** General Atomics: [Intern - Engineering](https://www.google.com/search?q=General+Atomics+%22Intern+-+Engineering%22) · Tupelo, MS, United States · listed 2026-12-05 on intern-list.com · All engineering
+- **40** Jacobs: [Water / Environmental Engineering Intern - Summer 2027](https://jacobs.jobs/F042F98E97AF4A208BCC8A4AD52B50C425) · Syracuse, NY, USA · posted 2026-12-05 · All engineering
+- **39** Analytical Mechanics Associates: [Systems Safety Engineering Intern](https://www.google.com/search?q=Analytical+Mechanics+Associates+%22Systems+Safety+Engineering+Intern%22) · Edwards, CA, United States · listed 2026-12-04 on intern-list.com · All engineering
+- **39** Applied Materials: [Systems Engineering Intern - Optics](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) · Santa Clara, CA · listed 2026-12-04 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
+- ...and 13 more
 
-All 50 newly found (15 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 44 newly found (16 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Collection problems
 
 - Northrop Grumman: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-04) — check by hand: https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site
 - Boeing: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-04) — check by hand: https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS
 - RTX (Raytheon, Pratt & Whitney, Collins): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway
-- Blue Origin: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-04) — check by hand: https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
+- Blue Origin: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-04) — check by hand: https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin
 - GE Aerospace: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-04) — check by hand: https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite
 - Boeing (intern site): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://boeing.wd1.myworkdayjobs.com/INTERN
-- Sierra Space: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-04) — check by hand: https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site
+- Sierra Space: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-04) — check by hand: https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site
 - Axiom Space: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-04) — check by hand: https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site
 - AeroVironment: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://avav.wd1.myworkdayjobs.com/avav
 - Airbus: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus

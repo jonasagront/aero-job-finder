@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 21,
+    "fails": 22,
     "error": "HTTP 404",
     "next_try": "2026-12-19",
     "last_ok": "2026-11-25",
@@ -798,6 +798,14 @@
     ]
    },
    {
+    "host": "careers.rdw.com",
+    "count": 2,
+    "companies": [
+     "Redwire",
+     "Redwire Space"
+    ]
+   },
+   {
     "host": "recruiting.ultipro.ca",
     "count": 2,
     "companies": [
@@ -811,14 +819,6 @@
     "companies": [
      "Eutelsat",
      "OneWeb"
-    ]
-   },
-   {
-    "host": "careers.rdw.com",
-    "count": 2,
-    "companies": [
-     "Redwire",
-     "Redwire Space"
     ]
    },
    {

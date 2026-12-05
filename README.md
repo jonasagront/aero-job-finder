@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**254 Summer 2027 aerospace matches** (1 in Motorsports, 8 Fall 2027 co-ops near home, 832 in All engineering, 177 leads without a direct link) as of Dec 5, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**254 Summer 2027 aerospace matches** (1 in Motorsports, 9 Fall 2027 co-ops near home, 847 in All engineering, 165 leads without a direct link) as of Dec 5, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -102,6 +102,7 @@ history fills more of that in.
 | 84 | Howmet Aerospace | Product Engineer Co-Op | 2 of 2 | 2 of 2 | LaPorte, IN, United States | 2026-12-04 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875) |
 | 84 | Redwire | Mechanical Engineering Intern - Summer 2027 | 3 of 5 | – | Longmont, Colorado, US | 2026-12-04 | [Apply](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-longmont-colorado-united-states) |
 | 83 | Lockheed Martin | Aerospace or Industrial Engineer (Aviation Safety & Airworthiness) - Intern | 2 of 3 | 3 of 3 | Marietta, GA | 2026-12-02 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477970297) |
+| 83 | Redwire | Mechanical Engineering Intern - Summer 2027 | 3 of 5 | – | Albuquerque, New Mexico, US | 2026-12-04 | [Apply](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states) |
 | 80 | Lockheed Martin | Mechanical Engineer Intern | 3.5 of 6 | 4 of 4 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477812765) |
 | 80 | Apex Space | Mechanical Ground Systems Engineering Internship (Summer 2027) | 3.5 of 7 | 6 of 6 | Los Angeles | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627) |
 | 80 | MIT Lincoln Laboratory | Rapid Prototyping Aero/Mech Co-Op - Group 77 | – | 2 of 2 | Lexington, MA, US | 2026-11-20 | [Apply](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-AeroMech-Co-Op-Group-77-MA-02420/1423005300/) |
@@ -117,7 +118,6 @@ history fills more of that in.
 | 76 | First Order Effects | Engineering Intern (Summer 2027) | 2 of 3 | 3 of 3 | Austin | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/landfall/6c674ecd-766d-4ae2-b3b6-cb68dfe1554f) |
 | 75 | Lockheed Martin | College Student - Technical - N3 | 2 of 3 | 4 of 4 | Fort Worth, TX | 2026-12-01 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478013927) |
 | 75 | BAE Systems | Mechanical Engineer Intern Summer 2027 | 2.5 of 6 | 2 of 2 | Kingsport, Tennessee, United States | 2026-12-02 | [Apply](https://jobs.baesystems.com/global/en/job/132333BR) |
-| 75 | Space Dynamics Laboratory | Student: Chemical Analysis Lab Engineering Assistant 🆕 | 2 of 2 | 3 of 4 | North Logan, UT | 2026-12-04 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/mOFpM9hYxY/Student-Chemical-Analysis-Lab-Engineering-Assistant) |
 <!-- JOBS:END -->
 
 ## Expected soon
