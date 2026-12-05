@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-12-01",
+  "10x Genomics": "2026-12-05",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2026-12-04",
   "AMCA": "2026-11-21",
@@ -84,7 +84,9 @@
   "BRINC": "2026-12-04",
   "BWXT": "2026-12-04",
   "Badger Meter": "2026-12-04",
-  "Baltimore Aircoil Company": "2026-12-04"
+  "Baltimore Aircoil Company": "2026-12-04",
+  "Barnes Aerospace": "2026-12-05",
+  "Barr": "2026-12-05"
  },
  "runs": [
   {
@@ -1236,6 +1238,36 @@
     {
      "source": "Atomic Semi",
      "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "boards": [
+    {
+     "source": "Barnes Aerospace",
+     "kind": "workable",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "Barr",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
      "in_scope": 0,
      "found": 0,
      "misses": [],

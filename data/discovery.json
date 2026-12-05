@@ -510,7 +510,7 @@
   }
  },
  "report": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "added": [],
   "states": {
    "active": 545,
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 19,
+    "fails": 20,
     "error": "HTTP 404",
-    "next_try": "2026-12-18",
+    "next_try": "2026-12-19",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -557,15 +557,15 @@
     "moved_to": ""
    },
    {
-    "name": "Seagate Technology",
-    "kind": "successfactors",
-    "via": "2 mechanical/aerospace internships on the lists (e.g. Systems Hardware Engineering Intern)",
-    "link": "https://seagatecareers.com/search/?q=intern",
+    "name": "Shure",
+    "kind": "icims",
+    "via": "3 mechanical/aerospace internships on the lists (e.g. Audio Test Engineering Intern)",
+    "link": "https://careersus-shure.icims.com/jobs/search?ss=1&searchKeyword=intern",
     "fails": 1,
-    "error": "HTTP 500",
-    "next_try": "2026-12-04",
+    "error": "HTTP 502",
+    "next_try": "2026-12-05",
     "last_ok": "2026-12-04",
-    "since": "2026-12-04",
+    "since": "2026-12-05",
     "moved_to": ""
    }
   ],
@@ -650,7 +650,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-05",
     "since": "",
     "moved_to": ""
    },
@@ -826,6 +826,14 @@
     ]
    },
    {
+    "host": "careers.rdw.com",
+    "count": 2,
+    "companies": [
+     "Redwire",
+     "Redwire Space"
+    ]
+   },
+   {
     "host": "recruitingbypaycor.com",
     "count": 2,
     "companies": [
@@ -861,6 +869,13 @@
     "count": 1,
     "companies": [
      "Jane Street"
+    ]
+   },
+   {
+    "host": "lifeattiktok.com",
+    "count": 1,
+    "companies": [
+     "TikTok"
     ]
    },
    {
@@ -910,20 +925,6 @@
     "count": 1,
     "companies": [
      "Amazon"
-    ]
-   },
-   {
-    "host": "google.com",
-    "count": 1,
-    "companies": [
-     "Google"
-    ]
-   },
-   {
-    "host": "globalhr.wd5.myworkdayjobs.com",
-    "count": 1,
-    "companies": [
-     "RTX"
     ]
    }
   ],
