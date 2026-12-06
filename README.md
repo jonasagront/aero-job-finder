@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**254 Summer 2027 aerospace matches** (1 in Motorsports, 9 Fall 2027 co-ops near home, 847 in All engineering, 165 leads without a direct link) as of Dec 5, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**236 Summer 2027 aerospace matches** (1 in Motorsports, 8 Fall 2027 co-ops near home, 735 in All engineering, 160 leads without a direct link) as of Dec 6, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -105,7 +105,6 @@ history fills more of that in.
 | 83 | Redwire | Mechanical Engineering Intern - Summer 2027 | 3 of 5 | – | Albuquerque, New Mexico, US | 2026-12-04 | [Apply](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states) |
 | 80 | Lockheed Martin | Mechanical Engineer Intern | 3.5 of 6 | 4 of 4 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477812765) |
 | 80 | Apex Space | Mechanical Ground Systems Engineering Internship (Summer 2027) | 3.5 of 7 | 6 of 6 | Los Angeles | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627) |
-| 80 | MIT Lincoln Laboratory | Rapid Prototyping Aero/Mech Co-Op - Group 77 | – | 2 of 2 | Lexington, MA, US | 2026-11-20 | [Apply](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-AeroMech-Co-Op-Group-77-MA-02420/1423005300/) |
 | 79 | The Aerospace Corporation | 2027 Thermostructures Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
 | 79 | Los Alamos National Laboratory | Mechanical Engineering Post-Bachelor Intern | 3 of 5 | 3 of 3 | Los Alamos, NM | 2026-12-01 | [Apply](https://lanl.jobs/search/jobdetails/mechanical-engineering-post-bachelor-intern/3535e9e4-c560-44f8-bd8b-a90df3dd2d20) |
 | 78 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 5 of 5 | US-FL-MELBOURNE-308 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886463) |
@@ -114,16 +113,17 @@ history fills more of that in.
 | 77 | ICEYE | Engineering Intern - HAPS | 2.5 of 4 | 2 of 2 | Valencia | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61) |
 | 77 | Impulse Space | Materials Engineering Internship (Summer 2027) | 3 of 4 | 2.5 of 4 | Redondo Beach  | 2026-12-04 | [Apply](https://impulsespace.pinpointhq.com/en/postings/7d043c9d-a30e-42ab-ab28-3f25017f7700) |
 | 76 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Interceptor and Sensor Technology (Group 03-38) | – | – | Lexington, MA, US | 2026-11-21 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Interceptor-and-Sensor-Technology-%28Group-03-38%29-MA-02420/1433606100/) |
-| 76 | Intuitive Machines | Mechanisms Engineering Intern | – | 2 of 2 | Glen Burnie, MD | 2026-11-20 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&lang=en_US&locale=en_US&ccId=19000101_000001&jobId=9207519357554_251) |
 | 76 | First Order Effects | Engineering Intern (Summer 2027) | 2 of 3 | 3 of 3 | Austin | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/landfall/6c674ecd-766d-4ae2-b3b6-cb68dfe1554f) |
 | 75 | Lockheed Martin | College Student - Technical - N3 | 2 of 3 | 4 of 4 | Fort Worth, TX | 2026-12-01 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478013927) |
-| 75 | BAE Systems | Mechanical Engineer Intern Summer 2027 | 2.5 of 6 | 2 of 2 | Kingsport, Tennessee, United States | 2026-12-02 | [Apply](https://jobs.baesystems.com/global/en/job/132333BR) |
+| 75 | Space Dynamics Laboratory | Student: Chemical Analysis Lab Engineering Assistant | 2 of 2 | 3 of 4 | North Logan, UT | 2026-12-04 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/mOFpM9hYxY/Student-Chemical-Analysis-Lab-Engineering-Assistant) |
+| 75 | Airbus | Discover I 2027-2028 Structural Dynamics and Aeroelasticity Intern | – | 2 of 2 | Getafe Area | 2026-11-24 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Discover-I-2027-2028-Structural-Dynamics-and-Aeroelasticity-Intern_JR10458278) |
+| 75 | Draper | Materials and Chemistry Engineering Intern (Summer 2027) | – | 5 of 5 | Cambridge, MA | 2026-11-23 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Materials-and-Chemistry-Engineering-Intern--Summer-2027-_JR003177) |
 <!-- JOBS:END -->
 
 ## Expected soon
 
 <!-- PREDICTED:START -->
-**28 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
+**29 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
 
 | Expected | Company | Role | For | Last cycle's posting date | Career site |
 |---|---|---|---|---|---|
@@ -136,7 +136,7 @@ history fills more of that in.
 | ~2026-12-06 (due now) | Parsons | Space Systems Engineer Intern | Summer 2027 | 2024-12-06 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
 | ~2026-12-10 (due now) | General Dynamics Mission Systems | Intern Engineer Co-op - Start | Summer 2027 | 2025-12-10 | [Open](https://careers-gdeb.icims.com/jobs/search?ss=1&searchKeyword=intern) |
 | ~2026-12-12 (due now) | Nightwing | RF Engineering Intern | Summer 2027 | 2025-12-12 | [Open](https://nwis.wd12.myworkdayjobs.com/NW) |
-| ~2026-12-13 | Zipline | Embedded Engineering Intern | Summer 2027 | 2025-12-13 | [Open](https://job-boards.greenhouse.io/flyzipline) |
+| ~2026-12-13 (due now) | Zipline | Embedded Engineering Intern | Summer 2027 | 2025-12-13 | [Open](https://job-boards.greenhouse.io/flyzipline) |
 | ~2026-12-16 | Draper | Electronics Integration & Test Intern | Summer 2027 | 2025-12-16 | [Open](https://draper.wd5.myworkdayjobs.com/Draper_Careers) |
 | ~2026-12-17 | Parsons | Exploitation – And Analysis Engineer Intern - Test | Summer 2027 | 2024-12-17 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
 | ~2027-01-01 | Parsons | Computer Engineer Intern | Summer 2027 | 2025-11-25 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |

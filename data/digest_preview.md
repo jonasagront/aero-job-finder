@@ -1,4 +1,4 @@
-# 28 new internships, 194 sources failing (Dec 5)
+# 21 new internships, 194 sources failing (Dec 6)
 
 ## New since the last digest (best fits first)
 
@@ -9,17 +9,17 @@
 - **59** Rivian and Volkswagen Group Technologies: [Mechanical Lab Engineering Intern (May/June - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61) · Palo Alto, California · posted 2026-12-04 · All engineering
 - **56** Skyworks: [Test Engineering Summer Intern (May-Aug '27)](https://careers.skyworksinc.com/job/Test-Engineering-Summer-Intern-%28May-Aug-'27%29/78424-en_US) · Hillsboro, OR, USA · posted 2026-12-04 · All engineering
 - **51** Redwire: [Mechanical Engineering Intern](https://www.google.com/search?q=Redwire+%22Mechanical+Engineering+Intern%22) · Longmont, CO, United States · listed 2026-12-04 on intern-list.com · All engineering
-- **50** Jacobs: [Piping Engineering Intern - Summer 2027](https://jacobs.jobs/1775E4993709498088C85788983671DA25) · Moon Township, PA, USA · posted 2026-12-05 · All engineering
-- **50** Jacobs: [Piping Engineering Intern - Summer 2027](https://jacobs.jobs/5A5B3EF6958E4C6FAB680BCF2B4A197125) · Tempe, AZ, USA · posted 2026-12-05 · All engineering
-- **50** Jacobs: [Piping Engineering Intern - Summer 2027](https://jacobs.jobs/672A8670C65D4082BB99A305D01FE79B25) · Portland, OR, USA · posted 2026-12-05 · All engineering
 - **48** WSP: [Construction Engineering Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100599) · West Palm Beach, FL, United States · posted 2026-12-04 · All engineering
 - **43** General Atomics: [Intern - Engineering](https://www.google.com/search?q=General+Atomics+%22Intern+-+Engineering%22) · Tupelo, MS, United States · listed 2026-12-05 on intern-list.com · All engineering
-- **40** Jacobs: [Water / Environmental Engineering Intern - Summer 2027](https://jacobs.jobs/F042F98E97AF4A208BCC8A4AD52B50C425) · Syracuse, NY, USA · posted 2026-12-05 · All engineering
 - **39** Analytical Mechanics Associates: [Systems Safety Engineering Intern](https://www.google.com/search?q=Analytical+Mechanics+Associates+%22Systems+Safety+Engineering+Intern%22) · Edwards, CA, United States · listed 2026-12-04 on intern-list.com · All engineering
 - **39** Applied Materials: [Systems Engineering Intern - Optics](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) · Santa Clara, CA · listed 2026-12-04 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
-- ...and 13 more
+- **39** DZYNE Technologies: [Intern, Electrical Engineering](https://www.google.com/search?q=DZYNE+Technologies+%22Intern%2C+Electrical+Engineering%22) · Irvine, CA, United States · listed 2026-12-04 on intern-list.com · All engineering
+- **39** Saab: [Systems Engineering Co-op](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) · East Syracuse, NY · listed 2026-12-04 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
+- **38** General Motors: [AI Acceleration Engineering Intern](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048) · Warren, MI · listed 2026-12-04 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
+- **38** Huntington Ingalls Industries: [2027 COLLEGE SUMMER INTERN- INDUSTRIAL ENGINEERING](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INDUSTRIAL-ENGINEERING-Miss/1437347600/) · Pascagoula, Mississippi, United States · posted 2026-12-05 · All engineering
+- ...and 6 more
 
-All 44 newly found (16 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 31 newly found (10 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Collection problems
 
