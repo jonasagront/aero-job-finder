@@ -1296,7 +1296,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 24,
+  "fails": 25,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1589,7 +1589,7 @@
   "board": "jetzero",
   "name": "JetZero",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 2,
   "last_seen": "2026-10-05",
   "state": "repair",
   "last_ok": "2026-12-06",
@@ -4975,10 +4975,13 @@
   "site": "External_Career_Site",
   "name": "Axiom Space",
   "first_seen": "2026-10-27",
-  "fails": 0,
+  "fails": 1,
   "last_seen": "2026-11-25",
-  "state": "active",
-  "last_ok": "2026-12-04"
+  "state": "repair",
+  "last_ok": "2026-12-04",
+  "error": "HTTP 429",
+  "fail_since": "2026-12-06",
+  "next_try": "2026-12-06"
  },
  "workday:badgermeter.wd5.myworkdayjobs.com/us_careersite": {
   "kind": "workday",
@@ -5061,10 +5064,13 @@
   "site": "blueorigin",
   "name": "Blue Origin",
   "first_seen": "2026-10-27",
-  "fails": 0,
+  "fails": 1,
   "last_seen": "2026-12-06",
-  "state": "active",
-  "last_ok": "2026-12-04"
+  "state": "repair",
+  "last_ok": "2026-12-04",
+  "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+  "fail_since": "2026-12-06",
+  "next_try": "2026-12-06"
  },
  "workday:boeing.wd1.myworkdayjobs.com/external_careers": {
   "kind": "workday",
@@ -5423,7 +5429,7 @@
   "fails": 0,
   "last_seen": "2026-12-06",
   "state": "active",
-  "last_ok": "2026-12-01"
+  "last_ok": "2026-12-06"
  },
  "workday:dtna.wd5.myworkdayjobs.com/dtna_external": {
   "kind": "workday",
@@ -5631,7 +5637,7 @@
   "fails": 0,
   "last_seen": "2026-12-06",
   "state": "active",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-06"
  },
  "workday:gehc.wd5.myworkdayjobs.com/gehc_externalsite": {
   "kind": "workday",
@@ -6433,7 +6439,7 @@
   "fails": 0,
   "last_seen": "2026-12-06",
   "state": "active",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-06"
  },
  "workday:nidec.wd1.myworkdayjobs.com/nidec": {
   "kind": "workday",
@@ -6789,7 +6795,7 @@
   "fails": 0,
   "last_seen": "2026-12-06",
   "state": "active",
-  "last_ok": "2026-12-04"
+  "last_ok": "2026-12-06"
  },
  "workday:silabs.wd1.myworkdayjobs.com/siliconlabscareers": {
   "kind": "workday",

@@ -513,10 +513,10 @@
   "date": "2026-12-06",
   "added": [],
   "states": {
-   "active": 545,
+   "active": 543,
    "candidate": 8,
    "covered": 7,
-   "repair": 4,
+   "repair": 6,
    "moved": 1
   },
   "repair": [
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 24,
+    "fails": 25,
     "error": "HTTP 404",
     "next_try": "2026-12-20",
     "last_ok": "2026-11-25",
@@ -561,10 +561,34 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 1,
+    "fails": 2,
     "error": "HTTP 404",
     "next_try": "2026-12-06",
     "last_ok": "2026-12-06",
+    "since": "2026-12-06",
+    "moved_to": ""
+   },
+   {
+    "name": "Axiom Space",
+    "kind": "workday",
+    "via": "list link",
+    "link": "https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site",
+    "fails": 1,
+    "error": "HTTP 429",
+    "next_try": "2026-12-06",
+    "last_ok": "2026-12-04",
+    "since": "2026-12-06",
+    "moved_to": ""
+   },
+   {
+    "name": "Blue Origin",
+    "kind": "workday",
+    "via": "list link",
+    "link": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin",
+    "fails": 1,
+    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+    "next_try": "2026-12-06",
+    "last_ok": "2026-12-04",
     "since": "2026-12-06",
     "moved_to": ""
    }
@@ -810,6 +834,14 @@
     ]
    },
    {
+    "host": "careers.hpe.com",
+    "count": 2,
+    "companies": [
+     "Hpe Simplivity",
+     "Nimble Storage"
+    ]
+   },
+   {
     "host": "careers.rdw.com",
     "count": 2,
     "companies": [
@@ -839,14 +871,6 @@
     "companies": [
      "Ilmor",
      "York Space Systems"
-    ]
-   },
-   {
-    "host": "careers.hpe.com",
-    "count": 2,
-    "companies": [
-     "Hpe Simplivity",
-     "Nimble Storage"
     ]
    },
    {
