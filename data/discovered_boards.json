@@ -1296,7 +1296,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 23,
+  "fails": 24,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1589,10 +1589,13 @@
   "board": "jetzero",
   "name": "JetZero",
   "first_seen": "2026-11-05",
-  "fails": 0,
+  "fails": 1,
   "last_seen": "2026-10-05",
-  "state": "active",
-  "last_ok": "2026-12-06"
+  "state": "repair",
+  "last_ok": "2026-12-06",
+  "error": "HTTP 404",
+  "fail_since": "2026-12-06",
+  "next_try": "2026-12-06"
  },
  "greenhouse:k2spacecorporation": {
   "kind": "greenhouse",

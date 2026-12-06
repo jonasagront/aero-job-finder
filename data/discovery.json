@@ -513,10 +513,10 @@
   "date": "2026-12-06",
   "added": [],
   "states": {
-   "active": 546,
+   "active": 545,
    "candidate": 8,
    "covered": 7,
-   "repair": 3,
+   "repair": 4,
    "moved": 1
   },
   "repair": [
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 23,
+    "fails": 24,
     "error": "HTTP 404",
     "next_try": "2026-12-20",
     "last_ok": "2026-11-25",
@@ -554,6 +554,18 @@
     "next_try": "2026-12-06",
     "last_ok": "2026-11-20",
     "since": "2026-11-20",
+    "moved_to": ""
+   },
+   {
+    "name": "JetZero",
+    "kind": "greenhouse",
+    "via": "list link",
+    "link": "https://job-boards.greenhouse.io/jetzero",
+    "fails": 1,
+    "error": "HTTP 404",
+    "next_try": "2026-12-06",
+    "last_ok": "2026-12-06",
+    "since": "2026-12-06",
     "moved_to": ""
    }
   ],

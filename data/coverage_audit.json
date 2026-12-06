@@ -11,7 +11,7 @@
   "Atomic Semi": "2026-12-06",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
-  "Archer": "2026-12-04",
+  "Archer": "2026-12-06",
   "ASML": "2026-11-21",
   "AST SpaceMobile": "2026-11-21",
   "Modernizing Medicine": "2026-11-21",
@@ -92,7 +92,9 @@
   "Battelle": "2026-12-05",
   "Bechtel": "2026-12-05",
   "Bedrock Robotics": "2026-12-06",
-  "Bell": "2026-12-06"
+  "Bell": "2026-12-06",
+  "Benchmark Space Systems": "2026-12-06",
+  "BlackSky": "2026-12-06"
  },
  "runs": [
   {
@@ -1371,6 +1373,38 @@
      "found": 0,
      "misses": [],
      "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "boards": [
+    {
+     "source": "Benchmark Space Systems",
+     "kind": "breezy",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "BlackSky",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 34
+    },
+    {
+     "source": "Archer",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 75
     }
    ]
   }
