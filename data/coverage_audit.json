@@ -8,7 +8,7 @@
   "Niantic Spatial": "2026-11-20",
   "10x Genomics": "2026-12-06",
   "ALSO": "2026-11-20",
-  "Atomic Semi": "2026-12-06",
+  "Atomic Semi": "2026-12-07",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
   "Archer": "2026-12-06",
@@ -100,7 +100,9 @@
   "Blue Origin": "2026-12-07",
   "Blue Water Autonomy": "2026-12-07",
   "Bluestaq": "2026-12-07",
-  "Boeing": "2026-12-07"
+  "Boeing": "2026-12-07",
+  "Boeing (intern site)": "2026-12-07",
+  "Bombardier": "2026-12-07"
  },
  "runs": [
   {
@@ -1501,6 +1503,36 @@
      "found": 0,
      "misses": [],
      "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "boards": [
+    {
+     "source": "Boeing (intern site)",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Bombardier",
+     "kind": "successfactors",
+     "in_scope": 2,
+     "found": 2,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 84
+    },
+    {
+     "source": "Atomic Semi",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
     }
    ]
   }

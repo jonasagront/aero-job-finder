@@ -1,20 +1,25 @@
-# 11 new internships, 195 sources failing (Dec 7)
+# 76 new internships, 195 sources failing (Dec 7)
 
 ## New since the last digest (best fits first)
 
-- **48** RTX: [Engine Diagnostics Analytics and Data Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654) · Connecticut; East Hartford, CT · listed 2026-12-06 on Simplify Summer 2027 list · Summer 2027 _(uncertain: Full description not loaded)_
-- **48** RTX: [Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote](https://www.google.com/search?q=RTX+%22Engine+Diagnostics+Analytics+and+Data+Engineer+%E2%80%93+Intern+Summer+2027+-+Onsite%2FRemote%22) · East Hartford, CT, United States · listed 2026-12-06 on intern-list.com · Summer 2027
-- **46** RTX: [Next Gen Systems - Intern Summer 2027 - Onsite](https://www.google.com/search?q=RTX+%22Next+Gen+Systems+-+Intern+Summer+2027+-+Onsite%22) · Cedar Rapids, IA, United States · listed 2026-12-06 on intern-list.com · Summer 2027
-- **44** Rolls-Royce Motorcars: [Engineering Launch and Change Control Co-Op](https://jobs.bmwgroup.com/job/Engineering-Launch-and-Change-Control-Co-Op/202462-en_US) · Spartanburg, SC, USA · posted 2026-12-07 · All engineering _(uncertain: Full description not loaded)_
-- **43** Rolls-Royce Motorcars: [Process Quality Intern(Summer 2027)](https://jobs.bmwgroup.com/job/Process-Quality-Intern%28Summer-2027%29/202468-en_US) · Spartanburg, SC, USA · posted 2026-12-07 · All engineering _(uncertain: Full description not loaded)_
-- **43** Rolls-Royce Motorcars: [Paint Shop Quality Intern Summer 2027](https://jobs.bmwgroup.com/job/Paint-Shop-Quality-Intern-Summer-2027/199419-en_US) · Spartanburg, SC, USA · posted 2026-12-07 · All engineering _(uncertain: Full description not loaded)_
-- **43** Rolls-Royce Motorcars: [Quality Management Co-Op(Summer 2027)](https://jobs.bmwgroup.com/job/Quality-Management-Co-Op%28Summer-2027%29/199960-en_US) · Spartanburg, SC, USA · posted 2026-12-07 · All engineering _(uncertain: Full description not loaded)_
-- **39** Rolls-Royce Motorcars: [Controls Co-op (Summer 2027)](https://jobs.bmwgroup.com/job/Controls-Co-op-%28Summer-2027%29/199161-en_US) · Spartanburg, SC, USA · posted 2026-12-07 · All engineering _(uncertain: Full description not loaded)_
-- **38** Rolls-Royce Motorcars: [IT Infrastructure Engineer Intern (Summer 2027)](https://jobs.bmwgroup.com/job/IT-Infrastructure-Engineer-Intern-%28Summer-2027%29/200284-en_US) · Greenville, SC, USA · posted 2026-12-07 · All engineering _(uncertain: Full description not loaded)_
-- **38** Rolls-Royce Motorcars: [IT Infrastructure Engineer Co-Op (Summer 2027)](https://jobs.bmwgroup.com/job/IT-Infrastructure-Engineer-Co-Op-%28Summer-2027%29/200282-en_US) · Greenville, SC, USA · posted 2026-12-07 · All engineering _(uncertain: Full description not loaded)_
-- **38** Skyworks: [Component Engineering Co-op](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors) · Irvine, CA · listed 2026-12-01 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
+- **91** Lockheed Martin: [Flight Control Hardware - Intern](https://lockheedmartin.eightfold.ai/careers/job/996478359868) · Fort Worth, TX · posted 2026-12-07 · Summer 2027
+- **80** MIT Lincoln Laboratory: [Summer Research Program Intern 2027, Systems Engineering (Group 07-75)](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-Engineering-%28Group-07-75%29-MA-02420/1456507200/) · Lexington, MA, US · posted 2026-12-07 · All engineering
+- **78** Lockheed Martin: [Aerospace/Mechanical Engineer (Ground Test)- Intern](https://lockheedmartin.eightfold.ai/careers/job/996477644857) · Stratford, CT · posted 2026-12-07 · Summer 2027
+- **77** MIT Lincoln Laboratory: [RDTEU - Mechanical Fabrication CO-OP Student](https://careers.ll.mit.edu/job/Lexington-RDTEU-Mechanical-Fabrication-CO-OP-Student-MA-02420/1456442700/) · Lexington, MA, US · posted 2026-12-07 · All engineering
+- **74** Johns Hopkins Applied Physics Laboratory: [2027 Internship –  Autonomous Systems Design Engineer: Controls, Navigation, Sensors, and Simulation](https://careers.jhuapl.edu/jobs/60308) · Laurel, Maryland · posted 2026-12-07 · Summer 2027
+- **73** Los Alamos National Laboratory: [Undergraduate Student Intern - Engineering](https://lanl.jobs/search/jobdetails/undergraduate-student-intern-engineering/71650b3c-75c3-4021-bb89-15126783a566) · Los Alamos, NM · posted 2026-12-07 · Summer 2027
+- **69** Intuitive Surgical: [Computer Vision Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000165830379-computer-vision-engineering-intern) · Sunnyvale, CA, United States · posted 2026-12-07 · All engineering
+- **68** Lockheed Martin: [College Student - Technical - Intern](https://lockheedmartin.eightfold.ai/careers/job/996478286266) · Archbald, PA · posted 2026-12-07 · All engineering _(uncertain: Field taken from the majors the description lists)_
+- **66** Lockheed Martin: [Systems Engineer (MBSE/Requirements) - Intern](https://lockheedmartin.eightfold.ai/careers/job/996478226259) · Huntsville, AL · posted 2026-12-07 · Summer 2027
+- **65** Lockheed Martin: [Flight Test Discipline Engineer Intern](https://lockheedmartin.eightfold.ai/careers/job/996478358290) · Patuxent River, MD · posted 2026-12-07 · Summer 2027
+- **61** Firefly Aerospace: [Internship - Structures Manufacturing (Composites) - Summer 2027](https://www.google.com/search?q=Firefly+Aerospace+%22Internship+-+Structures+Manufacturing+%28Composites%29+-+Summer+2027%22) · Briggs, TX, United States · listed 2026-12-07 on intern-list.com · Summer 2027
+- **60** Firefly Aerospace: [Internship - Launch Site Development - Summer 2027](https://www.google.com/search?q=Firefly+Aerospace+%22Internship+-+Launch+Site+Development+-+Summer+2027%22) · Cedar Park, TX, United States · listed 2026-12-07 on intern-list.com · Summer 2027
+- **60** Skyworks: [Test Engineering Summer/Fall Co-Op (June - Dec '27)](https://careers.skyworksinc.com/job/Test-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29/79226-en_US) · Irvine, CA, USA · posted 2026-12-07 · All engineering
+- **57** Johns Hopkins Applied Physics Laboratory: [2027 Internship - Engineering/Science - Signals Exploitation Systems](https://careers.jhuapl.edu/jobs/59991) · Laurel, Maryland · posted 2026-12-07 · All engineering
+- **57** WSP: [Mechanical Engineering Intern- Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518) · Washington, DC, United States · posted 2026-12-07 · All engineering
+- ...and 61 more
 
-All 14 newly found (3 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 86 newly found (10 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Collection problems
 
@@ -28,7 +33,7 @@ All 14 newly found (3 only in All opportunities): https://jonasagront.github.io/
 - Axiom Space: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-07) — check by hand: https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site
 - AeroVironment: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://avav.wd1.myworkdayjobs.com/avav
 - Airbus: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
-- Draper: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-06) — check by hand: https://draper.wd5.myworkdayjobs.com/Draper_Careers
+- Draper: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-06) — check by hand: https://draper.wd5.myworkdayjobs.com/Draper_Careers
 - Moog: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://moog.wd5.myworkdayjobs.com/moog_external_career_site
 - NASA Jet Propulsion Laboratory: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://citjpl.wd5.myworkdayjobs.com/Jobs
 - The Aerospace Corporation: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-01) — check by hand: https://aero.wd5.myworkdayjobs.com/external
