@@ -23,7 +23,7 @@
   "Pivotal Software": "2026-11-22",
   "Advanced Space": "2026-11-22",
   "AeroVironment": "2026-11-22",
-  "AnySignal": "2026-12-05",
+  "AnySignal": "2026-12-07",
   "ADT": "2026-11-23",
   "Aerotech": "2026-11-23",
   "Continental": "2026-11-23",
@@ -96,7 +96,9 @@
   "Benchmark Space Systems": "2026-12-06",
   "BlackSky": "2026-12-06",
   "Bloom Energy": "2026-12-06",
-  "Blue Canyon Technologies": "2026-12-06"
+  "Blue Canyon Technologies": "2026-12-06",
+  "Blue Origin": "2026-12-07",
+  "Blue Water Autonomy": "2026-12-07"
  },
  "runs": [
   {
@@ -1433,6 +1435,36 @@
     {
      "source": "10x Genomics",
      "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "boards": [
+    {
+     "source": "Blue Origin",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Blue Water Autonomy",
+     "kind": "rippling",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "AnySignal",
+     "kind": "lever",
      "in_scope": 0,
      "found": 0,
      "misses": [],
