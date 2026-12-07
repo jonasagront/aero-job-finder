@@ -35,7 +35,7 @@
   "Bio-Techne": "2026-11-23",
   "AirCapture": "2026-11-24",
   "Airbus": "2026-11-24",
-  "Caterpillar Inc.": "2026-12-05",
+  "Caterpillar Inc.": "2026-12-07",
   "Albedo": "2026-11-24",
   "Allegion": "2026-11-24",
   "Johnson Controls": "2026-11-24",
@@ -98,7 +98,9 @@
   "Bloom Energy": "2026-12-06",
   "Blue Canyon Technologies": "2026-12-06",
   "Blue Origin": "2026-12-07",
-  "Blue Water Autonomy": "2026-12-07"
+  "Blue Water Autonomy": "2026-12-07",
+  "Bluestaq": "2026-12-07",
+  "Boeing": "2026-12-07"
  },
  "runs": [
   {
@@ -1469,6 +1471,36 @@
      "found": 0,
      "misses": [],
      "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "boards": [
+    {
+     "source": "Bluestaq",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 14
+    },
+    {
+     "source": "Boeing",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Caterpillar Inc.",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
     }
    ]
   }

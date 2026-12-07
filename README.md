@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**231 Summer 2027 aerospace matches** (1 in Motorsports, 8 Fall 2027 co-ops near home, 736 in All engineering, 143 leads without a direct link) as of Dec 7, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**231 Summer 2027 aerospace matches** (1 in Motorsports, 8 Fall 2027 co-ops near home, 742 in All engineering, 154 leads without a direct link) as of Dec 7, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
