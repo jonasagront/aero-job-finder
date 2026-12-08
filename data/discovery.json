@@ -510,13 +510,13 @@
   }
  },
  "report": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "added": [],
   "states": {
-   "active": 546,
+   "active": 545,
    "candidate": 8,
    "covered": 7,
-   "repair": 4,
+   "repair": 5,
    "moved": 1
   },
   "repair": [
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 28,
+    "fails": 29,
     "error": "HTTP 404",
-    "next_try": "2026-12-21",
+    "next_try": "2026-12-22",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -545,6 +545,18 @@
     "moved_to": ""
    },
    {
+    "name": "JetZero",
+    "kind": "greenhouse",
+    "via": "list link",
+    "link": "https://job-boards.greenhouse.io/jetzero",
+    "fails": 6,
+    "error": "HTTP 404",
+    "next_try": "2026-12-16",
+    "last_ok": "2026-12-06",
+    "since": "2026-12-06",
+    "moved_to": ""
+   },
+   {
     "name": "Dell Technologies (External)",
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Dell CSG Hardware Engineering Intern)",
@@ -557,15 +569,15 @@
     "moved_to": ""
    },
    {
-    "name": "JetZero",
+    "name": "AMCA",
     "kind": "greenhouse",
-    "via": "list link",
-    "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 5,
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern (Summer 2027))",
+    "link": "https://job-boards.greenhouse.io/amca",
+    "fails": 1,
     "error": "HTTP 404",
-    "next_try": "2026-12-11",
-    "last_ok": "2026-12-06",
-    "since": "2026-12-06",
+    "next_try": "2026-12-08",
+    "last_ok": "2026-12-07",
+    "since": "2026-12-08",
     "moved_to": ""
    }
   ],
@@ -650,7 +662,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-08",
     "since": "",
     "moved_to": ""
    },
@@ -802,6 +814,15 @@
     ]
    },
    {
+    "host": "careers.viasat.com",
+    "count": 3,
+    "companies": [
+     "Inmarsat Plc",
+     "RigNet",
+     "Viasat"
+    ]
+   },
+   {
     "host": "ca.linkedin.com",
     "count": 2,
     "companies": [
@@ -850,11 +871,26 @@
     ]
    },
    {
+    "host": "apply.workable.com",
+    "count": 2,
+    "companies": [
+     "RAVE Aerospace",
+     "Rise Robotics"
+    ]
+   },
+   {
     "host": "careers.jhuapl.edu",
     "count": 2,
     "companies": [
      "Johns Hopkins APL",
      "Johns Hopkins Applied Physics Laboratory"
+    ]
+   },
+   {
+    "host": "amazon.jobs",
+    "count": 1,
+    "companies": [
+     "Amazon"
     ]
    },
    {
@@ -904,27 +940,6 @@
     "count": 1,
     "companies": [
      "Textron"
-    ]
-   },
-   {
-    "host": "stokespace.com",
-    "count": 1,
-    "companies": [
-     "Stoke Space"
-    ]
-   },
-   {
-    "host": "peakenergy.com",
-    "count": 1,
-    "companies": [
-     "Peak Energy"
-    ]
-   },
-   {
-    "host": "amazon.jobs",
-    "count": 1,
-    "companies": [
-     "Amazon"
     ]
    }
   ],
