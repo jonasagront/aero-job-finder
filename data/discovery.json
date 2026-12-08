@@ -513,7 +513,7 @@
   "date": "2026-12-08",
   "added": [],
   "states": {
-   "active": 545,
+   "active": 546,
    "candidate": 8,
    "covered": 7,
    "repair": 5,
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 29,
+    "fails": 30,
     "error": "HTTP 404",
     "next_try": "2026-12-22",
     "last_ok": "2026-11-25",
@@ -549,9 +549,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 6,
+    "fails": 7,
     "error": "HTTP 404",
-    "next_try": "2026-12-16",
+    "next_try": "2026-12-22",
     "last_ok": "2026-12-06",
     "since": "2026-12-06",
     "moved_to": ""
@@ -573,7 +573,7 @@
     "kind": "greenhouse",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern (Summer 2027))",
     "link": "https://job-boards.greenhouse.io/amca",
-    "fails": 1,
+    "fails": 2,
     "error": "HTTP 404",
     "next_try": "2026-12-08",
     "last_ok": "2026-12-07",
@@ -887,13 +887,6 @@
     ]
    },
    {
-    "host": "amazon.jobs",
-    "count": 1,
-    "companies": [
-     "Amazon"
-    ]
-   },
-   {
     "host": "jobs.apple.com",
     "count": 1,
     "companies": [
@@ -940,6 +933,13 @@
     "count": 1,
     "companies": [
      "Textron"
+    ]
+   },
+   {
+    "host": "stokespace.com",
+    "count": 1,
+    "companies": [
+     "Stoke Space"
     ]
    }
   ],

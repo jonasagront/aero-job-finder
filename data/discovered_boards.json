@@ -1140,7 +1140,7 @@
   "board": "amca",
   "name": "AMCA",
   "first_seen": "2026-11-20",
-  "fails": 1,
+  "fails": 2,
   "state": "repair",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern (Summer 2027))",
   "engineering": true,
@@ -1299,7 +1299,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 29,
+  "fails": 30,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1592,13 +1592,13 @@
   "board": "jetzero",
   "name": "JetZero",
   "first_seen": "2026-11-05",
-  "fails": 6,
+  "fails": 7,
   "last_seen": "2026-10-05",
   "state": "repair",
   "last_ok": "2026-12-06",
   "error": "HTTP 404",
   "fail_since": "2026-12-06",
-  "next_try": "2026-12-16"
+  "next_try": "2026-12-22"
  },
  "greenhouse:k2spacecorporation": {
   "kind": "greenhouse",
@@ -2418,7 +2418,7 @@
   "fails": 0,
   "state": "active",
   "via": "list link (2026-09-16)",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-07",
   "last_ok": "2026-12-08"
  },
  "icims:careers-gdbiw.icims.com": {
@@ -3843,6 +3843,16 @@
   "via": "list link (2026-11-20)",
   "last_seen": "2026-12-01",
   "last_ok": "2026-12-08"
+ },
+ "pinpoint:idtus": {
+  "kind": "pinpoint",
+  "board": "idtus",
+  "name": "Innovative Defense Technologies",
+  "first_seen": "2026-12-08",
+  "fails": 0,
+  "state": "active",
+  "via": "list link (2026-12-08)",
+  "last_seen": "2026-12-08"
  },
  "pinpoint:impulsespace": {
   "kind": "pinpoint",

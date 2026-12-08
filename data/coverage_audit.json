@@ -11,7 +11,7 @@
   "Atomic Semi": "2026-12-07",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
-  "Archer": "2026-12-06",
+  "Archer": "2026-12-08",
   "ASML": "2026-11-21",
   "AST SpaceMobile": "2026-11-21",
   "Modernizing Medicine": "2026-11-21",
@@ -104,7 +104,9 @@
   "Boeing (intern site)": "2026-12-07",
   "Bombardier": "2026-12-07",
   "Boom Supersonic": "2026-12-08",
-  "Booz Allen Hamilton": "2026-12-08"
+  "Booz Allen Hamilton": "2026-12-08",
+  "BorgWarner": "2026-12-08",
+  "Bosch": "2026-12-08"
  },
  "runs": [
   {
@@ -1565,6 +1567,37 @@
      "found": 0,
      "misses": [],
      "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "boards": [
+    {
+     "source": "BorgWarner",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Bosch",
+     "kind": "smartrecruiters",
+     "in_scope": 10,
+     "found": 10,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 231
+    },
+    {
+     "source": "Archer",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 77
     }
    ]
   }
