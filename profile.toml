@@ -115,6 +115,19 @@ title_words = ["motorsport*", "racing", "race", "nascar", "indycar", "formula 1"
 # Only shows up when max_age_days above is larger than this.
 old_after_days = 15
 
+[focus]
+# The For You shortlist: what it ranks first, and the words a row's reason can point to.
+# A posting counts for a field when its title names one of title (a role in that field) or
+# the description asks for one of skills (names from the [[skill]] list below). Motorsports
+# also counts every posting in the Motorsports section. Fall co-ops get a lift when they're
+# within the [fall] drive; summer internships elsewhere aren't marked down for distance.
+fields = [
+  { name = "Propulsion", title = ["propulsion", "engine", "engines", "rocket*", "combustion", "turbine*", "thrust", "turbomachinery"], skills = ["Rocketry & flight simulation"] },
+  { name = "Aerodynamics/CFD", title = ["aerodynamic*", "cfd", "fluid*", "aerothermal", "wind tunnel"], skills = ["CFD (STAR-CCM+)", "Aerodynamics"] },
+  { name = "Test engineering", title = ["test", "testing", "flight test", "test stand", "validation", "verification"], skills = [] },
+  { name = "Motorsports", title = ["motorsport*", "racing", "race"], skills = [], section = "motor" },
+]
+
 [predict]
 # The Predicted tab: internships posted in past cycles, and when each should be
 # posted again for these terms of [search] year (Summer 2027, Fall 2027).
@@ -299,71 +312,84 @@ title = ["systems", "integration", "verification", "validation", "v&v", "test"]
 # ---------------------------------------------------------------------
 [[skill]]
 name = "CFD (STAR-CCM+)"
+short = "CFD"
 weight = 3
 aliases = ["cfd", "computational fluid dynamics", "star-ccm+", "star ccm+", "starccm+", "star-ccm"]
 related = ["fluent", "ansys fluent", "openfoam", "cfx", "converge"]
 
 [[skill]]
 name = "Aerodynamics"
+short = "Aerodynamics"
 weight = 3
 aliases = ["aerodynamic*", "downforce", "airfoil*", "lift and drag", "drag", "wing design", "fluid mechanics", "fluid dynamics"]
 
 [[skill]]
 name = "SolidWorks / CAD"
+short = "CAD"
 weight = 3
 aliases = ["solidworks", "solid works", "cad", "3d modeling", "3d model*", "computer-aided design"]
 related = ["nx", "siemens nx", "catia", "creo", "fusion 360", "inventor", "onshape", "pro/e"]
 
 [[skill]]
 name = "Composites (carbon fiber)"
+short = "Composites"
 weight = 3
 aliases = ["composite*", "carbon fiber", "carbon-fiber", "layup", "lay-up", "vacuum bag*", "prepreg", "fiberglass"]
 related = ["autoclave", "rtm", "filament winding"]
 
 [[skill]]
 name = "Rocketry & flight simulation"
+short = "Rocketry"
 weight = 3
 aliases = ["rocketry", "high-power rocket*", "openrocket", "rocketpy", "trajectory", "flight simulation", "apogee", "recovery system*", "parachute*", "stability margin"]
 
 [[skill]]
 name = "Python"
+short = "Python"
 weight = 2
 aliases = ["python"]
 
 [[skill]]
 name = "C++"
+short = "C++"
 weight = 2
 aliases = ["c++", "cpp"]
 related = ["c", "embedded c"]
 
 [[skill]]
 name = "Prototyping & fabrication"
+short = "Prototyping"
 weight = 2
 aliases = ["prototyp*", "fabricat*", "hands-on", "laser cut*", "build and test", "hardware build*"]
 
 [[skill]]
 name = "Parametric / trade studies"
+short = "Trade studies"
 weight = 2
 aliases = ["parametric", "trade stud*", "design of experiments", "design trade*", "sensitivity stud*"]
 
 [[skill]]
 name = "Student engineering team"
+short = "Student team"
 weight = 2
 aliases = ["formula sae", "fsae", "baja sae", "design-build-fly", "design build fly", "student project team*", "student design team*", "engineering project team*", "student team*", "project team*", "rocketry club", "competition team*"]
 
 [[skill]]
 name = "Arduino / microcontrollers"
+short = "Arduino"
 weight = 1
 aliases = ["arduino", "microcontroller*"]
 related = ["raspberry pi", "embedded"]
 
 [[skill]]
 name = "Excel / data analysis"
+short = "Excel"
 weight = 1
 aliases = ["excel", "microsoft office", "data analysis", "spreadsheet*"]
 
 [[skill]]
 name = "Buoyancy & ballast"
+short = "Buoyancy"
 weight = 1
 aliases = ["buoyancy", "ballast"]
 

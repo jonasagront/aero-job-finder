@@ -14,9 +14,11 @@ from pathlib import Path
 
 try:
     from .geo import drive_settings, radius_for
+    from .pipeline import merge_requisitions, requisition
 except ImportError:  # run as a script (python jobfinder/render.py)
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
     from jobfinder.geo import drive_settings, radius_for
+    from jobfinder.pipeline import merge_requisitions, requisition
 
 TEMPLATE = r"""<!doctype html>
 <html lang="en">
@@ -35,7 +37,7 @@ TEMPLATE = r"""<!doctype html>
 /* Flight-test look: drafting-paper neutrals, a graphite header, international orange used sparingly
    (best matches, the active tab, the one main action), Barlow for words and JetBrains Mono for data. */
 :root{
-  --bg:#F3F2EE;--surface:#FCFBF9;--hover:#ECEAE4;--sel:#F8E9DF;--ink:#131313;--ink2:#38383A;--muted:#64635F;--faint:#9B9890;
+  --bg:#F3F2EE;--surface:#FCFBF9;--hover:#ECEAE4;--sel:#F8E9DF;--ink:#131313;--ink2:#38383A;--muted:#55544F;--faint:#8C8981;
   --line:#E0DDD6;--line2:#C9C5BC;
   --accent:#FF5A1F;--accent-text:#C2410A;--on-accent:#141414;--accent-soft:#FCE8DD;
   --pos:#1E7A47;--warn:#8F6200;--neg:#B42318;--warn-soft:#F8F0DD;
@@ -125,7 +127,7 @@ svg{flex:none}
 /* toolbar and controls */
 .toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:14px 0 10px;background:var(--bg)}
 .sticky{position:sticky;top:0;z-index:20}
-.search{position:relative;flex:1 1 280px;min-width:200px}
+.search{position:relative;flex:1 1 340px;min-width:240px}
 .search>svg{position:absolute;left:11px;top:50%;margin-top:-8px;color:var(--muted);pointer-events:none}
 .search input{width:100%;height:var(--h);padding:0 36px 0 34px;border:1px solid var(--line2);border-radius:var(--r);background:var(--surface);color:var(--ink)}
 .search input::placeholder{color:var(--muted);opacity:1}
@@ -136,9 +138,9 @@ svg{flex:none}
 .sel:hover{border-color:var(--ink2)}
 .sel:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
 .sel.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.toolbar>.sel{flex:0 1 160px;min-width:118px;width:160px}
-.toolbar>.sel[data-sort]{flex-basis:200px;width:200px;max-width:200px}
-#toolbar .search{flex-basis:240px}
+.toolbar>.sel{flex:0 1 170px;min-width:118px;width:170px}
+#toolbar .search{flex-basis:380px}
+.rhead .sel[data-sort]{height:32px;width:auto;max-width:220px;font-size:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:var(--h);padding:0 14px;border:1px solid var(--line2);border-radius:var(--r);background:var(--surface);color:var(--ink);font-weight:600;line-height:1;text-decoration:none;white-space:nowrap}
 .btn:hover{border-color:var(--ink)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
@@ -183,21 +185,38 @@ svg{flex:none}
 
 /* listings */
 .list{list-style:none;margin:0;padding:0}
-.job{display:grid;grid-template-columns:14px minmax(0,1fr) 140px auto;grid-template-areas:"dot t fit acts" ". meta fit acts" ". flags fit acts";column-gap:12px;row-gap:3px;align-items:center;padding:13px 10px 13px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+/* Each row reads in one order: role, then company and location (with term and date), then the reason to open it */
+.job{display:grid;grid-template-columns:18px minmax(0,1fr) auto;grid-template-areas:"dot t acts" ". meta acts" ". why acts";column-gap:12px;row-gap:3px;align-items:center;padding:13px 10px 13px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .job:hover{background:var(--hover)}
 .job.cur{background:var(--sel)}
-.job>.dot{grid-area:dot;align-self:start;justify-self:center;width:7px;height:7px;margin-top:8px;border-radius:1px;background:var(--accent)}
-.job .t{grid-area:t;justify-self:start;padding:0;border:0;background:none;color:var(--ink);font-size:16.5px;font-weight:600;line-height:1.3;letter-spacing:-.005em;text-align:left}
+.job>.dot{grid-area:dot;align-self:start;justify-self:center;width:7px;height:7px;margin-top:9px;border-radius:1px;background:var(--accent)}
+.job>.rank{grid-area:dot;align-self:start;justify-self:center;margin-top:3px;color:var(--accent-text);font:700 13px/1.6 var(--mono)}
+.job.top{box-shadow:inset 3px 0 0 var(--accent)}
+.job .t{grid-area:t;justify-self:start;padding:0;border:0;background:none;color:var(--ink);font-size:17.5px;font-weight:600;line-height:1.3;letter-spacing:-.005em;text-align:left}
 .job .t:hover{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
-.job .meta{grid-area:meta;display:flex;flex-wrap:wrap;min-width:0;color:var(--muted);font-size:14px}
+.job .meta{grid-area:meta;display:flex;flex-wrap:wrap;min-width:0;color:var(--ink2);font-size:14px}
+.job .why{grid-area:why;display:flex;flex-wrap:wrap;align-items:center;gap:2px 0;min-width:0;color:var(--ink);font-size:14px}
+.why>span+span::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
+.why .ev{font-weight:500}
+.why .unk{color:var(--muted)}
+.opn{font:600 12px/1.6 var(--mono);color:var(--ink2)}
+.job.sib{padding-top:8px;padding-bottom:8px;background:transparent}
+.job.sib .t{font-size:15px;font-weight:600;color:var(--ink2)}
+.job.sib .meta{font-size:13.5px}
+.job.sib.cur{background:var(--sel)}
+.job.grp-lead{border-bottom-style:dashed}
 .mg{display:inline-flex;flex-wrap:wrap;min-width:0;max-width:100%}
 .mg>span,.meta>span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .mg>span+span::before,.mg+.mg::before,.meta>span+span::before{content:"/";margin:0 8px;color:var(--line2)}
 .co{color:var(--ink);font-weight:600}
 .age{font:12.5px/1.6 var(--mono);letter-spacing:-.01em}
-.job .flags{grid-area:flags;display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px}
-.job .fit{grid-area:fit}
 .job .acts{grid-area:acts;display:flex;align-items:center;gap:6px}
+/* Save is a quiet bookmark; filled orange once saved */
+.iconbtn.bm{color:var(--muted)}
+.iconbtn.bm:hover{color:var(--ink)}
+.bm svg path{fill:none}
+.bm[aria-pressed=true] svg{color:var(--accent-text)}
+.bm[aria-pressed=true] svg path{fill:currentColor}
 .job.done .t{color:var(--muted)}
 .concern{display:inline-flex;align-items:center;gap:5px;color:var(--warn);font-weight:600}
 .note{display:inline-flex;align-items:center;gap:5px;color:var(--muted)}
@@ -389,22 +408,21 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
   .phead{padding:16px 0 6px}
   .phead h1{font-size:24px}
   .phead p{font-size:14px}
-  .tb-f{display:none}
   .sticky{position:static}
-  .search,#toolbar .search{flex-basis:100%}
-  .toolbar>.sel,.toolbar>.sel[data-sort]{flex:1 1 0;width:auto;min-width:0;max-width:none}
+  .search,#toolbar .search{flex-basis:100%;min-width:0}
+  .toolbar>.sel{flex:1 1 0;width:auto;min-width:0;max-width:none;padding-right:26px}
+  #moreBtn{flex:none;padding:0 12px}
   .tabs{gap:18px}
   .d-only{display:none}.m-only{display:inline}
   .presets{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px 12px;scrollbar-width:none}
   .presets::-webkit-scrollbar{display:none}
   .presets .lbl{display:none}
-  .job{grid-template-columns:12px minmax(0,1fr) auto;grid-template-areas:"dot t t" ". meta meta" ". flags flags" ". fit acts";row-gap:4px;padding:14px 2px 14px 0}
-  .job .acts{justify-self:end;margin-top:4px}
-  .job .fit{margin-top:4px}
-  .save .lbl{display:none}
+  .job{grid-template-columns:16px minmax(0,1fr);grid-template-areas:"dot t" ". meta" ". why" ". acts";row-gap:4px;padding:14px 2px 14px 0}
+  .job .t{font-size:17px}
+  .job .acts{justify-self:end;margin-top:6px}
   .job .btn.sm{height:40px;padding:0 14px}
-  .job .save.btn.sm{width:40px;padding:0}
   .job .iconbtn.sm{width:40px;height:40px}
+  .job.sib{grid-template-areas:"dot t" ". meta" ". acts"}
   .rhead .end{margin-left:0}
   .d-title{font-size:23px}
   .kv{grid-template-columns:1fr;gap:2px}
@@ -453,12 +471,10 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
   <div class="tabs" role="tablist" aria-label="Views" id="viewTabs"></div>
   <div role="tabpanel" id="viewPanel" aria-labelledby="tab-foryou">
     <div class="toolbar sticky" id="toolbar">
-      <div class="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="m10.4 10.4 3.4 3.4" stroke-linecap="round"/></svg><input type="search" id="q" placeholder="Search roles, companies, or skills" aria-label="Search roles, companies, or skills" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div>
-      <select class="sel tb-f" data-f="term" aria-label="Term"></select>
-      <select class="sel tb-f" data-f="loc" aria-label="Location"></select>
-      <select class="sel tb-f" data-f="field" aria-label="Field"></select>
-      <select class="sel" data-sort aria-label="Sort"></select>
-      <button class="btn" type="button" id="moreBtn" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h6M11 4.5h3M2 11.5h2M7 11.5h7"/><circle cx="9.5" cy="4.5" r="1.6"/><circle cx="5.5" cy="11.5" r="1.6"/></svg><span class="d-only">More filters</span><span class="m-only">Filters</span><span class="badge d-only" id="moreN" hidden></span><span class="badge m-only" id="allN" hidden></span></button>
+      <div class="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="m10.4 10.4 3.4 3.4" stroke-linecap="round"/></svg><input type="search" id="q" placeholder="Search roles or companies" aria-label="Search roles or companies" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div>
+      <select class="sel" data-f="term" aria-label="Term"></select>
+      <select class="sel" data-f="loc" aria-label="Location"></select>
+      <button class="btn" type="button" id="moreBtn" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h6M11 4.5h3M2 11.5h2M7 11.5h7"/><circle cx="9.5" cy="4.5" r="1.6"/><circle cx="5.5" cy="11.5" r="1.6"/></svg>Filters<span class="badge" id="moreN" hidden></span></button>
     </div>
     <div class="presets" role="group" aria-labelledby="presetsL" id="presets"></div>
     <div class="rhead" id="rhead"></div>
@@ -532,8 +548,6 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
   <div class="sb">
     <div class="fgrid">
       <div class="fs-primary" id="fsPrimary">
-        <label class="fld"><span>Term</span><select class="sel" data-f="term"></select></label>
-        <label class="fld"><span>Location</span><select class="sel" data-f="loc"></select></label>
         <label class="fld"><span>Field</span><select class="sel" data-f="field"></select></label>
       </div>
       <label class="fld"><span>Match level</span><select class="sel" data-f="fit"></select><small>An estimate from your resume. Eligibility is filtered separately below.</small></label>
@@ -595,6 +609,7 @@ const ICON = {
   check: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>',
   x: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg>',
   info: '<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M8 7.2v4M8 4.8v.2" stroke-linecap="round"/></svg>',
+  mark: '<svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 2.2h8v11.6l-4-2.9-4 2.9z"/></svg>',
 };
 const CB = `<span class="cb" aria-hidden="true">${ICON.check}</span>`;
 
@@ -632,6 +647,24 @@ const foundGroup = j => {
 };
 // Where a posting's date came from (older saved results only know posted/posted_from)
 const dateKind = j => j.date_kind || (j.posted ? (j.posted_from ? 'listing' : 'employer') : 'none');
+// When the internship itself runs, kept apart from when it was posted. The scan sends j.term
+// (from a month range or the named terms); older results only have term names like "Fall 2026".
+const pad2 = n => String(n).padStart(2, '0');
+const localToday = (() => { const d = new Date(); return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`; })();
+const NOW_DAY = localToday > D.today ? localToday : D.today;
+const SEASON_END = {winter:'03-31', spring:'05-31', summer:'08-31', fall:'12-20'};
+function termInfo(j){
+  if(j._ti !== undefined) return j._ti;
+  let t = j.term && j.term.end ? j.term : null;
+  if(!t && (j.terms || []).length){
+    const ends = j.terms.map(x => { const m = String(x).match(/^(winter|spring|summer|fall) (\d{4})$/i); return m ? m[2] + '-' + SEASON_END[m[1].toLowerCase()] : null; });
+    if(ends.every(Boolean)) t = {end: ends.sort().pop(), label: j.terms.join(', '), from: 'terms'};
+  }
+  return (j._ti = t);
+}
+const termEnded = j => { const t = termInfo(j); return !!(t && t.end < NOW_DAY); };
+const termConflict = j => { const t = termInfo(j); return t && t.conflict ? t.conflict : ''; };
+const monthOf = iso => { const d = new Date(iso + 'T12:00:00'); return d.toLocaleDateString(undefined, {month:'short', year:'numeric'}); };
 
 // ---------- per-browser state: same storage keys as before, so saved, applied, dismissed and read marks carry over
 let status = jget('ajf-status', {});
@@ -657,9 +690,13 @@ unread.force = unread.force || {};
 }
 const sinceMs = () => Date.parse(unread.since);
 const isUnread = j => !status[j.key] && !unread.read[j.key] && (!!unread.force[j.key] || foundMs(j) > sinceMs());
-const markRead = key => { delete unread.force[key]; if(!unread.read[key]) unread.read[key] = D.today; jset('ajf-unread', unread); };
+// Listings opened, saved or applied to on this visit stay in the unread shortlist until the page
+// is reloaded, so coming back from one never loses your place in the list
+const touched = new Set();
+const markRead = key => { touched.add(key); delete unread.force[key]; if(!unread.read[key]) unread.read[key] = D.today; jset('ajf-unread', unread); };
 const markUnread = key => { delete unread.read[key]; unread.force[key] = D.today; jset('ajf-unread', unread); };
 function setStatus(j, s){
+  touched.add(j.key);
   status[j.key] = status[j.key] === s ? undefined : s;
   if(!status[j.key]){ delete status[j.key]; delete activity[j.key]; }
   else activity[j.key] = {s: status[j.key], at: D.today, c: j.company, t: j.title, u: j.url};
@@ -698,9 +735,10 @@ const best = j => j._best || (j._best = (() => { const e = Object.entries(j.trac
 for(const j of D.jobs) j._big = BIG.some(p => coMatch(j.company, p.match || []));
 const TIERL = {strong:'Strong match', good:'Good match', look:'Possible match'};
 const gone = j => status[j.key] === 'applied' || status[j.key] === 'dismissed';
-const forYou = j => !!(j.tracks.summer || j.tracks.motor || j.tracks.fall || (j.tracks.broad && j.tracks.broad.tier !== 'look'));
+// A term that's clearly over never makes For You, however recent the posting
+const forYou = j => !!(j.tracks.summer || j.tracks.motor || j.tracks.fall || (j.tracks.broad && j.tracks.broad.tier !== 'look')) && !termEnded(j);
 const VIEWS = {
-  foryou: {name:'For you', test: j => !j.lead && forYou(j), sort:'score', what:'matched to your profile',
+  foryou: {name:'For you', test: j => !j.lead && forYou(j), sort:'fy', what:'matched to your profile',
     title:'Fall 2027 co-ops near home, Summer 2027 aerospace and motorsport listings, plus strong and good engineering matches'},
   new: {name:'New this week', test: j => !j.lead && postedThisWeek(j), sort:'new', what:'posted in the last 7 days',
     title:'Posting date (from the employer or an internship list) in the last 7 days'},
@@ -711,13 +749,14 @@ const POOL = {}; for(const v in VIEWS) POOL[v] = D.jobs.filter(VIEWS[v].test);
 const LEADS = D.jobs.filter(j => j.lead);
 const PRESETS = [
   T.fall && {id:'fall', name:T.fall.tab, track:'fall', term:T.fall.coop ? '' : T.fall.season_label, desc:T.fall.note},
-  T.summer && {id:'summer', name:T.summer.tab, track:'summer', desc:T.summer.note},
+  // Aerospace companies only; the Term filter takes every summer role
+  T.summer && {id:'summer', name:'Summer aerospace', track:'summer', desc:T.summer.note},
   T.motor && {id:'motor', name:T.motor.tab, track:'motor', desc:T.motor.note},
   T.broad && {id:'broad', name:'Engineering', track:'broad', desc:T.broad.note},
   BIG.length && {id:'big', name:'Big-name companies', desc:'Listings from the well-known aerospace and defense employers tracked under Outlook, Big-name timing.'},
 ].filter(Boolean);
 const PRESET_BY = Object.fromEntries(PRESETS.map(p => [p.id, p]));
-const SORTS = {score:'Best match', reqs:'Most qualifications met', new:'Recently posted', found:'Recently added', near: HOME ? `Closest to ${HOME}` : '', company:'Company A–Z'};
+const SORTS = {fy:'Best for you', score:'Highest score', reqs:'Most qualifications met', new:'Recently posted', found:'Recently added', near: HOME ? `Closest to ${HOME}` : '', company:'Company A–Z'};
 const F0 = {q:'', preset:'', company:'', term:'', loc:'', field:'', fit:'', posted:'', added:'', edu:'', elig:'', remote:'', unc:'', show:''};
 const MORE_KEYS = ['fit', 'posted', 'added', 'edu', 'elig', 'remote', 'unc', 'show'];
 const OPTS = {
@@ -732,6 +771,48 @@ const OPTS = {
   show: [['', 'Hide applied and dismissed'], ['all', 'Show everything'], ['dismissed', 'Dismissed only']],
 };
 const optLabel = (k, v) => (OPTS[k].find(o => o[0] === v) || [, v])[1];
+
+// ---------- For You: target fields ([focus] in profile.toml) and the shortlist ranking
+const wordRx = list => list.length ? new RegExp('(?:^|[^a-z0-9])(?:' + list.map(w => w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, m => m === '*' ? '[a-z]*' : '\\' + m)).join('|') + ')(?![a-z0-9])', 'i') : null;
+const FOCUS = (D.focus || []).map(f => ({name: f.name, rx: wordRx(f.title || []), skills: f.skills || [], section: f.section || ''}));
+const SHORT = D.skill_short || {};
+const shortSkill = s => SHORT[s] || String(s).replace(/\s*\(.*?\)\s*/g, '').split(' / ')[0];
+// Which target fields a posting shows evidence for: its title names the work, the description asks
+// for one of your skills in that field, or it's in that section (Motorsports)
+function focusOf(j){
+  if(j._fo) return j._fo;
+  const out = [];
+  for(const f of FOCUS){
+    if(f.rx && f.rx.test(j.title)) out.push({name: f.name, by: 'title'});
+    else if(f.section && j.tracks[f.section]) out.push({name: f.name, by: 'section'});
+    else { const s = f.skills.find(x => j.matched.includes(x)); if(s) out.push({name: f.name, by: 'skill', skill: s}); }
+  }
+  return (j._fo = out);
+}
+const warns = j => j.flags.filter(f => f.kind === 'warn');
+const nearFall = j => j.tracks.fall && typeof j.tracks.fall.miles === 'number';
+// Eligibility and fit with your target fields first; recency breaks ties between comparable matches.
+// Eligibility counts on its own: every concern costs more than any field bonus can give back.
+function fyScore(j){
+  if(j._fy !== undefined) return j._fy;
+  const fo = focusOf(j);
+  let s = (j.tracks.all || best(j)[1]).score;
+  for(const k of ['summer', 'motor', 'fall', 'broad']) if(j.tracks[k]) s = Math.max(s, j.tracks[k].score);
+  s += fo.some(f => f.by !== 'skill') ? 10 : fo.length ? 6 : 0;
+  if(nearFall(j)) s += 6;            // fall co-ops near home; summer roles elsewhere aren't marked down
+  s -= 14 * warns(j).length;
+  if(termConflict(j)) s -= 4;
+  if(j.stale) s -= 4;                // not seen on the latest scan: may have closed
+  return (j._fy = s);
+}
+const freshDay = j => j.posted || j.first_seen || '';
+// The daily shortlist: unread listings posted (or, with no posting date, first found) in the last 7 days.
+// It starts over each day; "Show all" widens it to the full window until tomorrow.
+let fy = jget('ajf-fy', null);
+if(!fy || fy.day !== localToday) fy = {wide: false, day: localToday};
+const saveFy = () => jset('ajf-fy', fy);
+const freshOn = () => ui.section === 'browse' && ui.view === 'foryou' && !fy.wide && !ui.f.posted && !ui.f.added;
+const inFresh = j => freshDay(j) >= weekAgo && (isUnread(j) || touched.has(j.key));
 
 let ui = {section:'browse', view:'foryou', out:'programs', f:Object.assign({}, F0), sort:{}, unreadOnly:false};
 const OUTS = ['programs', 'predicted', 'leads', 'big'];
@@ -930,6 +1011,8 @@ function places(raw){
 const placesOf = j => j._pl || (j._pl = places(j.location));
 const locShort = pl => !pl.length ? '' : pl[0].label + (pl.more ? (pl.length > 1 ? ' and other locations' : ' + more') : pl.length > 1 ? ` +${pl.length - 1} more` : '');
 function termOf(j, tr){
+  // A month range ("Jun–Nov 2026") says more than the term it starts in
+  if(j.term && j.term.label && /\d{4}/.test(j.term.label) && /[–-]/.test(j.term.label)) return {text: j.term.label, known: true};
   if(j.terms && j.terms.length) return {text: j.terms.join(', '), known: true};
   const l = (tr && tr.season_label) || '';
   if(!l || /^(term|season) not stated$/i.test(l)) return {text: 'Term not stated', known: false};
@@ -951,6 +1034,8 @@ const concernText = l => l === 'Grad students only?' ? 'May be graduate students
   : /^Grad window /.test(l) ? l.replace(/^Grad window /, 'Graduation window ') : /^Min GPA /.test(l) ? l + ' (above yours)' : l;
 const concernWhy = l => l === 'Grad students only?' ? 'The description may limit this role to graduate students.'
   : l === 'Seniors only?' ? 'The description may limit this role to seniors.'
+  : l === 'Confirm major eligibility' ? 'A required degree names a major close to yours but not yours. Check whether the employer accepts your major before applying.'
+  : l === 'Other majors listed' ? 'The required degree lists other majors and not yours.'
   : /^Wants /.test(l) ? 'Asks for more completed years of school than your profile shows.'
   : /^Grad window /.test(l) ? 'Your graduation year falls outside the window the description gives.'
   : /^Min GPA /.test(l) ? 'Higher than the GPA in your profile.' : '';
@@ -997,7 +1082,9 @@ const reqPct = j => { const s = j.quals && j.quals.summary; if(!s) return -1;
   const f = (m, n) => n ? m / n : 0.5; return (s.preferred_total || s.required_checked) ? 0.6 * f(s.preferred_met, s.preferred_total) + 0.4 * f(s.required_met, s.required_checked) : -1; };
 function sortJobs(arr, s, usePreset){
   const sc = j => trackFor(j, usePreset)[1].score;
+  const band = j => Math.floor(fyScore(j) / 5);
   const cmp = {
+    fy: (a, b) => band(b) - band(a) || freshDay(b).localeCompare(freshDay(a)) || fyScore(b) - fyScore(a) || coName(a).localeCompare(coName(b)),
     found: (a, b) => foundKey(b).localeCompare(foundKey(a)) || sc(b) - sc(a),
     new: (a, b) => ((b.posted || b.first_seen) + b.first_seen).localeCompare((a.posted || a.first_seen) + a.first_seen) || sc(b) - sc(a),
     company: (a, b) => coName(a).localeCompare(coName(b)) || sc(b) - sc(a),
@@ -1015,33 +1102,104 @@ const applyHTML = (j, cls, main) => j.lead
   ? `<a class="btn ${cls}" href="${esc(j.url)}" target="_blank" rel="noopener" data-act="apply">Find posting${ICON.ext}<span class="sr"> (web search, opens in a new tab)</span></a>`
   : `<a class="btn ${main ? 'primary' : 'go'} ${cls}" href="${esc(j.url)}" target="_blank" rel="noopener" data-act="apply">Apply${ICON.ext}<span class="sr"> at ${esc(coName(j))} (opens in a new tab)</span></a>`;
 const actAt = j => activity[j.key] && activity[j.key].at ? ' ' + fmt(activity[j.key].at) : '';
-function rowHTML(j, ctx){
+// The employer's requisition number, to tell apart openings that share a title and place
+function reqOf(j){
+  if(j.req) return j.req;
+  const m = String(j.url || '').match(/myworkdayjobs\.com\/.*_([A-Za-z]{0,4}-?\d{4,}(?:-\d{1,2})?)\/?(?:[?#]|$)/) || String(j.url || '').match(/[?&](?:req(?:uisition)?(?:Id)?)=([\w-]+)/i);
+  return m ? m[1] : '';
+}
+// "Req 01886455" when the employer's requisition number is known, else the posting's own ID from its link
+function idLabel(j){
+  const r = reqOf(j); if(r) return `Req ${r}`;
+  const m = String(j.url || '').match(/[?&](?:gh_jid|jobId|jobid|id)=([\w-]{4,})/) || String(j.url || '').match(/\/(?:job|jobs|posting|requisition)s?\/(?:[^/?#]*?[-_])?(\d{5,})(?:[-/?#]|$)/i);
+  return m ? `Posting ${m[1]}` : '';
+}
+const agoWord = (d, verb) => d <= 0 ? `${verb} today` : d === 1 ? `${verb} yesterday` : `${verb} ${d} days ago`;
+// Why a listing is worth opening, from evidence the scan already holds (the same evidence the details
+// panel lists): the target field its title names, skills it asks for that your resume shows, a fall
+// co-op's drive, a posting date in the last 3 days. Eligibility concerns follow, kept apart. Nothing is
+// added to fill space: with no evidence the line says so.
+function reasonsOf(j){
+  const pos = [], neg = [], used = new Set();
+  const fo = focusOf(j);
+  const ft = fo.find(f => f.by === 'title');
+  if(ft) pos.push(`${ft.name} role`);
+  else if(fo.some(f => f.by === 'section')) pos.push('Motorsport');
+  const fs = fo.find(f => f.by === 'skill');
+  if(fs && pos.length < 2){ pos.push(`${shortSkill(fs.skill)} experience requested`); used.add(fs.skill); }
+  const rest = j.matched.filter(s => !used.has(s)).slice(0, 2).map(shortSkill);
+  if(rest.length && pos.length < 2) pos.push(rest.length > 1 ? `${rest[0]} and ${rest[1]} match` : `${rest[0]} matches`);
+  if(!pos.length){ const s = j.quals && j.quals.summary;
+    if(s && s.preferred_total >= 2 && s.preferred_met >= 1) pos.push(`Meets ${num(s.preferred_met)} of ${s.preferred_total} preferred qualifications`); }
+  if(nearFall(j)){ const m = j.tracks.fall.miles, d = driveOf(m);
+    pos.push(`${(j.terms || []).includes(T.fall && T.fall.season_label) ? T.fall.season_label + ' co-op' : 'Near home'} · ${d && !(j.geo || {}).approx ? '~' + d + ' min drive' : m + ' mi'}`); }
+  const dk = dateKind(j), age = ageDays(j.posted);
+  if(dk !== 'none' && age !== null && age <= 3) pos.push(agoWord(age, dk === 'employer' ? 'Posted' : 'Listed'));
+  for(const f of warns(j)) neg.push([concernText(f.label), concernWhy(f.label) || 'Possible eligibility concern']);
+  const t = termInfo(j);
+  if(termEnded(j)) neg.push([`Term ended ${monthOf(t.end)}`, `The internship term (${t.label}) is over, even though the posting is recent.`]);
+  else if(termConflict(j)) neg.push(['Term dates conflict', termConflict(j)]);
+  if(j.stale) neg.push([`Not re-checked since ${fmt(j.stale.since)}`, 'Not seen on the latest scan because ' + j.stale.why + '. It may have closed.']);
+  return {pos, neg};
+}
+function whyHTML(j, ctx, r){
+  const st = status[j.key], out = [];
+  if(st === 'applied') out.push(`<span class="stl">${ICON.check}Applied${esc(actAt(j))}</span>`);
+  else if(st === 'dismissed') out.push('<span class="stl dis">Dismissed</span>');
+  else if(st === 'saved' && ctx === 'mine') out.push(`<span class="note">Saved${esc(actAt(j))}</span>`);
+  r = r || reasonsOf(j);
+  for(const p of r.pos) out.push(`<span class="ev">${esc(p)}</span>`);
+  for(const [text, why] of r.neg) out.push(`<span class="concern" title="${esc(why)}">${ICON.warn}<span class="sr">Concern: </span>${esc(text)}</span>`);
+  if(j.lead && ctx !== 'leads') out.push('<span class="note">Unverified lead, no direct link</span>');
+  if(!r.pos.length && !r.neg.length) out.push(`<span class="unk">${j.has_description ? 'No resume skills found in the description' : 'Description not loaded: open the posting to judge it'}</span>`);
+  return `<div class="why">${out.join('')}</div>`;
+}
+const saveBtn = j => { const on = status[j.key] === 'saved';
+  return `<button type="button" class="iconbtn sm bm" data-act="save" aria-pressed="${on}" aria-label="Save ${esc(j.title)} at ${esc(coName(j))}" title="${on ? 'Saved: select to remove' : 'Save'}">${ICON.mark}</button>`; };
+const menuBtn = j => `<button type="button" class="iconbtn bd sm" data-act="menu" aria-haspopup="menu" aria-expanded="false" aria-controls="rowMenu" aria-label="More actions for ${esc(j.title)}">${ICON.dots}</button>`;
+// opts: {rank: 1-3 for today's top picks, n: openings in its group, sib: [index, total] for a grouped opening}
+function rowHTML(j, ctx, opts){
+  opts = opts || {};
   const tr = trackFor(j, ctx === 'browse')[1];
-  const st = status[j.key], un = isUnread(j);
+  const un = isUnread(j);
   const pl = placesOf(j), w = whenOf(j), term = termOf(j, tr);
+  const cls = `job${un ? ' unread' : ''}${gone(j) && ctx !== 'mine' ? ' done' : ''}${lastOpen === j.key ? ' cur' : ''}${opts.rank ? ' top' : ''}${opts.sib ? ' sib' : ''}${opts.n > 1 ? ' grp-lead' : ''}`;
+  const lead = opts.rank ? `<span class="rank" aria-hidden="true">${opts.rank}</span>` : un ? '<span class="dot" aria-hidden="true"></span>' : '';
+  const sr = (opts.rank ? `<span class="sr">Top pick ${opts.rank}${un ? ', unread' : ''}: </span>` : un ? '<span class="sr">Unread: </span>' : '');
+  if(opts.sib){
+    // Another opening with the same title and place: its own link, saved and applied state
+    const id = idLabel(j), raw = String(j.location || '').replace(/\s+/g, ' ').trim();
+    return `<li class="${cls}" data-key="${esc(j.key)}">${lead}` +
+      `<button type="button" class="t" data-act="open" aria-haspopup="dialog">${sr}Opening ${opts.sib[0]} of ${opts.sib[1]}<span class="sr">: ${esc(j.title)}</span></button>` +
+      `<div class="meta"><span class="mg">${id ? `<span class="mono">${esc(id)}</span>` : ''}${raw ? `<span title="${esc(raw)}">${esc(raw.length > 70 ? raw.slice(0, 68) + '…' : raw)}</span>` : ''}<span class="age" title="${esc(w.title)}">${esc(w.text)}</span></span></div>` +
+      `<div class="acts">${applyHTML(j, 'sm')}${saveBtn(j)}${menuBtn(j)}</div></li>`;
+  }
   // Two groups (who and where, then when) so a wrapped line never starts with a separator
   const who = [`<span class="co">${esc(coName(j))}</span>`,
     pl.length ? `<span title="${esc(pl.map(p => p.label).join('; '))}">${esc(locShort(pl))}</span>` : '<span class="unk">Location not listed</span>'];
-  const when = [`<span${term.known ? '' : ' class="unk"'}>${esc(term.text)}</span>`, `<span class="age" title="${esc(w.title)}">${esc(w.text)}</span>`];
+  if(opts.n > 1) who.push(`<span class="opn">${opts.n} openings</span>`);
+  // A posting date the reason line already gives ("Posted today") isn't repeated here
+  const r = reasonsOf(j), dated = r.pos.some(p => /^(Posted|Listed) /.test(p));
+  const when = [`<span${term.known ? '' : ' class="unk"'}>${esc(term.text)}</span>`].concat(dated ? [] : [`<span class="age" title="${esc(w.title)}">${esc(w.text)}</span>`]);
   const d = distOf(j);
-  if(d && ctx === 'browse' && (ui.f.preset === 'fall' || curSort() === 'near' || ui.f.loc.startsWith('mi:'))) when.push(`<span>${esc(d)}</span>`);
-  const meta = [`<span class="mg">${who.join('')}</span><span class="mg">${when.join('')}</span>`];
-  const flags = [];
-  if(st === 'applied') flags.push(`<span class="stl">${ICON.check}Applied${esc(actAt(j))}</span>`);
-  else if(st === 'dismissed') flags.push('<span class="stl dis">Dismissed</span>');
-  else if(st === 'saved' && ctx === 'mine') flags.push(`<span class="note">Saved${esc(actAt(j))}</span>`);
-  for(const f of j.flags) if(f.kind === 'warn') flags.push(`<span class="concern" title="${esc(concernWhy(f.label) || 'Possible eligibility concern')}">${ICON.warn}<span class="sr">Possible eligibility concern: </span>${esc(concernText(f.label))}</span>`);
-  if(j.stale) flags.push(`<span class="note" title="${esc('Not seen on the latest scan because ' + j.stale.why + '. Kept until it passes the ' + D.max_age + '-day limit.')}">Not re-checked since ${esc(fmt(j.stale.since))}</span>`);
-  if(j.lead && ctx !== 'leads') flags.push('<span class="note">Unverified lead, no direct link</span>');
-  return `<li class="job${un ? ' unread' : ''}${gone(j) && ctx !== 'mine' ? ' done' : ''}${lastOpen === j.key ? ' cur' : ''}" data-key="${esc(j.key)}">` +
-    (un ? '<span class="dot" aria-hidden="true"></span>' : '') +
-    `<button type="button" class="t" data-act="open" aria-haspopup="dialog">${un ? '<span class="sr">Unread: </span>' : ''}${esc(j.title)}</button>` +
-    `<div class="meta">${meta.join('')}</div>` +
-    (flags.length ? `<div class="flags">${flags.join('')}</div>` : '') +
-    `<div class="fit">${fitHTML(tr)}</div>` +
-    `<div class="acts">${applyHTML(j, 'sm')}` +
-    `<button type="button" class="btn sm save" data-act="save" aria-pressed="${st === 'saved'}" aria-label="Save ${esc(j.title)}">${ICON.star}<span class="lbl">${st === 'saved' ? 'Saved' : 'Save'}</span></button>` +
-    `<button type="button" class="iconbtn bd sm" data-act="menu" aria-haspopup="menu" aria-expanded="false" aria-controls="rowMenu" aria-label="More actions for ${esc(j.title)}">${ICON.dots}</button></div></li>`;
+  if(d && ctx === 'browse' && !nearFall(j) && (ui.f.preset === 'fall' || curSort() === 'near' || ui.f.loc.startsWith('mi:'))) when.push(`<span>${esc(d)}</span>`);
+  if(opts.n > 1 && idLabel(j)) when.push(`<span class="mono">${esc(idLabel(j))}</span>`);
+  return `<li class="${cls}" data-key="${esc(j.key)}">${lead}` +
+    `<button type="button" class="t" data-act="open" aria-haspopup="dialog">${sr}${esc(j.title)}</button>` +
+    `<div class="meta"><span class="mg">${who.join('')}</span><span class="mg">${when.join('')}</span></div>` +
+    whyHTML(j, ctx, r) +
+    `<div class="acts">${applyHTML(j, 'sm')}${saveBtn(j)}${menuBtn(j)}</div></li>`;
+}
+// Openings with the same company, title and place sit together under the first one ("2 openings");
+// each keeps its own link and saved/applied state. Only the display groups them: no record is merged.
+const groupKey = j => [coName(j), j.title, locShort(placesOf(j))].join('|').toLowerCase().replace(/\s+/g, ' ');
+function groupRows(list){
+  const by = new Map(), out = [];
+  for(const j of list){ const k = groupKey(j); if(by.has(k)) by.get(k).push(j); else { const g = [j]; by.set(k, g); out.push(g); } }
+  return out;
+}
+function groupHTML(g, ctx, rank){
+  return rowHTML(g[0], ctx, {rank, n: g.length}) + g.slice(1).map((j, i) => rowHTML(j, ctx, {sib: [i + 2, g.length]})).join('');
 }
 
 // ---------- Browse
@@ -1078,9 +1236,9 @@ function syncControls(pool){
   document.querySelectorAll('[data-sort]').forEach(el => { fillSelect(el, sort, s); el.classList.remove('on'); });
   for(const k of MORE_KEYS) document.querySelectorAll(`[data-f="${k}"]`).forEach(el => fillSelect(el, OPTS[k].map(([v, l]) => opt(v, l, f[k])).join(''), f[k]));
   if(document.activeElement !== $('q')) $('q').value = f.q;
-  const nMore = MORE_KEYS.filter(k => f[k]).length, nAll = nMore + ['term', 'loc', 'field'].filter(k => f[k]).length;
+  const nMore = MORE_KEYS.filter(k => f[k]).length + (f.field ? 1 : 0);
   $('moreN').hidden = !nMore; $('moreN').textContent = nMore;
-  $('allN').hidden = !nAll; $('allN').textContent = nAll;
+  $('moreBtn').setAttribute('aria-label', nMore ? `Filters, ${nMore} on` : 'Filters');
 }
 function chipList(){
   const f = ui.f, c = [];
@@ -1094,42 +1252,57 @@ function chipList(){
   return c;
 }
 function renderBrowse(){
-  const f = ui.f, v = ui.view, s = curSort(), pool = POOL[v];
+  const f = ui.f, v = ui.view, s = curSort(), pool = POOL[v], fresh = freshOn();
   const res = pool.filter(j => keep(j, f));
   const nUnread = res.reduce((n, j) => n + (isUnread(j) ? 1 : 0), 0);
-  const list = ui.unreadOnly ? res.filter(isUnread) : res;
+  const list = fresh ? res.filter(inFresh) : ui.unreadOnly ? res.filter(isUnread) : res;
   sortJobs(list, s);
-  curBrowse = list;
+  const groups = groupRows(list);
+  curBrowse = groups.flat();
   $('viewTabs').innerHTML = Object.entries(VIEWS).map(([k, V]) => `<button type="button" role="tab" class="tab" id="tab-${k}" data-view="${k}" aria-selected="${k === v}" aria-controls="viewPanel" tabindex="${k === v ? 0 : -1}" title="${esc(V.title)}">${V.short ? `<span class="d-only">${esc(V.name)}</span><span class="m-only">${esc(V.short)}</span>` : esc(V.name)}<span class="n">${nf(POOL[k].filter(j => f.show || !gone(j)).length)}</span></button>`).join('');
   $('viewPanel').setAttribute('aria-labelledby', 'tab-' + v);
   $('presets').innerHTML = '<span class="lbl" id="presetsL">Quick filters</span>' + PRESETS.map(p => `<button type="button" class="preset" data-preset="${p.id}" aria-pressed="${f.preset === p.id}" title="${esc(p.desc || '')}">${ICON.check}${esc(p.name)}</button>`).join('');
-  syncControls(pool);
   const chips = chipList(), P0 = PRESET_BY[f.preset];
-  $('rhead').innerHTML = `<span class="rcount" id="rcount" tabindex="-1"><span class="num">${nf(list.length)}</span> ${list.length === 1 ? 'opportunity' : 'opportunities'}${VIEWS[v].what ? ` <span>${esc(VIEWS[v].what)}</span>` : ''}</span>` +
+  const what = fresh ? 'unread, posted in the last 7 days' : v === 'foryou' && !f.posted && !f.added ? `matched to your profile, last ${D.max_age} days` : VIEWS[v].what;
+  // The shortlist can always widen to the full window in one click (and come back)
+  const scope = v !== 'foryou' || f.posted || f.added ? ''
+    : fresh ? `<button type="button" class="btn sm" data-fy="wide" title="Every For You match from the last ${D.max_age} days, read or not">Show all ${D.max_age} days <span class="n">${nf(res.length)}</span></button>`
+    : `<button type="button" class="linkbtn" data-fy="fresh">Back to unread from the last 7 days</button>`;
+  $('rhead').innerHTML = `<span class="rcount" id="rcount" tabindex="-1"><span class="num">${nf(list.length)}</span> ${list.length === 1 ? 'opportunity' : 'opportunities'}${what ? ` <span>${esc(what)}</span>` : ''}</span>` +
+    scope +
     chips.map(([k, l]) => `<span class="chip"><span>${esc(l)}</span><button type="button" data-clear="${k}" aria-label="Remove filter: ${esc(l)}">${ICON.x}</button></span>`).join('') +
     (chips.length || f.preset ? '<button type="button" class="linkbtn" data-clear="all">Clear all</button>' : '') +
-    `<span class="end"><button type="button" class="btn sm" id="unreadBtn" aria-pressed="${ui.unreadOnly}" title="Listings you haven't opened, saved, applied to or dismissed">${CB}Unread only <span class="n">${nf(nUnread)}</span></button>` +
-    (ui.unreadOnly && nUnread ? '<button type="button" class="linkbtn" data-m="markall">Mark all as read</button>' : '') +
+    `<span class="end"><select class="sel" data-sort aria-label="Sort"></select>` +
+    (fresh ? '' : `<button type="button" class="btn sm" id="unreadBtn" aria-pressed="${ui.unreadOnly}" title="Listings you haven't opened, saved, applied to or dismissed">${CB}Unread only <span class="n">${nf(nUnread)}</span></button>`) +
+    ((ui.unreadOnly || fresh) && nUnread ? '<button type="button" class="linkbtn" data-m="markall">Mark all as read</button>' : '') +
     `<button type="button" class="linkbtn" id="insBtn" aria-haspopup="dialog">Skill insights</button></span>` +
     (P0 && P0.desc ? `<p class="rnote">${esc(P0.name)}: ${esc(P0.desc)}</p>` : '');
-  const shown = list.slice(0, limit);
-  let h = '';
+  syncControls(pool);
+  const shown = groups.slice(0, limit), nShown = shown.reduce((n, g) => n + g.length, 0);
+  // Today's top three: the first three listings of the ranked shortlist, marked in place
+  const ranked = v === 'foryou' && s === 'fy';
+  let h = '', r = 0;
+  const rankOf = g => ranked && r < 3 && !gone(g[0]) ? ++r : 0;
   if(s === 'found'){
     const size = {}; let last = null;
     for(const j of list){ const g = foundGroup(j)[0]; size[g] = (size[g] || 0) + 1; }
-    for(const j of shown){
-      const [g, label] = foundGroup(j);
+    for(const grp of shown){
+      const [g, label] = foundGroup(grp[0]);
       if(g !== last) h += `<li class="grp${g === 'now' ? ' now' : ''}"><h3>${esc(label)}<span>${nf(size[g])}</span></h3></li>`;
-      last = g; h += rowHTML(j, 'browse');
+      last = g; h += groupHTML(grp, 'browse');
     }
-  } else h = shown.map(j => rowHTML(j, 'browse')).join('');
-  $('results').innerHTML = list.length ? h : emptyBrowse(pool);
-  $('pager').innerHTML = list.length > PAGE ? `<span>Showing ${nf(shown.length)} of ${nf(list.length)}</span>` +
-    (list.length > shown.length ? `<button type="button" class="btn" data-more="browse">Show ${nf(Math.min(PAGE, list.length - shown.length))} more</button>` : '') : '';
+  } else h = shown.map(g => groupHTML(g, 'browse', rankOf(g))).join('');
+  if(fresh && list.length && list.length < 5 && res.length > list.length)
+    h += `<li class="empty"><p>Only ${plural(list.length, 'unread match')} posted this week.</p><button type="button" class="btn" data-fy="wide">Show all ${nf(res.length)} from the last ${D.max_age} days</button></li>`;
+  $('results').innerHTML = list.length ? h : emptyBrowse(pool, fresh ? res.length : 0);
+  $('pager').innerHTML = groups.length > PAGE ? `<span>Showing ${nf(nShown)} of ${nf(list.length)}</span>` +
+    (groups.length > shown.length ? `<button type="button" class="btn" data-more="browse">Show more</button>` : '') : '';
   $('filtShow').textContent = `Show ${plural(list.length, 'result')}`;
 }
-function emptyBrowse(pool){
+function emptyBrowse(pool, wideN){
   if(!D.jobs.length) return '<li class="empty"><b>No scan results yet</b><p>In the GitHub repository, open the Actions tab, choose “Daily job scan”, and select “Run workflow”. This page fills in about fifteen minutes later.</p></li>';
+  if(freshOn()) return `<li class="empty"><b>Nothing new and unread from the last 7 days</b><p>You’ve seen every recent match${ui.f.q || chipList().length ? ' for these filters' : ''}. New listings from the next scan show up here.</p>` +
+    (wideN ? `<button type="button" class="btn primary" data-fy="wide">Show all ${plural(wideN, 'match', 'matches')} from the last ${D.max_age} days</button>` : '<button type="button" class="btn" data-clear="all">Clear all filters</button>') + '</li>';
   if(ui.unreadOnly) return '<li class="empty"><b>Nothing unread here</b><p>You’ve reviewed everything that matches. Listings from the next scan show up here.</p><button type="button" class="btn" data-clear="unread">Show all listings</button></li>';
   const P0 = PRESET_BY[ui.f.preset];
   let title = 'No opportunities match these filters', msg = 'Remove a filter or clear the search to see more.';
@@ -1349,15 +1522,31 @@ $('bigList').addEventListener('click', e => {
 // ---------- Data status (scanner coverage), insights
 const C = D.coverage || {counts: {}};
 const issues = D.sources.filter(s => ['partial', 'failed', 'stale'].includes(s.state) || s.suspicious);
+// Aerospace and motorsport employers whose own career pages weren't read: the ones worth a manual check,
+// longest since a successful read first (never read at all comes first of all)
+const hasTarget = D.sources.some(s => 'target' in s);
+const targetIssues = issues.filter(s => hasTarget ? s.target : !/list|board|jobs? site/i.test(s.kind || ''))
+  .sort((a, b) => (a.last_success || '').localeCompare(b.last_success || '') || a.name.localeCompare(b.name));
+const zeroOk = D.sources.filter(s => (hasTarget ? s.target : true) && s.ok && s.complete !== false && !s.count && s.state === 'ok');
+const sinceOk = s => { if(!s.last_success) return 'Never'; const d = Math.round((updMs - Date.parse(s.last_success)) / 864e5);
+  return d < 1 ? 'Within the last day' : `${plural(d, 'day')} ago`; };
+function issueKind(s){
+  const e = String(s.error || (s.notes || []).join('; ')), kind = s.state === 'partial' ? 'Incomplete scan' : s.state === 'stale' ? 'Failing repeatedly' : 'Scan failed';
+  const why = /rate-?limit|429|throttl/i.test(e) ? 'rate-limited' : /\b404\b|not found|moved|no longer/i.test(e) ? 'page moved or missing'
+    : /\b40[13]\b|forbidden|blocked|denied/i.test(e) ? 'blocked' : /time ?out|timed out/i.test(e) ? 'timed out'
+    : /\b5\d\d\b|server error/i.test(e) ? 'site error' : s.suspicious ? 'unexpected drop' : e ? '' : 'no error recorded';
+  return {kind, why, detail: e};
+}
 function renderStat(){
   const b = $('statBtn');
   if(!D.sources.length){ b.innerHTML = '<span>Waiting for the first scan</span>'; b.setAttribute('aria-label', 'Data status: waiting for the first scan'); return; }
   const lbl = String(D.updated_label || '').replace(/, \d{4}/, '');
   const time = (lbl.match(/\d{1,2}:\d{2}\s?[AP]M/) || [lbl])[0];
+  const n = targetIssues.length;
   b.innerHTML = `<span class="l">Updated ${esc(lbl)}</span><span class="s"><span class="u">Updated </span>${esc(time)}</span>` +
-    (issues.length ? `<span class="w">${ICON.warn}${issues.length}<span class="l2">&nbsp;source issue${issues.length > 1 ? 's' : ''}</span></span>` : '');
-  b.setAttribute('aria-label', `Updated ${lbl}. ` + (issues.length ? `${plural(issues.length, 'source')} weren't fully read or dropped unexpectedly, so some listings may be missing. Open data status.` : 'Every source was read fully. Open data status.'));
-  b.title = issues.length ? 'Some sources weren’t fully read: open Data status for details' : 'Open Data status';
+    (n ? `<span class="w">${ICON.warn}${n}<span class="l2">&nbsp;to check</span></span>` : '');
+  b.setAttribute('aria-label', `Updated ${lbl}. ` + (n ? `${plural(n, 'target employer career page')} couldn't be read on recent scans (${plural(issues.length, 'source')} with issues in all). Open data status.` : issues.length ? `${plural(issues.length, 'source')} weren't fully read. Open data status.` : 'Every source was read fully. Open data status.'));
+  b.title = n ? `${plural(n, 'target employer')} to check by hand: open Data status` : 'Open Data status';
 }
 const STATE = {ok:'read fully', partial:'partial', failed:'failed', stale:'stale', off:'needs setup'};
 function renderStatusBody(){
@@ -1365,13 +1554,23 @@ function renderStatusBody(){
   let h = `<p>Last update: <b>${esc(D.updated_label)}</b>. Sources are read about every 3 hours. Listings stay for ${D.max_age} days, counted from the posting date or, when no date is known, from the day the scan first found them.</p>`;
   h += '<ul class="ds-sum">' + ['ok', 'partial', 'failed', 'stale', 'off'].filter(s => k[s]).map(s => `<li class="c-${s}"><b>${nf(k[s])}</b>&nbsp;${STATE[s]}</li>`).join('') +
     (sus.length ? `<li class="c-failed">${ICON.warn}<b>${sus.length}</b>&nbsp;unexpected drop${sus.length > 1 ? 's' : ''}</li>` : '') + '</ul>';
-  const bad = D.sources.filter(s => s.state && s.state !== 'ok' || s.suspicious)
+  h += `<h3>Career pages to check by hand${targetIssues.length ? ` (${nf(targetIssues.length)})` : ''}</h3>`;
+  h += targetIssues.length ? `<p class="small muted">Aerospace and motorsport employers whose scans failed or stopped early, longest since a successful check first. Their last listings stay on the page, but new ones could be missing until a scan reads them again.</p>` +
+    `<div class="tbl"><table><thead><tr><th scope="col">Employer</th><th scope="col">Last successful check</th><th scope="col">Issue</th><th scope="col"><span class="sr">Link</span></th></tr></thead><tbody>` +
+    targetIssues.map(s => { const k = issueKind(s);
+      return `<tr><td><b>${esc(s.name)}</b><br><span class="muted">${esc(s.kind)}</span></td><td>${esc(sinceOk(s))}${s.last_success ? `<br><span class="muted">${esc(fmtT(s.last_success))}</span>` : ''}</td>` +
+        `<td class="c-${esc(s.state)}">${esc(k.kind)}${k.why ? ': ' + esc(k.why) : ''}${k.detail ? `<br><span class="muted small">${esc(k.detail.slice(0, 140))}</span>` : ''}</td>` +
+        `<td>${s.careers ? `<a href="${esc(s.careers)}" target="_blank" rel="noopener">Open career page${ICON.ext}<span class="sr"> for ${esc(s.name)} (opens in a new tab)</span></a>` : '<span class="muted">No link known</span>'}</td></tr>`; }).join('') + '</tbody></table></div>'
+    : '<p>Every target employer’s career page was read on the latest scan.</p>';
+  if(zeroOk.length) h += `<details><summary>Read fine, no openings listed right now (${nf(zeroOk.length)})</summary><p class="small muted">These scans worked and found zero internships. That’s a real result, not a failure.</p><p>${zeroOk.map(s => s.careers ? `<a href="${esc(s.careers)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)).join(', ')}</p></details>`;
+  const bad = D.sources.filter(s => (s.state && s.state !== 'ok' || s.suspicious) && !targetIssues.includes(s))
     .sort((a, b) => ['stale', 'failed', 'partial', 'off', 'ok'].indexOf(a.state) - ['stale', 'failed', 'partial', 'off', 'ok'].indexOf(b.state));
   const row = s => `<tr><td>${esc(s.name)}<br><span class="muted">${esc(s.kind)}</span></td><td class="c-${esc(s.state)}">${esc(STATE[s.state] || s.state)}${s.suspicious ? '<br><span class="c-failed">' + esc(s.suspicious) + '</span>' : ''}</td>` +
     `<td>${esc(fmtT(s.last_success))}${s.last_complete && s.last_complete !== s.last_success ? '<br><span class="muted">complete: ' + esc(fmtT(s.last_complete)) + '</span>' : ''}</td>` +
     `<td>${esc(s.error || (s.notes || []).join('; ') || '')}</td><td>${s.careers ? `<a href="${esc(s.careers)}" target="_blank" rel="noopener">Career site${ICON.ext}<span class="sr"> (opens in a new tab)</span></a>` : ''}</td></tr>`;
-  h += '<h3>Sources that need attention</h3>';
-  h += bad.length ? `<div class="tbl"><table><thead><tr><th scope="col">Source</th><th scope="col">State</th><th scope="col">Last worked</th><th scope="col">Error or notes</th><th scope="col"><span class="sr">Link</span></th></tr></thead><tbody>${bad.map(row).join('')}</tbody></table></div>` : '<p>Every source was read completely.</p>';
+  h += `<details><summary>Other sources with issues (${nf(bad.length)}): lists, job boards and other employers</summary>`;
+  h += bad.length ? `<div class="tbl"><table><thead><tr><th scope="col">Source</th><th scope="col">State</th><th scope="col">Last worked</th><th scope="col">Error or notes</th><th scope="col"><span class="sr">Link</span></th></tr></thead><tbody>${bad.map(row).join('')}</tbody></table></div>` : '<p>None.</p>';
+  h += '</details>';
   h += `<p class="small muted"><b>Partial</b>: the request worked but stopped early (a page cap, a page that failed, a site that repeated itself), so listings it didn't return are kept from earlier scans, marked as not re-checked, instead of being treated as closed. <b>Failed</b>: no answer this time, but it worked within the last day. <b>Stale</b>: it hasn't worked for over a day; its listings stay (still subject to the ${D.max_age}-day limit) and are marked as not re-checked. Check those companies' career sites by hand.</p>`;
   const dr = D.discovery || {};
   if(dr.date){
@@ -1453,7 +1652,7 @@ function detailHTML(j){
   let h = `<p class="d-co">${esc(coName(j))}</p><h2 class="d-title" id="dTitle" tabindex="-1">${esc(j.title)}</h2>` +
     `<p class="d-meta">${[pl.length ? esc(locShort(pl)) : '<span class="unk">Location not listed</span>', term.known ? esc(term.text) : `<span class="unk">${esc(term.text)}</span>`, `<span class="age">${esc(w.text)}</span>`].join(' · ')}</p>`;
   h += `<div class="d-acts">${applyHTML(j, '', true)}` +
-    `<button type="button" class="btn save" data-dact="saved" aria-pressed="${st === 'saved'}">${ICON.star}${st === 'saved' ? 'Saved' : 'Save'}</button>` +
+    `<button type="button" class="btn save bm" data-dact="saved" aria-pressed="${st === 'saved'}">${ICON.mark}${st === 'saved' ? 'Saved' : 'Save'}</button>` +
     `<button type="button" class="btn" data-dact="applied" aria-pressed="${st === 'applied'}">${CB}Applied</button>` +
     `<button type="button" class="btn" data-dact="dismissed">${st === 'dismissed' ? 'Restore' : 'Dismiss'}</button>` +
     (st ? '' : `<button type="button" class="btn" data-dact="unread">${isUnread(j) ? 'Mark as read' : 'Mark as unread'}</button>`) + '</div>';
@@ -1466,7 +1665,11 @@ function detailHTML(j){
     `<p class="small muted">${j.has_description ? 'The full job description isn’t stored on this page. Read it on the original posting before applying.' : 'The scan couldn’t load this posting’s full description, so skills, qualifications and eligibility couldn’t be checked. Read it on the original posting.'}</p></section>`;
   // Eligibility, kept apart from skill fit
   let e = '';
-  if(warn.length) e += '<ul class="bl">' + warn.map(f => `<li class="cn">${ICON.warn}<span><b>${esc(concernText(f.label))}.</b> ${esc(concernWhy(f.label))}</span></li>`).join('') + '</ul>';
+  const ti = termInfo(j);
+  const termRow = termEnded(j) ? [`Term ended ${monthOf(ti.end)}`, `The internship runs ${ti.label}, which is over. The posting date is recent, but the work period isn't.`]
+    : termConflict(j) ? ['Term dates conflict', termConflict(j) + '. Confirm the dates with the employer.'] : null;
+  if(warn.length || termRow) e += '<ul class="bl">' + warn.map(f => `<li class="cn">${ICON.warn}<span><b>${esc(concernText(f.label))}.</b> ${esc(concernWhy(f.label))}</span></li>`).join('') +
+    (termRow ? `<li class="cn">${ICON.warn}<span><b>${esc(termRow[0])}.</b> ${esc(termRow[1])}</span></li>` : '') + '</ul>';
   if(good.length) e += '<ul class="bl">' + good.map(f => `<li class="ok">${ICON.check}<span>${esc(f.label)}</span></li>`).join('') + '</ul>';
   if(info.length) e += `<p>Mentioned in the posting: ${info.map(f => esc(f.label)).join(', ')}.</p>`;
   if(!e) e = `<p>${j.has_description ? 'No class-year, graduation, GPA, citizenship or clearance requirements were detected. Confirm on the posting.' : 'Not checked: the description wasn’t loaded.'}</p>`;
@@ -1486,7 +1689,7 @@ function detailHTML(j){
   if(lack.length) miss.push(`<li class="no">${ICON.x}<span><b>Qualifications you don't fully show:</b><ul>${lack.map(([r, k]) => `<li>${esc(r.text)} <span class="muted">(${k}${r.status === 'partial' ? ', partly met' : ''})</span></li>`).join('')}</ul></span></li>`);
   const chk = req.concat(pref).filter(r => r.status === 'check').length || (s && !req.length && !pref.length ? s.to_check || 0 : 0);
   if(chk) miss.push(`<li><span class="qg" aria-hidden="true">?</span><span><b>${plural(chk, 'qualification')} to confirm yourself.</b> The scan couldn't check ${chk === 1 ? 'it' : 'them'} automatically.</span></li>`);
-  for(const u of j.uncertain || []) miss.push(`<li><span class="qg" aria-hidden="true">?</span><span><b>Uncertain:</b> ${esc(u)}</span></li>`);
+  for(const u of (j.uncertain || []).filter(u => u !== termConflict(j))) miss.push(`<li><span class="qg" aria-hidden="true">?</span><span><b>Uncertain:</b> ${esc(u)}</span></li>`);
   if(dk === 'none') miss.push('<li><span class="qg" aria-hidden="true">?</span><span><b>Posting date unknown.</b> Neither the employer nor any list the scan reads gives one.</span></li>');
   if(!term.known) miss.push('<li><span class="qg" aria-hidden="true">?</span><span><b>Term not stated</b> in the title or description.</span></li>');
   if(!pl.length) miss.push('<li><span class="qg" aria-hidden="true">?</span><span><b>Location not listed</b> by the source.</span></li>');
@@ -1507,7 +1710,9 @@ function detailHTML(j){
   const posted = dk === 'employer' ? `${esc(fmtY(j.posted))} <span class="muted">(from the employer)</span>`
     : dk === 'listing' ? `${esc(fmtY(j.posted))} <span class="muted">(from ${esc(j.posted_from || 'an internship list')}; the employer's own date isn't known)</span>`
     : '<span class="unk">Not provided</span>';
-  h += `<section class="dsec"><h3>Dates</h3><dl class="kv"><dt>Posting date</dt><dd>${posted}</dd>` +
+  const termDates = ti ? `${esc(ti.label)}${ti.start ? ` <span class="muted">(${esc(fmtY(ti.start))} to ${esc(fmtY(ti.end))}${ti.from ? ', from the ' + esc(ti.from === 'terms' ? 'terms named' : ti.from) : ''})</span>` : ` <span class="muted">(ends about ${esc(fmtY(ti.end))})</span>`}${termEnded(j) ? ' · <b>ended</b>' : ''}`
+    : '<span class="unk">Not stated: no reliable end date</span>';
+  h += `<section class="dsec"><h3>Dates</h3><dl class="kv"><dt>Internship term</dt><dd>${termDates}</dd><dt>Posting date</dt><dd>${posted}</dd>` +
     `<dt>First found by the scanner</dt><dd>${esc(j.found_at ? fmtT(j.found_at) : fmtY(j.first_seen))} <span class="muted">(discovery date, not a posting date)</span></dd>` +
     (j.checked ? `<dt>Last confirmed on its source</dt><dd>${esc(fmtT(j.checked))}</dd>` : '') +
     `<dt>${D.max_age}-day window</dt><dd>Counted from ${dk === 'none' ? 'the day it was first found' : 'the posting date above'}</dd></dl></section>`;
@@ -1515,6 +1720,8 @@ function detailHTML(j){
   let host = ''; try { host = new URL(j.url).hostname.replace(/^www\./, ''); } catch(err){ host = j.url; }
   const rows = [`<dt>Original posting</dt><dd><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(host)}${ICON.ext}<span class="sr"> (opens in a new tab)</span></a><br><span class="small muted">${esc(j.url)}</span></dd>`,
     `<dt>Found via</dt><dd>${esc(j.source)}</dd>`];
+  if(reqOf(j)) rows.push(`<dt>Requisition</dt><dd class="mono">${esc(reqOf(j))}</dd>`);
+  if((j.alt_urls || []).length) rows.push(`<dt>Same requisition also at</dt><dd>${j.alt_urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//, '').slice(0, 70))}${ICON.ext}<span class="sr"> (opens in a new tab)</span></a>`).join('<br>')}<br><span class="small muted">Merged into this listing: same employer requisition, title and location.</span></dd>`);
   if(j.discipline) rows.push(`<dt>Field</dt><dd>${esc(j.discipline)}</dd>`);
   if(pl.length > 1) rows.push(`<dt>Locations (${pl.length})</dt><dd>${pl.map(x => esc(x.label)).join('<br>')}</dd>`);
   if(j.location && j.location.trim() !== pl.map(x => x.label).join('; ')) rows.push(`<dt>Location as listed</dt><dd>${esc(j.location)}</dd>`);
@@ -1789,13 +1996,19 @@ function clearFilter(k){
 document.addEventListener('change', e => {
   const el = e.target;
   if(el.matches('[data-f]')){ ui.f[el.dataset.f] = el.value; onFilter(); }
-  else if(el.matches('[data-sort]')){ ui.sort[ui.view] = el.value; onFilter(); }
+  else if(el.matches('[data-sort]')){ ui.sort[ui.view] = el.value; onFilter(); const s = document.querySelector('#rhead [data-sort]'); if(s) s.focus(); }
 });
 $('q').addEventListener('input', debounce(() => { ui.f.q = $('q').value.trim(); onFilter(); }, 150));
 $('q').addEventListener('keydown', e => { if(e.key === 'Escape' && $('q').value){ e.preventDefault(); $('q').value = ''; ui.f.q = ''; onFilter(); } });
 document.addEventListener('click', e => {
   const c = e.target.closest('[data-clear]');
   if(c){ clearFilter(c.dataset.clear); return; }
+  const w = e.target.closest('[data-fy]');
+  if(w){
+    fy.wide = w.dataset.fy === 'wide'; saveFy(); onFilter(); $('rcount').focus();
+    say(fy.wide ? `Showing every For You match from the last ${D.max_age} days.` : 'Showing unread matches from the last 7 days.');
+    return;
+  }
   const m = e.target.closest('[data-more]');
   if(m){
     const kind = m.dataset.more, listId = kind === 'browse' ? 'results' : kind === 'leads' ? 'leadList' : 'plist';
@@ -1917,11 +2130,20 @@ def track_info(profile: dict) -> dict:
     return info
 
 
+def focus_info(profile: dict) -> dict:
+    """The For You shortlist's target fields ([focus]) and the short skill names its reasons use."""
+    return {"focus": profile.get("focus", {}).get("fields", []),
+            "skill_short": {s["name"]: s["short"] for s in profile.get("skill", []) if s.get("short")}}
+
+
 def _page_job(j: dict) -> dict:
     out = {k: j.get(k) for k in (
         "key", "company", "title", "location", "url", "source", "posted", "posted_from", "date_kind", "first_seen",
         "tracks", "discipline", "matched", "related", "gaps", "flags", "ai", "quals", "has_description", "lead",
-        "found_at", "terms", "uncertain", "misses", "geo", "stale", "aka", "checked")}
+        "found_at", "terms", "term", "uncertain", "misses", "geo", "stale", "aka", "alt_urls", "checked")}
+    r = requisition(j.get("url", ""))
+    if r:
+        out["req"] = r["req"]
     # Keep the page light: drop empty fields, and for postings only in All opportunities,
     # the qualification-by-qualification lists beyond the summary (the scores stay)
     always = ("key", "company", "title", "location", "url", "source", "posted", "first_seen", "tracks", "matched",
@@ -1961,6 +2183,7 @@ def build_page(jobs: list[dict], sources: list[dict], profile: dict, now: dt.dat
         "old_after": int(profile.get("page", {}).get("old_after_days", 15)),
         "max_age": int(profile["search"].get("max_age_days", 0)),
         "tracks": track_info(profile),
+        **focus_info(profile),
         "jobs": page_jobs,
         "sources": sources,
         "popular": popular or [],
@@ -1979,15 +2202,24 @@ def build_page(jobs: list[dict], sources: list[dict], profile: dict, now: dt.dat
 DATA_RX = re.compile(r'<script id="data" type="application/json">(.*?)</script>', re.S)
 
 
-def rebuild(page_in: Path, page_out: Path, profile: dict | None = None) -> None:
+def rebuild(page_in: Path, page_out: Path, profile: dict | None = None, matcher=None) -> None:
     """Re-render an already built page with the current template (no scan): takes the data
-    embedded in page_in, refreshes the section texts from profile.toml when given, and writes page_out."""
+    embedded in page_in, refreshes the section texts from profile.toml when given, and writes page_out.
+    With a matcher, today's eligibility, term and duplicate-requisition rules are applied to the
+    saved listings too (Matcher.recheck), and target employers are marked in the source list."""
     m = DATA_RX.search(page_in.read_text(encoding="utf-8"))
     if not m:
         raise ValueError(f"{page_in} has no embedded data")
     data = json.loads(m.group(1))
     if profile:
         data["tracks"] = track_info(profile)
+        data.update(focus_info(profile))
+    if matcher:
+        jobs, _ = merge_requisitions([matcher.recheck(j) for j in data["jobs"]])
+        data["jobs"] = [_page_job(j) for j in jobs]
+        for s in data.get("sources", []):
+            name = re.sub(r"\s*\([^)]*\)$", "", s["name"])
+            s["target"] = any(f(n) for f in (matcher.is_aero_company, matcher.is_motor_company) for n in (name, s["name"]))
     page_out.parent.mkdir(parents=True, exist_ok=True)
     page_out.write_text(TEMPLATE.replace("__DATA__", _blob(data)), encoding="utf-8")
 
@@ -2058,15 +2290,22 @@ def update_readme(path: Path, jobs: list[dict], page_url: str, now: dt.datetime,
 
 
 if __name__ == "__main__":
-    # python -m jobfinder.render [built page] [output]: preview the current template on the last scan's data
+    # python -m jobfinder.render [--recheck] [built page] [output]: preview the current template on the
+    # last scan's data; --recheck also applies the current eligibility, term and duplicate rules to it
     root = Path(__file__).resolve().parent.parent
-    src = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "docs" / "index.html"
-    dst = Path(sys.argv[2]) if len(sys.argv) > 2 else root / "preview" / "index.html"
-    prof = None
+    args = [a for a in sys.argv[1:] if a != "--recheck"]
+    src = Path(args[0]) if args else root / "docs" / "index.html"
+    dst = Path(args[1]) if len(args) > 1 else root / "preview" / "index.html"
+    prof, mt = None, None
     try:
         import tomllib
         prof = tomllib.loads((root / "profile.toml").read_text(encoding="utf-8"))
     except Exception:  # noqa: BLE001 - the embedded section texts are fine too
         pass
-    rebuild(src, dst, prof)
+    if "--recheck" in sys.argv and prof:
+        from jobfinder.match import Matcher
+        from jobfinder.quals import QualChecker
+        mt = Matcher(prof, tomllib.loads((root / "sources.toml").read_text(encoding="utf-8")))
+        mt.qc = QualChecker(mt, prof)
+    rebuild(src, dst, prof, mt)
     print(f"Wrote {dst}")

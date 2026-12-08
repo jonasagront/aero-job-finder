@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import re
 
-from .match import CITIZEN_RX, CLEARANCE_RX, GPA_RX, GRAD_DEGREE_ONLY_RX
+from .match import CITIZEN_RX, CLEARANCE_RX, CONFIRM_MAJOR, GPA_RX, GRAD_DEGREE_ONLY_RX
 from .util import compile_terms, hits
 
 REQ_HEAD = re.compile(
@@ -32,8 +32,15 @@ COURSE_ONLY_RX = re.compile(r"(?i)course\s*work|\bcourses\b|\bclasses\b")
 BULLET = re.compile(r"^\s*(?:[-•*▪●◦]|\d+[.)])\s*")
 PLUS_RX = re.compile(r"(?i)\b(is a plus|a plus|nice to have|preferred|desired|bonus)\b")
 
-AERO_MAJOR_RX = re.compile(r"(?i)aerospace|aeronautic|astronautic|mechanical|\bstem\b|engineering discipline|"
+# Majors that name yours outright, or any engineering / STEM major
+AERO_MAJOR_RX = re.compile(r"(?i)aerospace|aeronautic|astronautic|\bstem\b|engineering discipline|"
                            r"any engineering|engineering degree|engineering (major|program|field)")
+# A close major that isn't yours: an employer naming only Mechanical Engineering may or may not
+# take Aerospace, so it's for you to confirm, never "met"
+ADJACENT_MAJOR_RX = re.compile(r"(?i)mechanical|mechatronic")
+# Wording that leaves the door open ("or a related field", "or similar"), short of naming your major
+OPEN_MAJOR_RX = re.compile(r"(?i)related (technical |engineering |stem |science )?(field|discipline|degree|major)|"
+                           r"equivalent|similar (field|discipline|degree|major)|or similar|such as|e\.g\.|including")
 # A field word right before "engineering" means a specific discipline, not engineering in general
 DISCIPLINE_RX = re.compile(r"(?i)(electrical|computer|software|systems|chemical|civil|industrial|marine|ocean|"
                            r"manufacturing|materials|biomedical|nuclear|environmental|petroleum|optical|network|"
@@ -195,6 +202,11 @@ class QualChecker:
                 return "missing", "Asks for a graduate degree"
             if AERO_MAJOR_RX.search(b):
                 return "met", f"You're {self.major}"
+            if ADJACENT_MAJOR_RX.search(b):
+                named = ADJACENT_MAJOR_RX.search(b).group(0).title()
+                if OPEN_MAJOR_RX.search(b):
+                    return "partial", f"{CONFIRM_MAJOR}: names {named} or related fields, not {self.major} itself"
+                return "check", f"{CONFIRM_MAJOR}: names {named} Engineering only, not {self.major}"
             # "a degree in Engineering" (any discipline) vs "Electrical Engineering"
             if any(not DISCIPLINE_RX.search(b[:m.start()]) for m in re.finditer(r"(?i)engineering", b)):
                 return "met", f"Engineering degree: {self.major} counts"

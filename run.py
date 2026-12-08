@@ -170,6 +170,10 @@ def main() -> int:
             s["kind"] += " (found automatically)"
             s["found"] = True
     status += waiting
+    # Aerospace and motorsport employers: Data status ranks their career pages for a manual check
+    # when their scans keep failing
+    for s in status:
+        s["target"] = wanted_co(re.sub(r"\s*\([^)]*\)$", "", s["name"])) or wanted_co(s["name"])
     print(f"   sources read in {minutes():.1f} min")
     n_thr = sum(1 for s in status if s.get("throttled"))
     for fam, times in util.breaker_report().items():
@@ -410,7 +414,14 @@ def main() -> int:
                           else "partial" if not s.get("complete", True) else "ok") for s in status}
     final = pipeline.merge(scored, old, states, seen, today, stamp, max_age)
     n_stale = sum(1 for j in final if j.get("stale"))
-    print(f"5) {len(final)} postings on the page ({n_stale} kept from sources that failed or were cut short)")
+    # Kept postings weren't re-read this run: today's eligibility and term rules still apply to them
+    final = [matcher.recheck(j, today) if j.get("stale") else j for j in final]
+    # One requisition posted under two links (a company's public and internal Workday sites) is one opening
+    final, dups = pipeline.merge_requisitions(final)
+    for k, kept in dups.items():
+        fate.setdefault(k, ("dup", kept))
+    print(f"5) {len(final)} postings on the page ({n_stale} kept from sources that failed or were cut short; "
+          f"{len(dups)} duplicate requisition links merged)")
 
     # 6) Optional Claude reviews
     ai_cache = load_json(AI_FILE, {})

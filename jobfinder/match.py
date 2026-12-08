@@ -37,6 +37,8 @@ from .util import compile_terms, hits
 
 PREF_MAX, REQ_MAX, FIT_MAX, ELIG_MAX = 40, 25, 20, 15
 STRONG, GOOD = 72, 56  # tier cut-offs
+# A required major the profile doesn't clearly satisfy (quals.py marks it; the page shows it)
+CONFIRM_MAJOR = "Confirm major eligibility"
 
 # Titles that say internship, co-op or student program outright
 INTERN_RX = re.compile(r"(?i)(?<![a-z])(intern|interns|internship|internships|co-?ops?|co op|coop|"
@@ -98,6 +100,17 @@ SEASON_WORDS = r"(summer|fall|autumn|spring|winter)"
 SEASON_RX = re.compile(rf"(?i)(?<![a-z]){SEASON_WORDS}\s*(?:of\s*)?'?(20)?(2[5-9]|3[0-1])(?![0-9])"
                        rf"|(?<![0-9])(20)?(2[5-9]|3[0-1])\s*{SEASON_WORDS}")
 MONTH_START_RX = re.compile(r"(?i)(may|june|september)\s+(?:\d{1,2},?\s+)?(20\d\d)")
+# A work period written as a month range: "June - November 2026", "Jan 2027 – Aug 2027", "May 18 through August 7, 2027"
+_MON = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?"
+MONTH_RANGE_RX = re.compile(rf"(?i)(?<![a-z]){_MON}\s*(?:\d{{1,2}}(?:st|nd|rd|th)?,?\s*)?(20\d\d)?\s*"
+                            rf"(?:-|–|—|to|through|thru|until)\s*{_MON}\s*(?:\d{{1,2}}(?:st|nd|rd|th)?,?\s*)?(20\d\d)")
+MONTH_NUM = {m: i for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov",
+                                          "dec"), 1)}
+# Generous start and end of each school term, so a term only counts as over once it clearly is
+TERM_SPAN = {"winter": ((1, 1), (3, 31)), "spring": ((1, 1), (5, 31)), "summer": ((5, 1), (8, 31)),
+             "fall": ((8, 15), (12, 20))}
+RANGE_SEASON = {1: "spring", 2: "spring", 3: "spring", 4: "spring", 5: "summer", 6: "summer", 7: "summer",
+                8: "fall", 9: "fall", 10: "fall", 11: "fall", 12: "fall"}
 # Not August: summer internships often run "through August"
 MONTH_SEASON = {"may": "summer", "june": "summer", "september": "fall"}
 GRAD_RX = re.compile(r"(?i)graduat\w*")
@@ -151,6 +164,32 @@ FOREIGN_RX = re.compile(
     r"quer[eé]taro|subang|uk|nz)\b|^(gbr|deu|esp|fra|ita|pol|tur|ind|can|aus|nzl|jpn|sgp|isr|nld|mex|bra|"
     r"irl|che|swe|nor|dnk|bel|aut|cze|rou|prt|chn|kor|twn|phl|mys|are|sau)\s*-|"
     r",\s*(ON|BC|QC|AB|MB|NS|NB|SK|NL|PE)\b")
+
+
+def _month_end(y: int, m: int) -> dt.date:
+    return dt.date(y + (m == 12), m % 12 + 1, 1) - dt.timedelta(days=1)
+
+
+def month_ranges(text: str) -> list[tuple[dt.date, dt.date, str]]:
+    """Work periods written as month ranges, as (first day, last day, "Jun–Nov 2026").
+    Graduation windows ("graduating Dec 2026 - May 2028") and spans over 14 months aren't terms."""
+    out = []
+    for m in MONTH_RANGE_RX.finditer(text or ""):
+        if re.search(r"(?i)graduat|degree|expected", text[max(0, m.start() - 45):m.start()]):
+            continue
+        m1, y1, m2, y2 = MONTH_NUM[m.group(1)[:3].lower()], m.group(2), MONTH_NUM[m.group(3)[:3].lower()], int(m.group(4))
+        y1 = int(y1) if y1 else (y2 if m1 <= m2 else y2 - 1)
+        start, end = dt.date(y1, m1, 1), _month_end(y2, m2)
+        if not dt.timedelta(0) <= end - start <= dt.timedelta(days=430):
+            continue
+        a, b = start.strftime("%b"), end.strftime("%b")
+        out.append((start, end, f"{a} {y1}–{b} {y2}" if y1 != y2 else f"{a}–{b} {y2}"))
+    return out
+
+
+def season_span(season: str, year: int) -> tuple[dt.date, dt.date]:
+    (m1, d1), (m2, d2) = TERM_SPAN.get(season, TERM_SPAN["summer"])
+    return dt.date(year, m1, d1), dt.date(year, m2, d2)
 
 
 def where(location: str) -> str:
@@ -400,7 +439,47 @@ class Matcher:
         for m in MONTH_START_RX.finditer(text):
             if int(m.group(2)) == year:  # "May 2026" is usually a grad date, so only the target year counts
                 found.add((MONTH_SEASON[m.group(1).lower()], year))
+        # "June - November 2026" is a work period: the term it starts in
+        for start, _end, _label in month_ranges(text):
+            found.add((RANGE_SEASON[start.month], start.year))
         return found
+
+    @staticmethod
+    def _term_spans(text: str, skip_grad: bool) -> tuple[list, list]:
+        """(month ranges, named terms) in one piece of text, each as (start, end, label)."""
+        ranges = month_ranges(text)
+        seasons = []
+        for m in SEASON_RX.finditer(text or ""):
+            if skip_grad and re.search(r"(?i)graduat|degree|expected", text[max(0, m.start() - 45):m.start()]):
+                continue
+            s1, _c1, y1, _c2, y2, s2 = m.groups()
+            s, y = (s1 or s2 or "").lower().replace("autumn", "fall"), 2000 + int(y1 or y2)
+            seasons.append((*season_span(s, y), f"{s.title()} {y}"))
+        return ranges, seasons
+
+    def term_window(self, job: dict, desc: str) -> dict | None:
+        """When the internship itself runs (not when it was posted): {"start", "end", "label",
+        "from", "conflict"?}. The title or the source's term field wins over the description; an
+        explicit month range in the description that doesn't overlap them is kept as a conflict,
+        so the page can say the dates are unclear instead of picking one."""
+        t_ranges, t_seasons = self._term_spans(job.get("title", ""), False)
+        hint = [(*season_span(s.lower(), int(y)), f"{s.title()} {y}") for s, y in
+                re.findall(r"(?i)(spring|summer|fall|winter)\s+(20\d\d)", job.get("season_hint") or "")]
+        d_ranges, d_seasons = self._term_spans(desc or "", True)
+        d_seasons = [x for x in d_seasons if x[0].year <= self.year + 1]
+        primary, where_ = (t_ranges or t_seasons, "title") if (t_ranges or t_seasons) else (hint, "source")
+        if not primary:
+            primary, where_ = (d_ranges, "description") if d_ranges else (d_seasons, "description")
+            d_ranges = []
+        if not primary:
+            return None
+        start, end = min(x[0] for x in primary), max(x[1] for x in primary)
+        labels = list(dict.fromkeys(x[2] for x in sorted(primary)))
+        out = {"start": start.isoformat(), "end": end.isoformat(), "label": ", ".join(labels[:3]), "from": where_}
+        apart = [x for x in d_ranges if x[1] < start or x[0] > end]
+        if apart and len(apart) == len(d_ranges):
+            out["conflict"] = f"The {where_} says {out['label']}; the description says {apart[0][2]}"
+        return out
 
     def season_of(self, job: dict, text: str, season: str | None = None, year: int | None = None) -> tuple[str, str]:
         """Returns (status, label). status: match | unstated | other"""
@@ -547,6 +626,19 @@ class Matcher:
         pref = s["preferred_met"] / n if n >= 2 else stand_in if not n else (s["preferred_met"] / n + stand_in) / 2
         return round(REQ_MAX * req), round(PREF_MAX * pref)
 
+    @staticmethod
+    def major_flags(quals: dict | None, flags: list[dict]) -> int:
+        """Flag a required major that isn't yours (kept apart from skill fit); returns the
+        eligibility points (of 25) it costs. A major you'd have to confirm costs a little;
+        one that names other majors only is already a missed requirement, so it's only flagged."""
+        rows = (quals or {}).get("required", [])
+        if any(r["status"] in ("check", "partial") and r["why"].startswith(CONFIRM_MAJOR) for r in rows):
+            flags.append({"kind": "warn", "label": CONFIRM_MAJOR, "id": "major"})
+            return 6
+        if any(r["status"] == "missing" and r["why"] == "Wants a different major" for r in rows):
+            flags.append({"kind": "warn", "label": "Other majors listed", "id": "major"})
+        return 0
+
     # ---------------------------------------------------------- main
 
     def analyze(self, job: dict) -> tuple[dict | None, str]:
@@ -639,7 +731,12 @@ class Matcher:
             hard = [r for r in quals.get("required", [])
                     if r["status"] == "missing" and not r["why"].startswith(already)]
             req_penalty = min(15, 5 * len(hard))
+        elig -= self.major_flags(quals, flags)
         req_pts, pref_pts = self.qual_points(quals, skills_pts)
+        # When the work itself happens, apart from when it was posted: a term that's over
+        # leaves the curated sections (All opportunities still lists it, marked)
+        term = self.term_window(job, desc)
+        ended = bool(term) and term["end"] < dt.date.today().isoformat()
 
         # ---- each section
         aero_co = self.is_aero_company(job.get("company", ""))
@@ -663,6 +760,9 @@ class Matcher:
             if istatus != "yes":
                 # Possible student programs stay out of the curated sections (All opportunities only)
                 reasons[name] = "unclear whether it's a student role"
+                continue
+            if ended:
+                reasons[name] = f"its term ({term['label']}) has ended"
                 continue
             if tr["aero_only"] and not self.company_ok(job):
                 reasons[name] = "not an aerospace company"
@@ -737,7 +837,8 @@ class Matcher:
         }
         # (A term that isn't stated shows in the term tag; it isn't counted as uncertain)
         uncertain = [u for u in (inote if istatus == "maybe" else "", rel_note,
-                                 "" if desc else "Full description not loaded") if u]
+                                 "" if desc else "Full description not loaded",
+                                 (term or {}).get("conflict", "")) if u]
 
         curated = [v for k, v in tracks.items() if k != "all"]
         best = max(curated or [tracks["all"]], key=lambda x: x["score"])
@@ -754,10 +855,64 @@ class Matcher:
             "flags": flags,
             "has_description": bool(desc),
             "terms": terms,
+            "term": term,
             "uncertain": uncertain,
             "misses": {k: v for k, v in reasons.items() if k not in tracks},
             "intern": istatus,
         }, ""
+
+
+    def recheck(self, job: dict, today: str | None = None) -> dict:
+        """Apply the current eligibility rules to a saved posting whose description isn't at
+        hand: one kept from an earlier scan while its source is down, or a built page being
+        re-rendered. Its stored eligibility lines (degree, class year...) are re-checked, its term is read
+        from the title when it has none, and each section's score is adjusted to match (the fit
+        and skill points stay as scored). Returns a new dict."""
+        j = dict(job)
+        today = today or dt.date.today().isoformat()
+        old_flags = j.get("flags") or []
+        old_cost = 6 if any(f.get("id") == "major" and f.get("label") == CONFIRM_MAJOR for f in old_flags) else 0
+        flags = [f for f in old_flags if f.get("id") != "major"]
+        q = j.get("quals") or None
+        if q and self.qc and (q.get("required") or q.get("preferred")):
+            # Eligibility lines only (degree, class year, GPA...): skill lines keep the context they were scored in
+            q = {sec: [{**r, **dict(zip(("status", "why"), self.qc._eligibility(r["text"]) or (r["status"], r["why"])))}
+                       for r in q.get(sec) or []] for sec in ("required", "preferred")}
+            q["summary"] = self.qc.summarize(q)
+            j["quals"] = q
+        new_cost = self.major_flags(q, flags)
+        j["flags"] = flags
+        hard = [r for r in (q or {}).get("required", []) if r["status"] == "missing"
+                and not r["why"].startswith(("Grad date", "Asks for a grad", "Wants senior", "Needs GPA"))]
+        if not j.get("term"):
+            j["term"] = self.term_window(j, "")
+            if j["term"] and not j.get("terms"):
+                j["terms"] = self.terms_of(j, j.get("title", ""))
+        term = j.get("term")
+        ended = bool(term) and term["end"] < today
+        tracks, misses = {}, dict(j.get("misses") or {})
+        for name, tr in (j.get("tracks") or {}).items():
+            if ended and name != "all":
+                misses[name] = f"its term ({term['label']}) has ended"
+                continue
+            tr = {**tr, "parts": dict(tr.get("parts") or {})}
+            p = tr["parts"]
+            if q and q.get("summary") and "preferred" in p:
+                p["required"], p["preferred"] = self.qual_points(q, p.get("skills", 12))
+                p["requirements"] = -min(15, 5 * len(hard)) if q.get("required") else p.get("requirements", 0)
+            if "eligibility" in p and new_cost != old_cost:
+                p["eligibility"] = max(0, min(ELIG_MAX, p["eligibility"] - round((new_cost - old_cost) * ELIG_MAX / 25)))
+            if "preferred" in p:
+                tr["score"] = int(max(0, min(100, p["fit"] + p["required"] + p["preferred"] + p["eligibility"])
+                                      + p.get("requirements", 0)))
+                tr["tier"] = tier_of(tr["score"])
+            tracks[name] = tr
+        j["tracks"], j["misses"] = tracks, misses
+        curated = [v for k, v in tracks.items() if k != "all"]
+        if tracks:
+            best = max(curated or [tracks.get("all") or next(iter(tracks.values()))], key=lambda x: x["score"])
+            j["score"], j["tier"] = best["score"], best["tier"]
+        return j
 
 
 def tier_of(score: int) -> str:

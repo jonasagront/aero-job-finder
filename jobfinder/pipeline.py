@@ -49,6 +49,57 @@ def same_str(j: dict) -> str:
     return "|".join(same_job(j))
 
 
+# ---------------------------------------------------------------- requisitions
+
+# A Workday posting link: tenant, site, then the requisition at the end of the slug
+# ("..._R5059697-2"). The same requisition can be posted to several of a company's sites,
+# each copy with its own "-1", "-2" suffix.
+WD_REQ_RX = re.compile(r"(?i)^https?://([a-z0-9-]+)\.wd\d+\.myworkdayjobs\.com/(?:[a-z]{2}-[a-z]{2}/)?([^/]+)/job/"
+                       r"[^?#]*_([a-z]{0,4}-?\d{4,}(?:-\d{1,2})?)/?(?:[?#].*)?$")
+# Sites that aren't the public application page (a copy there is the one to drop)
+INTERNAL_SITE_RX = re.compile(r"(?i)confidential|internal|executive|employee|inside|private|referral")
+
+
+def requisition(url: str) -> dict | None:
+    """{"tenant", "site", "req", "base"} for a Workday link, else None (identity unknown)."""
+    m = WD_REQ_RX.match(url or "")
+    if not m:
+        return None
+    req = m.group(3).upper()
+    # "R5059697-2" -> "R5059697"; "JR-12345" stays as it is (its digits are the number itself)
+    base = re.sub(r"-\d{1,2}$", "", req) if re.search(r"\d.*-\d{1,2}$", req) else req
+    return {"tenant": m.group(1).lower(), "site": m.group(2), "req": req, "base": base}
+
+
+def merge_requisitions(jobs: list[dict]) -> tuple[list[dict], dict[str, str]]:
+    """Merge copies of one opening: the same employer requisition (same Workday tenant and
+    number), title and location, posted under different links. The copy on the public
+    application site is kept; the other's key goes in its "aka" (so saved and applied marks
+    carry over) and its link in "alt_urls". Anything less certain, like two requisition
+    numbers with the same title and place, stays separate. Returns (jobs, dropped key -> kept key)."""
+    groups: dict[tuple, list[dict]] = {}
+    for j in jobs:
+        r = requisition(j.get("url", ""))
+        if r:
+            ident = (r["tenant"], r["base"], _norm(j.get("title")), _norm(j.get("location")))
+            groups.setdefault(ident, []).append(j)
+    dropped: dict[str, str] = {}
+    for copies in groups.values():
+        if len(copies) < 2:
+            continue
+        rank = lambda j: (bool(INTERNAL_SITE_RX.search(requisition(j["url"])["site"] + " " + (j.get("company") or ""))),  # noqa: E731
+                          "(" in (j.get("company") or ""), bool(j.get("stale")), requisition(j["url"])["req"])
+        keep, *rest = sorted(copies, key=rank)
+        for o in rest:
+            dropped[o["key"]] = keep["key"]
+            keep["aka"] = list(dict.fromkeys((keep.get("aka") or []) + [o["key"]] + (o.get("aka") or [])))
+            keep["alt_urls"] = list(dict.fromkeys((keep.get("alt_urls") or []) + [o["url"]]))
+            for k in ("first_seen", "posted"):
+                if o.get(k) and (not keep.get(k) or o[k] < keep[k]):
+                    keep[k] = o[k]
+    return [j for j in jobs if j["key"] not in dropped], dropped
+
+
 # ---------------------------------------------------------------- seen store
 
 def load_seen(path: Path) -> dict:
@@ -183,12 +234,13 @@ def merge(scored: list[dict], old: dict[str, dict], states: dict[str, str], seen
         # The exact scan that first found it, for New internships and the unread queue
         j["found_at"] = prev.get("found_at") or (rec or {}).get("a") or (None if (prev or rec) else stamp)
         if rec and rec["k"] != j["key"]:
-            j["aka"] = [rec["k"]]  # same posting under its old link: the page carries its read/applied state over
+            # same posting under its old link: the page carries its read/applied state over
+            j["aka"] = list(dict.fromkeys([rec["k"]] + (j.get("aka") or [])))
         j["last_seen"] = today
         j["checked"] = stamp
         j.pop("stale", None)
         final.append(j)
-    current = {j["key"] for j in final}
+    current = {j["key"] for j in final} | {a for j in final for a in j.get("aka") or []}
     for k, j in old.items():
         if k in current:
             continue
