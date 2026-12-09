@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 31,
+    "fails": 32,
     "error": "HTTP 404",
     "next_try": "2026-12-23",
     "last_ok": "2026-11-25",
@@ -537,7 +537,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 8,
+    "fails": 9,
     "error": "HTTP 404",
     "next_try": "2026-12-23",
     "last_ok": "2026-12-06",
@@ -814,20 +814,19 @@
     ]
    },
    {
-    "host": "careers.viasat.com",
-    "count": 3,
-    "companies": [
-     "Inmarsat Plc",
-     "RigNet",
-     "Viasat"
-    ]
-   },
-   {
     "host": "ca.linkedin.com",
     "count": 2,
     "companies": [
      "DataRobot",
      "MDA"
+    ]
+   },
+   {
+    "host": "careers.viasat.com",
+    "count": 2,
+    "companies": [
+     "RigNet",
+     "Viasat"
     ]
    },
    {
