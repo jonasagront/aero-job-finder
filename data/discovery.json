@@ -510,12 +510,12 @@
   }
  },
  "report": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "added": [],
   "states": {
    "active": 546,
    "candidate": 8,
-   "covered": 7,
+   "covered": 6,
    "repair": 5,
    "moved": 1
   },
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 32,
+    "fails": 33,
     "error": "HTTP 404",
-    "next_try": "2026-12-23",
+    "next_try": "2026-12-24",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -537,9 +537,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 9,
+    "fails": 10,
     "error": "HTTP 404",
-    "next_try": "2026-12-23",
+    "next_try": "2026-12-24",
     "last_ok": "2026-12-06",
     "since": "2026-12-06",
     "moved_to": ""
@@ -573,9 +573,9 @@
     "kind": "greenhouse",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern (Summer 2027))",
     "link": "https://job-boards.greenhouse.io/amca",
-    "fails": 3,
+    "fails": 4,
     "error": "HTTP 404",
-    "next_try": "2026-12-10",
+    "next_try": "2026-12-12",
     "last_ok": "2026-12-07",
     "since": "2026-12-08",
     "moved_to": ""
@@ -662,20 +662,8 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "since": "",
-    "moved_to": ""
-   },
-   {
-    "name": "Symbotic (Symbotic)",
-    "kind": "workday",
-    "via": "list link",
-    "link": "https://symbotic.wd1.myworkdayjobs.com/Symbotic",
-    "fails": 4,
-    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
-    "next_try": "2026-11-22",
-    "last_ok": "",
-    "since": "2026-11-20",
     "moved_to": ""
    }
   ],
@@ -814,14 +802,6 @@
     ]
    },
    {
-    "host": "ca.linkedin.com",
-    "count": 2,
-    "companies": [
-     "DataRobot",
-     "MDA"
-    ]
-   },
-   {
     "host": "careers.viasat.com",
     "count": 2,
     "companies": [
@@ -835,6 +815,14 @@
     "companies": [
      "Redwire",
      "Redwire Space"
+    ]
+   },
+   {
+    "host": "ca.linkedin.com",
+    "count": 2,
+    "companies": [
+     "DataRobot",
+     "MDA"
     ]
    },
    {
