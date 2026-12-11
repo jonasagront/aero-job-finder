@@ -516,7 +516,7 @@
    "active": 546,
    "candidate": 8,
    "covered": 6,
-   "repair": 5,
+   "repair": 6,
    "moved": 1
   },
   "repair": [
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 34,
+    "fails": 35,
     "error": "HTTP 404",
     "next_try": "2026-12-25",
     "last_ok": "2026-11-25",
@@ -537,7 +537,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 11,
+    "fails": 12,
     "error": "HTTP 404",
     "next_try": "2026-12-25",
     "last_ok": "2026-12-06",
@@ -578,6 +578,18 @@
     "next_try": "2026-12-12",
     "last_ok": "2026-12-07",
     "since": "2026-12-08",
+    "moved_to": ""
+   },
+   {
+    "name": "Rolls-Royce Motorcars",
+    "kind": "successfactors",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Intern Technical Service Electrical or Mechanical & Digitali)",
+    "link": "https://jobs.bmwgroup.com/search/?q=intern",
+    "fails": 1,
+    "error": "HTTP 500",
+    "next_try": "2026-12-11",
+    "last_ok": "2026-12-11",
+    "since": "2026-12-11",
     "moved_to": ""
    }
   ],

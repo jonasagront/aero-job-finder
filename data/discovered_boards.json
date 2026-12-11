@@ -185,7 +185,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Engineer Intern - Test & Validation (Fall 2026))",
   "engineering": true,
-  "last_seen": "2026-09-16",
+  "last_seen": "2026-12-10",
   "label": "Contoro",
   "tried": "2026-11-20",
   "last_ok": "2026-12-11",
@@ -979,6 +979,21 @@
   "last_seen": "2026-12-11",
   "last_ok": "2026-12-11"
  },
+ "bamboohr:spaceworksgo": {
+  "kind": "bamboohr",
+  "board": "spaceworksgo",
+  "name": "Space Works",
+  "first_seen": "2026-12-11",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Aerospace Engineering Intern - Summer 2027)",
+  "engineering": true,
+  "last_seen": "2026-12-10",
+  "label": "Space Works",
+  "tried": "2026-12-11",
+  "last_ok": "2026-12-11",
+  "validated": "2026-12-11"
+ },
  "bamboohr:specteraerospace": {
   "kind": "bamboohr",
   "board": "specteraerospace",
@@ -1299,7 +1314,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 34,
+  "fails": 35,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1592,7 +1607,7 @@
   "board": "jetzero",
   "name": "JetZero",
   "first_seen": "2026-11-05",
-  "fails": 11,
+  "fails": 12,
   "last_seen": "2026-10-05",
   "state": "repair",
   "last_ok": "2026-12-06",
@@ -1967,7 +1982,7 @@
   "state": "active",
   "via": "2 mechanical/aerospace internships on the lists (e.g. Process & Mechanical Engineer Co-op/Intern)",
   "engineering": true,
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-10",
   "last_ok": "2026-12-11",
   "validated": "2026-11-20"
  },
@@ -3409,7 +3424,7 @@
   "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Intern – Engineering - Product Development)",
   "engineering": true,
-  "last_seen": "2025-12-12",
+  "last_seen": "2026-12-11",
   "label": "Hologic",
   "tried": "2026-11-22",
   "last_ok": "2026-12-11",
@@ -3521,7 +3536,7 @@
   "name": "SAIC",
   "first_seen": "2026-11-11",
   "fails": 0,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "state": "active",
   "last_ok": "2026-12-11"
  },
@@ -3979,7 +3994,7 @@
   "state": "active",
   "via": "13 mechanical/aerospace internships on the lists (e.g. Vehicle Test Engineering Intern)",
   "engineering": true,
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-10"
  },
  "smartrecruiters:continental": {
   "kind": "smartrecruiters",
@@ -4259,15 +4274,18 @@
   "host": "jobs.bmwgroup.com",
   "name": "Rolls-Royce Motorcars",
   "first_seen": "2026-11-20",
-  "fails": 0,
-  "state": "active",
+  "fails": 1,
+  "state": "repair",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Intern Technical Service Electrical or Mechanical & Digitali)",
   "engineering": true,
   "last_seen": "2026-03-27",
   "label": "Rolls-Royce Motorcars",
   "tried": "2026-11-23",
   "last_ok": "2026-12-11",
-  "validated": "2026-11-23"
+  "validated": "2026-11-23",
+  "error": "HTTP 500",
+  "fail_since": "2026-12-11",
+  "next_try": "2026-12-11"
  },
  "successfactors:jobs.l3harris.com": {
   "kind": "successfactors",
@@ -5119,7 +5137,7 @@
   "name": "The Boeing Company",
   "first_seen": "2026-10-27",
   "fails": 0,
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-11",
   "state": "active",
   "last_ok": "2026-12-01"
  },
@@ -6347,7 +6365,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-10",
   "state": "active",
   "label": "Micron Technology",
   "last_ok": "2026-12-01"
@@ -6876,7 +6894,7 @@
   "name": "Torch Technologies",
   "first_seen": "2026-11-03",
   "fails": 0,
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-11",
   "state": "active",
   "last_ok": "2026-12-01"
  },
