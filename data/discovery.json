@@ -510,7 +510,7 @@
   }
  },
  "report": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "added": [],
   "states": {
    "active": 546,
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 33,
+    "fails": 34,
     "error": "HTTP 404",
-    "next_try": "2026-12-24",
+    "next_try": "2026-12-25",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -537,9 +537,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 10,
+    "fails": 11,
     "error": "HTTP 404",
-    "next_try": "2026-12-24",
+    "next_try": "2026-12-25",
     "last_ok": "2026-12-06",
     "since": "2026-12-06",
     "moved_to": ""
@@ -662,7 +662,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-11",
     "since": "",
     "moved_to": ""
    }
@@ -802,6 +802,14 @@
     ]
    },
    {
+    "host": "ca.linkedin.com",
+    "count": 2,
+    "companies": [
+     "DataRobot",
+     "MDA"
+    ]
+   },
+   {
     "host": "careers.viasat.com",
     "count": 2,
     "companies": [
@@ -815,14 +823,6 @@
     "companies": [
      "Redwire",
      "Redwire Space"
-    ]
-   },
-   {
-    "host": "ca.linkedin.com",
-    "count": 2,
-    "companies": [
-     "DataRobot",
-     "MDA"
     ]
    },
    {
@@ -847,6 +847,14 @@
     "companies": [
      "Ilmor",
      "York Space Systems"
+    ]
+   },
+   {
+    "host": "apply.careers.microsoft.com",
+    "count": 2,
+    "companies": [
+     "Microsoft",
+     "Swiftkey"
     ]
    },
    {
@@ -906,13 +914,6 @@
     "count": 1,
     "companies": [
      "Tesla"
-    ]
-   },
-   {
-    "host": "zipline.com",
-    "count": 1,
-    "companies": [
-     "Zipline"
     ]
    },
    {
