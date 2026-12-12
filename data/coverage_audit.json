@@ -35,7 +35,7 @@
   "Bio-Techne": "2026-11-23",
   "AirCapture": "2026-11-24",
   "Airbus": "2026-11-24",
-  "Caterpillar Inc.": "2026-12-10",
+  "Caterpillar Inc.": "2026-12-12",
   "Albedo": "2026-11-24",
   "Allegion": "2026-11-24",
   "Johnson Controls": "2026-11-24",
@@ -116,7 +116,9 @@
   "Brunswick": "2026-12-11",
   "Built Robotics": "2026-12-11",
   "Busek": "2026-12-11",
-  "CACI": "2026-12-11"
+  "CACI": "2026-12-11",
+  "Adobe": "2026-12-12",
+  "CNH": "2026-12-12"
  },
  "runs": [
   {
@@ -1760,6 +1762,36 @@
      "misses": [],
      "read": "full list, no title filter",
      "openings": 78
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "boards": [
+    {
+     "source": "Adobe",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "CNH",
+     "kind": "successfactors",
+     "in_scope": 1,
+     "found": 1,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 95
+    },
+    {
+     "source": "Caterpillar Inc.",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
     }
    ]
   }

@@ -510,13 +510,13 @@
   }
  },
  "report": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "added": [],
   "states": {
-   "active": 546,
-   "candidate": 8,
+   "active": 547,
+   "candidate": 9,
    "covered": 6,
-   "repair": 6,
+   "repair": 5,
    "moved": 1
   },
   "repair": [
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 35,
+    "fails": 36,
     "error": "HTTP 404",
-    "next_try": "2026-12-25",
+    "next_try": "2026-12-26",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -537,9 +537,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 12,
+    "fails": 13,
     "error": "HTTP 404",
-    "next_try": "2026-12-25",
+    "next_try": "2026-12-26",
     "last_ok": "2026-12-06",
     "since": "2026-12-06",
     "moved_to": ""
@@ -573,23 +573,11 @@
     "kind": "greenhouse",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern (Summer 2027))",
     "link": "https://job-boards.greenhouse.io/amca",
-    "fails": 4,
+    "fails": 5,
     "error": "HTTP 404",
-    "next_try": "2026-12-12",
+    "next_try": "2026-12-16",
     "last_ok": "2026-12-07",
     "since": "2026-12-08",
-    "moved_to": ""
-   },
-   {
-    "name": "Rolls-Royce Motorcars",
-    "kind": "successfactors",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Intern Technical Service Electrical or Mechanical & Digitali)",
-    "link": "https://jobs.bmwgroup.com/search/?q=intern",
-    "fails": 1,
-    "error": "HTTP 500",
-    "next_try": "2026-12-11",
-    "last_ok": "2026-12-11",
-    "since": "2026-12-11",
     "moved_to": ""
    }
   ],
@@ -674,7 +662,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-12",
     "since": "",
     "moved_to": ""
    }
@@ -685,9 +673,9 @@
     "kind": "ashby",
     "via": "2 mechanical/aerospace internships on the lists (e.g. Packaging Engineering Intern)",
     "link": "https://jobs.ashbyhq.com/atomicsemi",
-    "fails": 6,
+    "fails": 7,
     "error": "HTTP 404",
-    "next_try": "2026-12-12",
+    "next_try": "2026-12-26",
     "last_ok": "",
     "since": "2026-11-20",
     "moved_to": ""
@@ -697,9 +685,9 @@
     "kind": "greenhouse",
     "via": "2 mechanical/aerospace internships on the lists (e.g. Intern – Instrument Hardware Engineering)",
     "link": "https://job-boards.greenhouse.io/10xgenomics",
-    "fails": 6,
+    "fails": 7,
     "error": "HTTP 404",
-    "next_try": "2026-12-12",
+    "next_try": "2026-12-26",
     "last_ok": "",
     "since": "2026-11-20",
     "moved_to": ""
@@ -721,9 +709,9 @@
     "kind": "lever",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Intern – Hardware Engineer - Hardware Engineering)",
     "link": "https://jobs.lever.co/anysignal",
-    "fails": 6,
+    "fails": 7,
     "error": "HTTP 404",
-    "next_try": "2026-12-12",
+    "next_try": "2026-12-26",
     "last_ok": "",
     "since": "2026-11-22",
     "moved_to": ""
@@ -774,6 +762,18 @@
     "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-25",
+    "moved_to": ""
+   },
+   {
+    "name": "Adobe",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Design Engineer Intern)",
+    "link": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
     "moved_to": ""
    }
   ],
