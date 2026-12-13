@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**226 Summer 2027 aerospace matches** (1 in Motorsports, 12 Fall 2027 co-ops near home, 709 in All engineering, 42 leads without a direct link) as of Dec 13, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**232 Summer 2027 aerospace matches** (1 in Motorsports, 12 Fall 2027 co-ops near home, 719 in All engineering, 82 leads without a direct link) as of Dec 13, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -104,6 +104,7 @@ history fills more of that in.
 | 82 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Systems & Analysis (Group 10-09) | 3 of 3 | – | Lexington, MA, US | 2026-12-10 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&-Analysis-%28Group-10-09%29-MA-02420/1439633800/) |
 | 80 | Lockheed Martin | Mechanical Engineer Intern | 3.5 of 6 | 4 of 4 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477812765) |
 | 79 | The Aerospace Corporation | 2027 Thermostructures Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
+| 79 | Safran Defense & Space | Mechanical Engineering Internship | – | 3 of 3 | Bedford, NH, US, 03110 | 2026-12-13 | [Apply](https://careers.safran-dsi.com/job/Bedford-Mechanical-Engineering-Internship-NH-03110/1431029700/) |
 | 79 | Los Alamos National Laboratory | Mechanical Engineering Post-Bachelor Intern | 3 of 5 | 3 of 3 | Los Alamos, NM | 2026-12-01 | [Apply](https://lanl.jobs/search/jobdetails/mechanical-engineering-post-bachelor-intern/3535e9e4-c560-44f8-bd8b-a90df3dd2d20) |
 | 79 | General Dynamics OTS | Intern, Technical Support (Engineering Intern) | – | 1 of 1 | US-AL-Huntsville | 2026-12-07 | [Apply](https://careers-gd-ots.icims.com/jobs/38163/intern%2c-technical-support-%28engineering-intern%29/job) |
 | 78 | Lockheed Martin | Aerospace/Mechanical Engineer (Ground Test)- Intern | 1 of 2 | 2 of 2 | Stratford, CT | 2026-12-07 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477644857) |
@@ -117,7 +118,6 @@ history fills more of that in.
 | 75 | Space Dynamics Laboratory | Student: Chemical Analysis Lab Engineering Assistant | 2 of 2 | 3 of 4 | North Logan, UT | 2026-12-04 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/mOFpM9hYxY/Student-Chemical-Analysis-Lab-Engineering-Assistant) |
 | 75 | SpaceX | Summer 2027 Internship/Co-op | 2 of 3 | 3 of 3 | Flexible - Any SpaceX Site | 2026-12-10 | [Apply](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) |
 | 74 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 4 of 4 | US-FL-MELBOURNE-308 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886463) |
-| 74 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 4 of 4 | US-FL-MELBOURNE-311 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-311--1100-W-Hibiscus-Blvd--BLDG-311/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886455) |
 <!-- JOBS:END -->
 
 ## Expected soon

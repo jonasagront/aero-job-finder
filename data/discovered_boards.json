@@ -26,11 +26,14 @@
   "host": "roushyates.isolvedhire.com",
   "name": "Roush Yates Engines",
   "first_seen": "2026-11-20",
-  "fails": 0,
-  "state": "active",
+  "fails": 1,
+  "state": "repair",
   "via": "list link (2026-11-12)",
   "last_seen": "2026-11-12",
-  "last_ok": "2026-12-13"
+  "last_ok": "2026-12-13",
+  "error": "HTTP 503",
+  "fail_since": "2026-12-13",
+  "next_try": "2026-12-13"
  },
  "applicantpro:xbowsystems.applicantpro.com": {
   "kind": "applicantpro",
@@ -874,6 +877,21 @@
   "last_ok": "2026-12-13",
   "validated": "2026-11-20"
  },
+ "ashby:vital-lyfe": {
+  "kind": "ashby",
+  "board": "vital-lyfe",
+  "name": "Vital Lyfe",
+  "first_seen": "2026-12-13",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Internship - Summer 2027)",
+  "engineering": true,
+  "last_seen": "2026-12-12",
+  "label": "Vital Lyfe",
+  "tried": "2026-12-13",
+  "last_ok": "2026-12-13",
+  "validated": "2026-12-13"
+ },
  "ashby:windborne-systems": {
   "kind": "ashby",
   "board": "windborne-systems",
@@ -1314,7 +1332,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 37,
+  "fails": 38,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1607,7 +1625,7 @@
   "board": "jetzero",
   "name": "JetZero",
   "first_seen": "2026-11-05",
-  "fails": 14,
+  "fails": 15,
   "last_seen": "2026-10-05",
   "state": "repair",
   "last_ok": "2026-12-06",
@@ -3789,15 +3807,12 @@
   "site": "careers",
   "name": "Dell Technologies",
   "first_seen": "2026-11-05",
-  "fails": 1,
+  "fails": 0,
   "engineering": true,
   "last_seen": "2026-11-03",
-  "state": "repair",
+  "state": "active",
   "label": "Dell Technologies",
-  "last_ok": "2026-12-12",
-  "error": "HTTP 503",
-  "fail_since": "2026-12-13",
-  "next_try": "2026-12-13"
+  "last_ok": "2026-12-13"
  },
  "oracle:ibqbjb.fa.ocs.oraclecloud.com/cx_1": {
   "kind": "oracle",
@@ -6490,7 +6505,7 @@
   "fails": 0,
   "last_seen": "2026-12-13",
   "state": "active",
-  "last_ok": "2026-12-12"
+  "last_ok": "2026-12-13"
  },
  "workday:nidec.wd1.myworkdayjobs.com/nidec": {
   "kind": "workday",

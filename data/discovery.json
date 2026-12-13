@@ -513,10 +513,10 @@
   "date": "2026-12-13",
   "added": [],
   "states": {
-   "active": 546,
+   "active": 547,
+   "repair": 6,
    "candidate": 9,
    "covered": 6,
-   "repair": 6,
    "moved": 1
   },
   "repair": [
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 37,
+    "fails": 38,
     "error": "HTTP 404",
     "next_try": "2026-12-27",
     "last_ok": "2026-11-25",
@@ -537,7 +537,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 14,
+    "fails": 15,
     "error": "HTTP 404",
     "next_try": "2026-12-27",
     "last_ok": "2026-12-06",
@@ -581,14 +581,14 @@
     "moved_to": ""
    },
    {
-    "name": "Dell Technologies",
-    "kind": "oracle",
-    "via": "list link",
-    "link": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/requisitions?keyword=intern",
+    "name": "Roush Yates Engines",
+    "kind": "applicantpro",
+    "via": "list link (2026-11-12)",
+    "link": "https://roushyates.isolvedhire.com/jobs/",
     "fails": 1,
     "error": "HTTP 503",
     "next_try": "2026-12-13",
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-13",
     "since": "2026-12-13",
     "moved_to": ""
    }
@@ -826,22 +826,6 @@
     ]
    },
    {
-    "host": "apply.careers.microsoft.com",
-    "count": 2,
-    "companies": [
-     "Microsoft",
-     "Swiftkey"
-    ]
-   },
-   {
-    "host": "careers.hpe.com",
-    "count": 2,
-    "companies": [
-     "Hpe Simplivity",
-     "Nimble Storage"
-    ]
-   },
-   {
     "host": "careers.viasat.com",
     "count": 2,
     "companies": [
@@ -879,6 +863,22 @@
     "companies": [
      "Ilmor",
      "York Space Systems"
+    ]
+   },
+   {
+    "host": "apply.careers.microsoft.com",
+    "count": 2,
+    "companies": [
+     "Microsoft",
+     "Swiftkey"
+    ]
+   },
+   {
+    "host": "careers.hpe.com",
+    "count": 2,
+    "companies": [
+     "Hpe Simplivity",
+     "Nimble Storage"
     ]
    },
    {
