@@ -7,6 +7,7 @@ Preview a template change without running a scan:
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 import re
 import sys
@@ -30,6 +31,26 @@ TEMPLATE = r"""<!doctype html>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23121212'/%3E%3Cpath d='M8 24 16 7l8 17-8-4z' fill='%23FF5A1F'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#121212">
 <script>try{var t=localStorage.getItem('ajf-theme');document.documentElement.setAttribute('data-theme',t==='dark'||t==='auto'?t:'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+<script id="manifest" type="application/json">__MANIFEST__</script>
+<script>
+/* The listings are not in this file: data/core-<hash>.json is fetched right away (before the page script is parsed),
+   data/rest-<hash>.json and data/pred-<hash>.json only when a view needs them. If a cached copy of this page points at
+   files a newer build deleted, data/manifest.json says where they went. */
+(function(){
+  var A = window.AJF = {files: JSON.parse(document.getElementById('manifest').textContent), p: {}};
+  var json = function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
+  A.get = function(n){
+    if(A.p[n]) return A.p[n];
+    var pr = fetch(A.files[n]).then(json).catch(function(){
+      return fetch('data/manifest.json', {cache: 'no-store'}).then(json).then(function(m){ A.files = m; return fetch(m[n]); }).then(json);
+    });
+    A.p[n] = pr;
+    pr.catch(function(){ delete A.p[n]; });
+    return pr;
+  };
+  A.get('core').catch(function(){});
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -95,6 +116,7 @@ svg{flex:none}
 .nav a:hover{color:var(--hdr-ink);background:var(--hdr-hover)}
 .nav a[aria-current=page]{color:var(--hdr-ink);border-bottom-color:var(--accent)}
 .nav .n{font:500 12px var(--mono);color:var(--hdr-muted)}
+.nav .n.due{color:#F0B44C;font-weight:600}
 .nsep{flex:none;width:1px;margin:17px 8px;background:var(--hdr-line)}
 .hend{margin-left:auto;display:flex;align-items:center;gap:4px}
 .stat{display:inline-flex;align-items:center;gap:12px;height:34px;padding:0 10px;border:1px solid transparent;border-radius:var(--r);background:none;color:var(--hdr-muted);font:12.5px var(--mono);white-space:nowrap}
@@ -442,6 +464,41 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
   .hist li{grid-template-columns:1fr}
   .toast{bottom:12px}
 }
+/* Today, More, the application tracker and sync */
+.tsec{padding:18px 0 8px}
+.tsec .th{display:flex;align-items:baseline;gap:12px;padding-bottom:6px;border-bottom:1px solid var(--line2)}
+.tsec .th h2{margin:0;font-size:19px;font-weight:700;letter-spacing:-.01em}
+.tsec .th h2 .n{margin-left:8px;font:500 12.5px var(--mono);color:var(--muted)}
+.tsec .th .linkbtn{margin-left:auto;font-size:14px;white-space:nowrap}
+.tsec .tsub{margin:8px 0 0}
+.tnone{margin:12px 0 4px;color:var(--muted)}
+#todayBody>.callout{margin:10px 0 0}
+#todayBody .list>li{border-bottom:1px solid var(--line)}
+.tdl,.fu{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);cursor:default}
+.fu{grid-template-columns:minmax(0,1fr) auto}
+.tdl .num{font-size:14px}
+.tdl small{display:inline;margin-left:4px}
+.fu .acts{display:flex;flex-wrap:wrap;gap:6px}
+.fu .linkbtn{padding:0;text-align:left}
+.msec{padding-top:6px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;padding:10px 0 4px}
+.mc{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:12px 14px;border:1px solid var(--line2);border-radius:var(--r);background:var(--surface);color:var(--ink);text-decoration:none;text-align:left}
+.mc:hover{border-color:var(--ink)}
+.mc b{font-size:16px;font-weight:700}
+.mc b .n{margin-left:8px;font:500 12px var(--mono);color:var(--muted)}
+.mc span{color:var(--muted);font-size:14px}
+.backmore{margin-left:auto}
+#loadBox{padding-top:6px}
+.job.hastrk{grid-template-areas:"dot t acts" ". meta acts" ". why acts" ". trk acts"}
+.job .trk{grid-area:trk;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:4px;font-size:14px;color:var(--ink2);cursor:default}
+.txt{height:34px;min-width:0;flex:1 1 240px;max-width:520px;padding:0 10px;border:1px solid var(--line2);border-radius:var(--r);background:var(--surface);color:var(--ink)}
+.tab .due{margin-left:2px;color:var(--warn);font-size:12.5px;font-weight:600}
+.sform{display:grid;gap:12px;margin-top:14px}
+.sform .txt{max-width:none;flex:none;width:100%}
+.steps{padding-left:20px;margin:10px 0}
+.steps li{margin:4px 0}
+.sf2{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+@media (max-width:760px){.job.hastrk{grid-template-areas:"dot t" ". meta" ". why" ". trk" ". acts"}.tdl{grid-template-columns:auto minmax(0,1fr)}.tdl .btn{grid-column:1/-1;justify-self:start}.fu{grid-template-columns:1fr}.mgrid{grid-template-columns:1fr}.tsec .th{flex-wrap:wrap}}
 @media (pointer:coarse){.btn,.sel,.search input,.seg button{min-height:40px}.preset{height:36px}.chip{height:34px}.chip button{width:32px;height:32px}}
 </style>
 </head>
@@ -449,13 +506,13 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
 <a class="skip" href="#results">Skip to results</a>
 <header class="hdr">
   <div class="wrap hbar">
-    <a class="brand" href="#for-you" id="brand"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27 16 4l11 23-11-5.5z" fill="var(--accent)"/></svg><span>Aero Job Finder</span></a>
+    <a class="brand" href="#today" id="brand"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27 16 4l11 23-11-5.5z" fill="var(--accent)"/></svg><span>Aero Job Finder</span></a>
     <nav class="nav" aria-label="Main" id="nav">
-      <a href="#for-you" data-sec="browse" id="navBrowse">Browse</a>
-      <a href="#saved" data-sec="saved">Saved<span class="n" id="nSaved"></span></a>
-      <a href="#applied" data-sec="applied">Applied<span class="n" id="nApplied"></span></a>
-      <span class="nsep" aria-hidden="true"></span>
-      <a href="#programs" data-sec="outlook" id="navOut" title="Programs, predicted roles, unverified leads and recruiting windows: not confirmed job postings">Outlook</a>
+      <a href="#today" data-nav="today">Today</a>
+      <a href="#for-you" data-nav="foryou">For You</a>
+      <a href="#fall-co-ops" data-nav="fall" id="navFall">Fall co-ops</a>
+      <a href="#my-list" data-nav="mine" id="navMine">My list<span class="n" id="nMine"></span></a>
+      <a href="#more" data-nav="more" title="Summer, motorsports, all listings, programs, predicted roles, leads, data status and sync">More</a>
     </nav>
     <div class="hend">
       <button class="stat" type="button" id="statBtn" aria-haspopup="dialog"></button>
@@ -466,8 +523,19 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
 <noscript><div class="wrap"><p class="empty">This page needs JavaScript to list and filter internships.</p></div></noscript>
 
 <main id="main">
-<section id="browseView" class="wrap" aria-labelledby="browseH">
-  <div class="phead"><h1 id="browseH">Internships</h1><p id="browseSub"></p></div>
+<div class="wrap" id="loadBox" role="status" hidden></div>
+<section id="todayView" class="wrap" aria-labelledby="todayH" hidden>
+  <div class="phead"><h1 id="todayH" tabindex="-1">Today</h1><p id="todaySub"></p></div>
+  <div id="todayBody" data-ctx="today"><p class="loading">Loading internships…</p></div>
+</section>
+
+<section id="moreView" class="wrap" aria-labelledby="moreH" hidden>
+  <div class="phead"><h1 id="moreH" tabindex="-1">More</h1><p>Every other view, and the tools.</p></div>
+  <div id="moreBody"></div>
+</section>
+
+<section id="browseView" class="wrap" aria-labelledby="browseH" hidden>
+  <div class="phead"><h1 id="browseH">Internships</h1><p id="browseSub"></p><a class="linkbtn backmore" href="#more" id="backMore" hidden>All of More</a></div>
   <div class="tabs" role="tablist" aria-label="Views" id="viewTabs"></div>
   <div role="tabpanel" id="viewPanel" aria-labelledby="tab-foryou">
     <div class="toolbar sticky" id="toolbar">
@@ -484,9 +552,10 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
 </section>
 
 <section id="mineView" class="wrap" aria-labelledby="mineH" hidden>
-  <div class="phead"><h1 id="mineH">Saved</h1><p id="mineSub"></p>
-    <div class="tools"><span class="small muted">Stored in this browser only.</span><button class="btn sm" type="button" data-m="export">Export</button><button class="btn sm" type="button" data-m="import">Import</button></div>
+  <div class="phead"><h1 id="mineH">My list</h1><p id="mineSub"></p>
+    <div class="tools"><span class="small muted" id="mineStore">Stored in this browser.</span><button class="btn sm" type="button" data-m="sync">Sync</button><button class="btn sm" type="button" data-m="export">Export</button><button class="btn sm" type="button" data-m="import">Import</button></div>
   </div>
+  <div class="tabs" role="tablist" aria-label="My list" id="mineTabs"></div>
   <ul class="list" id="mineList" data-ctx="mine" aria-labelledby="mineH"></ul>
   <div id="mineGone"></div>
 </section>
@@ -573,13 +642,17 @@ dialog::backdrop{background:rgba(10,10,10,.5)}
   <div class="sb" id="insBody"></div>
 </dialog>
 
+<dialog class="sheet narrow" id="syncDlg" aria-labelledby="syncH">
+  <div class="sh"><h2 id="syncH" tabindex="-1">Sync across devices</h2><button class="iconbtn" type="button" data-close aria-label="Close sync"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></button></div>
+  <div class="sb" id="syncBody"></div>
+</dialog>
+
 <div class="menu" id="setMenu" role="menu" aria-label="Settings" hidden></div>
 <div class="menu" id="rowMenu" role="menu" hidden></div>
 <div class="toast" id="toast" hidden></div>
 <div class="sr" id="live" role="status" aria-live="polite"></div>
 <input type="file" id="importFile" accept="application/json,.json" hidden>
 
-<script id="data" type="application/json">__DATA__</script>
 <script>
 (function(){
 'use strict';
@@ -590,8 +663,8 @@ function fatal(err){
   if(m) m.innerHTML = `<div class="wrap"><div class="empty err" role="alert"><b>The internship list couldn't be displayed.</b><p>${esc(err && err.message || err)}</p><p>Try reloading the page. Saved and applied jobs are stored in this browser and aren't affected.</p></div></div>`;
 }
 let D;
-try { D = JSON.parse($('data').textContent); } catch(e){ fatal(e); return; }
-try { boot(); } catch(e){ console.error(e); fatal(e); }
+window.AJF.get('core').then(d => { D = d; try { boot(); } catch(e){ console.error(e); fatal(e); } },
+  e => fatal(new Error('The listings file could not be loaded (' + (e && e.message || e) + '). Check your connection.')));
 
 function boot(){
 const PAGE = 60;
@@ -618,10 +691,15 @@ const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','
 const fmt = iso => { if(!iso) return ''; const d = new Date(iso + 'T12:00:00'); return d.toLocaleDateString(undefined, {month:'short', day:'numeric'}); };
 const fmtY = iso => { if(!iso) return ''; const d = new Date(iso + 'T12:00:00'); return d.toLocaleDateString(undefined, {month:'short', day:'numeric', year:'numeric'}); };
 const fmtT = iso => iso ? new Date(iso).toLocaleString(undefined, {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'}) : 'never';
-for(const j of D.jobs){
+const normJob = j => {
   if(j.posted && !/^\d{4}-\d{2}-\d{2}$/.test(j.posted)) j.posted = '';
   for(const k of ['matched', 'related', 'gaps', 'flags']) if(!Array.isArray(j[k])) j[k] = [];
-}
+};
+D.jobs.forEach(normJob);
+D.stale = D.stale || [];
+// The data comes in parts: core (everything Today, For You, Fall co-ops and My list show) with the page,
+// the rest of the listings and the predicted roles only when a view in More asks for them
+const loaded = {core: true, rest: false, pred: false}, inflight = {};
 const todayMs = Date.parse(D.today + 'T12:00:00');
 const daysBack = n => new Date(todayMs - n * 864e5).toISOString().slice(0, 10);
 const weekAgo = daysBack(7), oldCut = daysBack(D.old_after);
@@ -669,24 +747,32 @@ const monthOf = iso => { const d = new Date(iso + 'T12:00:00'); return d.toLocal
 // ---------- per-browser state: same storage keys as before, so saved, applied, dismissed and read marks carry over
 let status = jget('ajf-status', {});
 if(!status || typeof status !== 'object' || Array.isArray(status)) status = {};
-let activity = jget('ajf-activity', {});   // key -> {s: status, at, c, t, u} for the history lists
+// key -> {s: status, at: date marked, c: company, t: title, u: link, n: note, h: date heard back} for the history lists and the tracker
+let activity = jget('ajf-activity', {});
 if(!activity || typeof activity !== 'object') activity = {};
+// key -> time (ms) of the last change to that job's marks; sync keeps whichever side changed last
+let meta = jget('ajf-meta', {});
+if(!meta || typeof meta !== 'object' || Array.isArray(meta)) meta = {};
 let unread = jget('ajf-unread', null);     // {since: ISO time, read: {key: date reviewed}, force: {key: date}}
 // The unread queue: everything found since the queue started stays unread until it's reviewed
 // (details opened, Apply clicked or marked read), saved, applied to or dismissed.
 if(!unread || !unread.since) unread = {since: new Date(updMs - LATEST_HOURS * 36e5).toISOString(), read: {}};
 unread.read = unread.read || {};
 unread.force = unread.force || {};
-{ // forget review marks after 45 days, and carry state over from a posting's old link
-  const cut = daysBack(45);
-  for(const k in unread.read) if(unread.read[k] < cut) delete unread.read[k];
-  for(const k in unread.force) if(unread.force[k] < cut) delete unread.force[k];
-  for(const j of D.jobs) for(const a of (j.aka || [])){
+// Carry state over from a posting's old link
+function carryOver(list){
+  for(const j of list) for(const a of (j.aka || [])){
     if(status[a] && !status[j.key]) status[j.key] = status[a];
     if(unread.read[a] && !unread.read[j.key]) unread.read[j.key] = unread.read[a];
     if(activity[a] && !activity[j.key]) activity[j.key] = activity[a];
   }
   jset('ajf-status', status); jset('ajf-unread', unread); jset('ajf-activity', activity);
+}
+{ // forget review marks after 45 days
+  const cut = daysBack(45);
+  for(const k in unread.read) if(unread.read[k] < cut) delete unread.read[k];
+  for(const k in unread.force) if(unread.force[k] < cut) delete unread.force[k];
+  carryOver(D.jobs);
 }
 const sinceMs = () => Date.parse(unread.since);
 const isUnread = j => !status[j.key] && !unread.read[j.key] && (!!unread.force[j.key] || foundMs(j) > sinceMs());
@@ -695,12 +781,20 @@ const isUnread = j => !status[j.key] && !unread.read[j.key] && (!!unread.force[j
 const touched = new Set();
 const markRead = key => { touched.add(key); delete unread.force[key]; if(!unread.read[key]) unread.read[key] = D.today; jset('ajf-unread', unread); };
 const markUnread = key => { delete unread.read[key]; unread.force[key] = D.today; jset('ajf-unread', unread); };
+// Every change to a job's marks goes through here: saved to this browser, stamped for sync, and queued for it
+function saveMarks(keys){
+  const t = Date.now();
+  for(const k of keys || []) meta[k] = t;
+  jset('ajf-status', status); jset('ajf-activity', activity); jset('ajf-meta', meta);
+  if(keys && keys.length) syncSoon();
+}
 function setStatus(j, s){
   touched.add(j.key);
+  const before = activity[j.key];
   status[j.key] = status[j.key] === s ? undefined : s;
   if(!status[j.key]){ delete status[j.key]; delete activity[j.key]; }
-  else activity[j.key] = {s: status[j.key], at: D.today, c: j.company, t: j.title, u: j.url};
-  jset('ajf-status', status); jset('ajf-activity', activity);
+  else activity[j.key] = Object.assign({s: status[j.key], at: localToday, c: j.company, t: j.title, u: j.url}, before && before.n ? {n: before.n} : {});
+  saveMarks([j.key]);
 }
 function change(j, s){
   const prev = {key: j.key, st: status[j.key], act: activity[j.key] ? Object.assign({}, activity[j.key]) : undefined};
@@ -710,9 +804,38 @@ function change(j, s){
 function undo(prev){
   if(prev.st) status[prev.key] = prev.st; else delete status[prev.key];
   if(prev.act) activity[prev.key] = prev.act; else delete activity[prev.key];
-  jset('ajf-status', status); jset('ajf-activity', activity);
+  saveMarks([prev.key]);
   refresh();
   say('Undone.');
+}
+// ---------- application tracker: the date applied, a note, heard back, and a nudge to follow up
+const FOLLOW_DAYS = 10;
+const daysSince = iso => iso ? Math.floor((Date.parse(NOW_DAY + 'T12:00:00') - Date.parse(iso + 'T12:00:00')) / 864e5) : null;
+const followUp = k => { const a = activity[k]; return status[k] === 'applied' && !!a && !!a.at && !a.h && daysSince(a.at) >= FOLLOW_DAYS; };
+function setNote(key, text){
+  const a = activity[key]; if(!a) return;
+  text = String(text || '').trim().slice(0, 500);
+  if(text) a.n = text; else delete a.n;
+  saveMarks([key]);
+}
+function setHeard(key, on){
+  const a = activity[key]; if(!a) return;
+  if(on) a.h = localToday; else delete a.h;
+  saveMarks([key]);
+}
+const agoDays = d => d == null ? '' : d <= 0 ? 'today' : d === 1 ? 'yesterday' : `${d} days ago`;
+// The tracker line under a listing in My list: applied date and follow-up state, heard back, and a note
+function trackerHTML(j){
+  const a = activity[j.key]; if(!a) return '';
+  const st = status[j.key], k = esc(j.key);
+  let top = '';
+  if(st === 'applied'){
+    const d = daysSince(a.at);
+    top = `<span class="muted">${d == null ? '' : d <= 0 ? 'Applied today' : `${plural(d, 'day')} since applying`}</span>` +
+      (followUp(j.key) ? `<span class="concern" title="Applied ${FOLLOW_DAYS}+ days ago and no reply marked yet">${ICON.warn}Follow up</span>` : '') +
+      `<label class="chk"><input type="checkbox" data-heard="${k}"${a.h ? ' checked' : ''}> Heard back${a.h ? ' ' + esc(fmt(a.h)) : ''}</label>`;
+  }
+  return `<div class="trk">${top}<input type="text" class="txt" data-note="${k}" maxlength="500" value="${esc(a.n || '')}" placeholder="Note (e.g. which cover letter)" aria-label="Note for ${esc(j.title)}"></div>`;
 }
 
 // ---------- theme: light unless dark (or the system setting) is picked
@@ -725,7 +848,7 @@ applyTheme();
 const T = D.tracks || {};
 const BIG = D.popular || [];
 const PROGS = D.programs || [];
-const P = D.predicted || [];
+let P = D.predicted || [];
 const HOME = T.fall ? T.fall.home : '';
 const coMatch = (company, terms) => { const c = (company || '').toLowerCase(); return terms.some(t => t[0] === '=' ? c === t.slice(1) : c.includes(t)); };
 const byKey = new Map(D.jobs.map(j => [j.key, j]));
@@ -745,7 +868,9 @@ const VIEWS = {
   all: {name:'All opportunities', short:'All', test: j => !j.lead && !!j.tracks.all, sort:'score', what:'',
     title:`Every engineering internship and student program found in the last ${D.max_age} days, at any score`},
 };
-const POOL = {}; for(const v in VIEWS) POOL[v] = D.jobs.filter(VIEWS[v].test);
+const POOL = {};
+const buildPools = () => { for(const v in VIEWS) POOL[v] = D.jobs.filter(VIEWS[v].test); };
+buildPools();
 const LEADS = D.jobs.filter(j => j.lead);
 const PRESETS = [
   T.fall && {id:'fall', name:T.fall.tab, track:'fall', term:T.fall.coop ? '' : T.fall.season_label, desc:T.fall.note},
@@ -761,8 +886,8 @@ const F0 = {q:'', preset:'', company:'', term:'', loc:'', field:'', fit:'', post
 const MORE_KEYS = ['fit', 'posted', 'added', 'edu', 'elig', 'remote', 'unc', 'show'];
 const OPTS = {
   fit: [['', 'Any match level'], ['strong', 'Strong match'], ['good+', 'Strong or good match'], ['good', 'Good match'], ['look', 'Possible match']],
-  posted: [['', 'Any posting date'], ['3', 'Posted in the last 3 days'], ['7', 'Posted in the last 7 days'], ['known', 'Posting date known'], ['unknown', 'Posting date unknown']]
-    .concat(D.jobs.some(isOld) ? [['recent', `Hide postings older than ${D.old_after} days`]] : []),
+  get posted(){ return [['', 'Any posting date'], ['3', 'Posted in the last 3 days'], ['7', 'Posted in the last 7 days'], ['known', 'Posting date known'], ['unknown', 'Posting date unknown']]
+    .concat(D.jobs.some(isOld) ? [['recent', `Hide postings older than ${D.old_after} days`]] : []); },
   added: [['', 'Any time'], ['update', 'In the latest update'], ['1', 'In the last 24 hours'], ['3', 'In the last 3 days'], ['7', 'In the last 7 days']],
   edu: [['', 'Any level'], ['under', 'Open to underclassmen'], ['nograd', 'Not graduate-only']],
   elig: [['', 'Show all'], ['ok', 'Hide possible eligibility concerns'], ['concern', 'Only listings with concerns']],
@@ -811,19 +936,23 @@ const freshDay = j => j.posted || j.first_seen || '';
 let fy = jget('ajf-fy', null);
 if(!fy || fy.day !== localToday) fy = {wide: false, day: localToday};
 const saveFy = () => jset('ajf-fy', fy);
-const freshOn = () => ui.section === 'browse' && ui.view === 'foryou' && !fy.wide && !ui.f.posted && !ui.f.added;
+// Only plain For You is the daily shortlist; a quick filter (Fall co-ops, Summer...) lists everything that matches
+const freshOn = () => ui.section === 'browse' && ui.view === 'foryou' && !ui.f.preset && !fy.wide && !ui.f.posted && !ui.f.added;
 const inFresh = j => freshDay(j) >= weekAgo && (isUnread(j) || touched.has(j.key));
 
-let ui = {section:'browse', view:'foryou', out:'programs', f:Object.assign({}, F0), sort:{}, unreadOnly:false};
+let ui = {section:'today', view:'foryou', out:'programs', mine:'saved', f:Object.assign({}, F0), sort:{}, unreadOnly:false};
 const OUTS = ['programs', 'predicted', 'leads', 'big'];
 const VIEW_HASH = {foryou:'for-you', new:'new', all:'all-opportunities'};
 const OUT_HASH = {programs:'programs', predicted:'predicted', leads:'leads', big:'big-names'};
+// A quick filter that has a link of its own
+const PRESET_HASH = {foryou: {fall:'fall-co-ops', summer:'summer', motor:'motorsports'}, all: {broad:'all'}};
 // Links from the old page (README, digest, bookmarks) still land somewhere sensible
 const LEGACY = {
   'summer': {view:'foryou', preset:'summer'}, 'motorsports': {view:'foryou', preset:'motor'}, 'fall': {view:'foryou', preset:'fall'},
   'fall-co-ops': {view:'foryou', preset:'fall'},
   'all': {view:'all', preset:'broad'}, 'new-internships': {view:'all', added:'3', sort:'found'},
-  'unread': {view:'all', unreadOnly:true, sort:'found'}, 'date-unknown': {view:'all', posted:'unknown'}, 'my-list': {section:'saved'},
+  'unread': {view:'all', unreadOnly:true, sort:'found'}, 'date-unknown': {view:'all', posted:'unknown'}, 'my-list': {section:'mine'},
+  'today': {section:'today'}, 'more': {section:'more'},
 };
 function applyPreset(id){
   const old = PRESET_BY[ui.f.preset];
@@ -834,12 +963,16 @@ function applyPreset(id){
 }
 function route(h){
   h = (h || '').replace(/^#/, '');
-  for(const v in VIEW_HASH) if(VIEW_HASH[v] === h){ ui.section = 'browse'; ui.view = v; return true; }
+  for(const v in VIEW_HASH) if(VIEW_HASH[v] === h){
+    ui.section = 'browse'; ui.view = v;
+    if(ui.f.preset) applyPreset('');   // the address says which quick filter is on
+    return true;
+  }
   for(const o in OUT_HASH) if(OUT_HASH[o] === h){ ui.section = 'outlook'; ui.out = o; return true; }
   if(h === 'saved' || h === 'applied'){ ui.section = h; return true; }
   const L = LEGACY[h];
   if(!L) return false;
-  if(L.section){ ui.section = L.section; return true; }
+  if(L.section){ ui.section = L.section === 'mine' ? ui.mine : L.section; return true; }
   ui.section = 'browse'; ui.view = L.view; ui.f = Object.assign({}, F0); ui.unreadOnly = !!L.unreadOnly;
   if(L.preset) applyPreset(L.preset);
   if(L.added) ui.f.added = L.added;
@@ -851,24 +984,27 @@ function route(h){
   const s = jget('ajf-ui', null);
   if(s && typeof s === 'object'){
     if(['browse', 'saved', 'applied', 'outlook'].includes(s.section)) ui.section = s.section;
+    if(s.mine === 'saved' || s.mine === 'applied') ui.mine = s.mine;
     if(VIEWS[s.view]) ui.view = s.view;
     if(OUTS.includes(s.out)) ui.out = s.out;
     if(s.f && typeof s.f === 'object') for(const k in F0) if(typeof s.f[k] === 'string') ui.f[k] = s.f[k];
     if(ui.f.preset && !PRESET_BY[ui.f.preset]) ui.f.preset = '';
     if(s.sort && typeof s.sort === 'object') for(const v in VIEWS) if(SORTS[s.sort[v]]) ui.sort[v] = s.sort[v];
     ui.unreadOnly = !!s.unreadOnly;
-  } else {
-    // First visit after the redesign: open the old page's last tab as the matching view or preset
-    const OLD = {summer:'summer', motor:'motorsports', fall:'fall', broad:'all', all:'all-opportunities', new:'new', latest:'new-internships',
-      unread:'unread', undated:'date-unknown', leads:'leads', prog:'programs', pred:'predicted', big:'big-names', mine:'my-list'};
-    const old = sget('ajf-tab');
-    if(old && OLD[old]) route(OLD[old]);
   }
 })();
-if(location.hash) route(location.hash);
+// Opening the page with no address (or one it doesn't know) lands on Today
+if(!route(location.hash)) ui.section = 'today';
 const saveUI = () => jset('ajf-ui', ui);
 const curSort = () => ui.sort[ui.view] && SORTS[ui.sort[ui.view]] ? ui.sort[ui.view] : VIEWS[ui.view].sort;
-const hashOf = () => '#' + (ui.section === 'browse' ? VIEW_HASH[ui.view] : ui.section === 'outlook' ? OUT_HASH[ui.out] : ui.section);
+const hashOf = () => '#' + (ui.section === 'browse' ? (PRESET_HASH[ui.view] || {})[ui.f.preset] || VIEW_HASH[ui.view] : ui.section === 'outlook' ? OUT_HASH[ui.out] : ui.section);
+// Which of the five top-level tabs the current view belongs to; everything else lives under More
+function navKey(){
+  if(ui.section === 'today' || ui.section === 'more') return ui.section;
+  if(ui.section === 'saved' || ui.section === 'applied') return 'mine';
+  if(ui.section === 'browse' && ui.view === 'foryou') return !ui.f.preset ? 'foryou' : ui.f.preset === 'fall' ? 'fall' : 'more';
+  return 'more';
+}
 function syncHash(){ const h = hashOf(); if(location.hash !== h) history.replaceState(history.state, '', h); }
 
 // ---------- display cleanup: presentation only, the records themselves are untouched
@@ -1163,7 +1299,7 @@ function rowHTML(j, ctx, opts){
   const tr = trackFor(j, ctx === 'browse')[1];
   const un = isUnread(j);
   const pl = placesOf(j), w = whenOf(j), term = termOf(j, tr);
-  const cls = `job${un ? ' unread' : ''}${gone(j) && ctx !== 'mine' ? ' done' : ''}${lastOpen === j.key ? ' cur' : ''}${opts.rank ? ' top' : ''}${opts.sib ? ' sib' : ''}${opts.n > 1 ? ' grp-lead' : ''}`;
+  const cls = `job${un ? ' unread' : ''}${gone(j) && ctx !== 'mine' ? ' done' : ''}${lastOpen === j.key ? ' cur' : ''}${opts.rank ? ' top' : ''}${opts.sib ? ' sib' : ''}${opts.n > 1 ? ' grp-lead' : ''}${ctx === 'mine' ? ' hastrk' : ''}`;
   const lead = opts.rank ? `<span class="rank" aria-hidden="true">${opts.rank}</span>` : un ? '<span class="dot" aria-hidden="true"></span>' : '';
   const sr = (opts.rank ? `<span class="sr">Top pick ${opts.rank}${un ? ', unread' : ''}: </span>` : un ? '<span class="sr">Unread: </span>' : '');
   if(opts.sib){
@@ -1187,7 +1323,7 @@ function rowHTML(j, ctx, opts){
   return `<li class="${cls}" data-key="${esc(j.key)}">${lead}` +
     `<button type="button" class="t" data-act="open" aria-haspopup="dialog">${sr}${esc(j.title)}</button>` +
     `<div class="meta"><span class="mg">${who.join('')}</span><span class="mg">${when.join('')}</span></div>` +
-    whyHTML(j, ctx, r) +
+    whyHTML(j, ctx, r) + (ctx === 'mine' ? trackerHTML(j) : '') +
     `<div class="acts">${applyHTML(j, 'sm')}${saveBtn(j)}${menuBtn(j)}</div></li>`;
 }
 // Openings with the same company, title and place sit together under the first one ("2 openings");
@@ -1259,13 +1395,16 @@ function renderBrowse(){
   sortJobs(list, s);
   const groups = groupRows(list);
   curBrowse = groups.flat();
-  $('viewTabs').innerHTML = Object.entries(VIEWS).map(([k, V]) => `<button type="button" role="tab" class="tab" id="tab-${k}" data-view="${k}" aria-selected="${k === v}" aria-controls="viewPanel" tabindex="${k === v ? 0 : -1}" title="${esc(V.title)}">${V.short ? `<span class="d-only">${esc(V.name)}</span><span class="m-only">${esc(V.short)}</span>` : esc(V.name)}<span class="n">${nf(POOL[k].filter(j => f.show || !gone(j)).length)}</span></button>`).join('');
+  const nk = navKey();
+  $('viewTabs').hidden = $('backMore').hidden = nk !== 'more';
+  $('browseH').textContent = nk === 'foryou' ? 'For You' : nk === 'fall' ? T.fall.tab : f.preset && PRESET_BY[f.preset] ? PRESET_BY[f.preset].name : VIEWS[v].name;
+  $('viewTabs').innerHTML = Object.entries(VIEWS).map(([k, V]) => `<button type="button" role="tab" class="tab" id="tab-${k}" data-view="${k}" aria-selected="${k === v}" aria-controls="viewPanel" tabindex="${k === v ? 0 : -1}" title="${esc(V.title)}">${V.short ? `<span class="d-only">${esc(V.name)}</span><span class="m-only">${esc(V.short)}</span>` : esc(V.name)}${k === 'foryou' || loaded.rest ? `<span class="n">${nf(POOL[k].filter(j => f.show || !gone(j)).length)}</span>` : ''}</button>`).join('');
   $('viewPanel').setAttribute('aria-labelledby', 'tab-' + v);
   $('presets').innerHTML = '<span class="lbl" id="presetsL">Quick filters</span>' + PRESETS.map(p => `<button type="button" class="preset" data-preset="${p.id}" aria-pressed="${f.preset === p.id}" title="${esc(p.desc || '')}">${ICON.check}${esc(p.name)}</button>`).join('');
   const chips = chipList(), P0 = PRESET_BY[f.preset];
-  const what = fresh ? 'unread, posted in the last 7 days' : v === 'foryou' && !f.posted && !f.added ? `matched to your profile, last ${D.max_age} days` : VIEWS[v].what;
+  const what = fresh ? 'unread, posted in the last 7 days' : v === 'foryou' && !f.posted && !f.added && !f.preset ? `matched to your profile, last ${D.max_age} days` : VIEWS[v].what;
   // The shortlist can always widen to the full window in one click (and come back)
-  const scope = v !== 'foryou' || f.posted || f.added ? ''
+  const scope = v !== 'foryou' || f.preset || f.posted || f.added ? ''
     : fresh ? `<button type="button" class="btn sm" data-fy="wide" title="Every For You match from the last ${D.max_age} days, read or not">Show all ${D.max_age} days <span class="n">${nf(res.length)}</span></button>`
     : `<button type="button" class="linkbtn" data-fy="fresh">Back to unread from the last 7 days</button>`;
   $('rhead').innerHTML = `<span class="rcount" id="rcount" tabindex="-1"><span class="num">${nf(list.length)}</span> ${list.length === 1 ? 'opportunity' : 'opportunities'}${what ? ` <span>${esc(what)}</span>` : ''}</span>` +
@@ -1317,16 +1456,21 @@ let curMine = [];
 function renderMine(){
   const kind = ui.section;
   const at = j => (activity[j.key] || {}).at || '';
-  const live = D.jobs.filter(j => status[j.key] === kind).sort((a, b) => at(b).localeCompare(at(a)) || best(b)[1].score - best(a)[1].score);
+  const live = D.jobs.filter(j => status[j.key] === kind).sort(kind === 'applied'
+    ? (a, b) => at(a).localeCompare(at(b)) || best(b)[1].score - best(a)[1].score   // oldest first: the ones to follow up on lead
+    : (a, b) => at(b).localeCompare(at(a)) || best(b)[1].score - best(a)[1].score);
   curMine = live;
-  $('mineH').textContent = kind === 'saved' ? 'Saved' : 'Applied';
+  const nDue = Object.keys(status).filter(followUp).length;
+  $('mineTabs').innerHTML = ['saved', 'applied'].map(k => `<button type="button" role="tab" class="tab" data-mine="${k}" aria-selected="${k === kind}" tabindex="${k === kind ? 0 : -1}">${k === 'saved' ? 'Saved' : 'Applied'}<span class="n">${nf(markCount(k))}</span>${k === 'applied' && nDue ? `<span class="due" title="Applied ${FOLLOW_DAYS}+ days ago, no reply marked">${nDue} to follow up</span>` : ''}</button>`).join('');
+  $('mineH').textContent = 'My list';
   $('mineSub').textContent = kind === 'saved' ? `${plural(live.length, 'listing')} saved to come back to.`
-    : `${plural(live.length, 'listing')} marked as applied. Opening an Apply link never marks a job as applied on its own.`;
+    : `${plural(live.length, 'listing')} marked as applied, oldest first. Opening an Apply link never marks a job as applied on its own.`;
+  $('mineStore').textContent = syncOn() ? 'Stored in this browser and synced to your private gist.' : 'Stored in this browser only.';
   $('mineList').innerHTML = live.length ? live.map(j => rowHTML(j, 'mine')).join('')
     : `<li class="empty"><b>${kind === 'saved' ? 'Nothing saved yet' : 'Nothing marked as applied yet'}</b><p>${kind === 'saved'
-      ? 'Use Save on any listing to keep it here.' : 'After you apply, open the listing and select Applied, or use the ⋯ menu on its row.'}</p></li>`;
+      ? 'Use Save on any listing to keep it here.' : 'After you apply, open the listing and select Applied, or use the ⋯ menu on its row. The date is kept, and the list reminds you to follow up after ' + FOLLOW_DAYS + ' days.'}</p></li>`;
   const old = s => Object.entries(activity).filter(([k, a]) => a && a.s === s && !byKey.has(k)).sort((a, b) => (b[1].at || '').localeCompare(a[1].at || ''));
-  const histRow = ([k, a]) => `<li><span class="when">${esc(a.s === 'applied' ? 'Applied' : a.s === 'saved' ? 'Saved' : 'Dismissed')} ${esc(fmt(a.at))}</span><span><span class="co">${esc(cleanCompany(a.c))}</span> · ${esc(a.t)}</span>${a.u ? `<a href="${esc(a.u)}" target="_blank" rel="noopener">Old link${ICON.ext}<span class="sr"> (opens in a new tab)</span></a>` : '<span></span>'}</li>`;
+  const histRow = ([k, a]) => `<li><span class="when">${esc(a.s === 'applied' ? 'Applied' : a.s === 'saved' ? 'Saved' : 'Dismissed')} ${esc(fmt(a.at))}</span><span><span class="co">${esc(cleanCompany(a.c))}</span> · ${esc(a.t)}${a.n ? ` <span class="muted">— ${esc(a.n)}</span>` : ''}</span>${a.u ? `<a href="${esc(a.u)}" target="_blank" rel="noopener">Old link${ICON.ext}<span class="sr"> (opens in a new tab)</span></a>` : '<span></span>'}</li>`;
   const g = old(kind), dis = kind === 'applied' ? old('dismissed') : [];
   $('mineGone').innerHTML = (g.length ? `<h2 class="h2s">No longer listed<span>${nf(g.length)}</span></h2><p class="small muted">Closed, or past the ${D.max_age}-day window. Kept here as a record.</p><ul class="hist">${g.map(histRow).join('')}</ul>` : '') +
     (dis.length ? `<details class="small" style="margin-top:20px"><summary>Dismissed listings that are no longer listed (${nf(dis.length)})</summary><ul class="hist">${dis.map(histRow).join('')}</ul></details>` : '');
@@ -1336,13 +1480,13 @@ function renderMine(){
 const OUTN = {programs:'Programs', predicted:'Predicted', leads:'Leads', big:'Big-name timing'};
 const isSoon = p => p.st === 'upcoming' || p.st === 'due';
 const pTerm = p => p.s + ' ' + p.y;
-const pTerms = ((D.pred_info || {}).terms || []).filter(t => P.some(p => pTerm(p) === t));
+let pTerms = ((D.pred_info || {}).terms || []).filter(t => P.some(p => pTerm(p) === t));
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 // Summer is the aerospace section, so it starts on aerospace companies; other terms take any engineering
 const pAeroDefault = term => term.startsWith('summer');
 function outCount(o){
   if(o === 'programs') return PROGS.filter(p => p.status === 'open' || p.status === 'published').length;
-  if(o === 'predicted') return P.filter(p => isSoon(p) && pTerm(p) === pTerms[0] && (p.aero || p.mo || !pAeroDefault(pTerms[0] || ''))).length;
+  if(o === 'predicted') return !loaded.pred ? '' : P.filter(p => isSoon(p) && pTerm(p) === pTerms[0] && (p.aero || p.mo || !pAeroDefault(pTerms[0] || ''))).length;
   if(o === 'leads') return LEADS.filter(j => !gone(j)).length;
   return BIG.length;
 }
@@ -1658,6 +1802,7 @@ function detailHTML(j){
     (st ? '' : `<button type="button" class="btn" data-dact="unread">${isUnread(j) ? 'Mark as read' : 'Mark as unread'}</button>`) + '</div>';
   h += st ? `<p class="d-state">${st === 'applied' ? 'Marked as applied' : st === 'saved' ? 'Saved' : 'Dismissed'}${activity[j.key] && activity[j.key].at ? ' on ' + esc(fmtY(activity[j.key].at)) : ''}. Stored in this browser only.</p>`
     : '<p class="d-state">Opening Apply doesn’t mark a job as applied; select Applied once you’ve submitted.</p>';
+  if(st === 'saved' || st === 'applied') h += trackerHTML(j);
   if(j.lead) h += `<div class="callout">${ICON.warn}<p><b>Unverified lead.</b> Found only on ${esc(j.source)}, which doesn't link to the employer. Find posting searches the web for the company's own listing; confirm it exists before applying.</p></div>`;
   if(j.stale) h += `<div class="callout">${ICON.warn}<p><b>Not re-checked since ${esc(fmtY(j.stale.since))}.</b> It wasn't seen on the latest scan because ${esc(j.stale.why)}. It may have closed.</p></div>`;
   // Summary
@@ -1741,7 +1886,7 @@ function renderDetail(){
 function openDetail(j, ctx, keepNav){
   navCtx = ctx;
   // Previous/Next walk the list as it was when the panel opened, even when reading a listing drops it from "Unread only"
-  if(!keepNav || !dlg.open) navList = (ctx === 'leads' ? curLeads : ctx === 'mine' ? curMine : curBrowse).slice();
+  if(!keepNav || !dlg.open) navList = (ctx === 'leads' ? curLeads : ctx === 'mine' ? curMine : ctx === 'today' ? curToday : curBrowse).slice();
   detailKey = j.key; lastOpen = j.key;
   if(isUnread(j)) markRead(j.key);   // opening it counts as reviewing it
   renderDetail();
@@ -1795,7 +1940,7 @@ function openSheet(d, trigger){
   d.showModal();
   const h = d.querySelector('h2[tabindex]'); if(h) h.focus();
 }
-for(const d of [$('filtDlg'), $('dsDlg'), $('insDlg')]){
+for(const d of [$('filtDlg'), $('dsDlg'), $('insDlg'), $('syncDlg')]){
   d.addEventListener('click', e => { if(e.target === d || e.target.closest('[data-close]')) d.close(); });
   d.addEventListener('close', () => { const t = sheetTrigger.get(d); if(t && t.isConnected) t.focus(); });
 }
@@ -1836,6 +1981,7 @@ function renderSetMenu(){
     Object.entries(THEMES).map(([k, n]) => `<button type="button" role="menuitemradio" aria-checked="${k === theme}" data-theme="${k}"><span class="rd">${ICON.check}</span>${n}</button>`).join('') +
     '</div><div role="separator"></div><button type="button" role="menuitem" data-m="status">Data status</button>' +
     '<button type="button" role="menuitem" data-m="markall">Mark everything as read</button><div role="separator"></div>' +
+    `<button type="button" role="menuitem" data-m="sync">Sync across devices… <span class="muted small">${syncOn() ? 'on' : 'off'}</span></button>` +
     '<button type="button" role="menuitem" data-m="export">Export my saved and applied data</button><button type="button" role="menuitem" data-m="import">Import data…</button>';
 }
 $('setBtn').addEventListener('click', () => { if(menuOpen && menuOpen.el === $('setMenu')) return closeMenu(true); renderSetMenu(); openMenu($('setMenu'), $('setBtn')); });
@@ -1847,12 +1993,13 @@ $('setMenu').addEventListener('click', e => {
 });
 function command(m, trigger){
   if(m === 'status') return openStatus(trigger);
+  if(m === 'sync') return openSync(trigger);
   if(m === 'markall'){
     unread = {since: D.updated || new Date().toISOString(), read: unread.read, force: {}}; jset('ajf-unread', unread);
     refresh(); say('Everything is marked as read.'); return;
   }
   if(m === 'export'){
-    const blob = new Blob([JSON.stringify({app:'aero-job-finder', version:1, exported:new Date().toISOString(), status, activity, unread}, null, 1)], {type:'application/json'});
+    const blob = new Blob([JSON.stringify({app:'aero-job-finder', version:2, exported:new Date().toISOString(), status, activity, meta, unread}, null, 1)], {type:'application/json'});
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob); a.download = `aero-job-finder-${D.today}.json`;
     document.body.appendChild(a); a.click(); a.remove();
@@ -1865,10 +2012,13 @@ $('importFile').addEventListener('change', e => {
   f.text().then(t => {
     const d = JSON.parse(t);
     if(d.app !== 'aero-job-finder') throw new Error('this file isn’t an export from this page');
-    status = Object.assign({}, status, d.status || {}); activity = Object.assign({}, activity, d.activity || {});
+    // Newer marks win job by job (older files without times count by the date marked); nothing is removed
+    const items = {};
+    for(const k of Object.keys(d.status || {})){ const a = (d.activity || {})[k] || {}; items[k] = itemOf(k, d.status[k], a, +((d.meta || {})[k]) || Date.parse(a.at || '') || 0); }
+    const n = mergeInto(items, true), keys = Object.keys(items);
     if(d.unread){ unread.read = Object.assign({}, unread.read, d.unread.read || {}); if(d.unread.since > unread.since) unread.since = d.unread.since; }
-    jset('ajf-status', status); jset('ajf-activity', activity); jset('ajf-unread', unread);
-    refresh(); toast(`Imported ${plural(Object.keys(d.status || {}).length, 'status', 'statuses')}. Nothing was deleted.`);
+    jset('ajf-unread', unread); syncSoon();
+    refresh(); toast(`Imported ${plural(keys.length, 'status', 'statuses')}${n < keys.length ? `, ${plural(n, 'change')} applied (the rest were already as new here)` : ''}. Nothing was deleted.`);
   }).catch(err => toast('Import failed: ' + err.message));
   e.target.value = '';
 });
@@ -1931,9 +2081,7 @@ function refresh(quiet){
   const key = row && row.dataset.key, act = a && a.dataset && a.dataset.act;
   const keys = row ? [...row.parentNode.querySelectorAll('.job')].map(r => r.dataset.key) : null;
   renderCounts();
-  if(ui.section === 'browse') renderBrowse();
-  else if(ui.section === 'outlook') renderOut();
-  else renderMine();
+  paint();
   if(quiet || !key || document.contains(a)) return;
   if(focusRow(key, act ? `[data-act="${act}"]` : '.t')) return;
   const i = keys.indexOf(key);
@@ -1942,6 +2090,7 @@ function refresh(quiet){
 function onList(e){
   const row = e.target.closest('.job'); if(!row) return;
   const j = byKey.get(row.dataset.key); if(!j) return;
+  if(e.target.closest('.trk')) return;   // the note box and heard-back box belong to the tracker, not the row
   const el = e.target.closest('a,button');
   if(el){
     const a = el.dataset.act;
@@ -1956,33 +2105,81 @@ function onList(e){
   openDetail(j, ctxOf(row));
 }
 for(const id of ['results', 'mineList', 'leadList']) $(id).addEventListener('click', onList);
+$('mineTabs').addEventListener('click', e => { const b = e.target.closest('[data-mine]'); if(!b || b.dataset.mine === ui.section) return; ui.section = b.dataset.mine; showSection(); $('mineTabs').querySelector('[aria-selected=true]').focus(); });
+// The tracker's note box and heard-back box (My list rows)
+document.addEventListener('change', e => {
+  const el = e.target;
+  if(el.matches('[data-note]')) setNote(el.dataset.note, el.value);
+  else if(el.matches('[data-heard]')){ setHeard(el.dataset.heard, el.checked); refresh(); say(el.checked ? 'Marked as heard back.' : 'Heard back cleared.'); }
+});
 
 // ---------- counts in the header, sections
+// Until the rest of the listings are loaded, marks on jobs not in the first file count as listed
+const markCount = s => Object.keys(status).filter(k => status[k] === s && (byKey.has(k) || !loaded.rest)).length;
 function renderCounts(){
-  const n = s => D.jobs.filter(j => status[j.key] === s).length;
-  $('nSaved').textContent = n('saved') || ''; $('nApplied').textContent = n('applied') || '';
-  $('navBrowse').href = $('brand').href = '#' + VIEW_HASH[ui.view];
-  $('navOut').href = '#' + OUT_HASH[ui.out];
-  document.querySelectorAll('#nav a').forEach(a => a.dataset.sec === ui.section ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  const nk = navKey(), nm = markCount('saved') + markCount('applied'), due = Object.keys(status).filter(followUp).length;
+  $('nMine').textContent = due || nm || '';
+  $('nMine').classList.toggle('due', !!due); $('nMine').title = due ? `${plural(due, 'application')} to follow up` : '';
+  if(!T.fall) $('navFall').hidden = true;
+  document.querySelectorAll('#nav a').forEach(a => a.dataset.nav === nk ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 }
-const TITLES = {browse: 'Internships', saved: 'Saved', applied: 'Applied', outlook: 'Outlook'};
-function showSection(){
-  closeMenu();
-  $('browseView').hidden = ui.section !== 'browse';
-  $('mineView').hidden = ui.section !== 'saved' && ui.section !== 'applied';
-  $('outView').hidden = ui.section !== 'outlook';
-  document.title = `${TITLES[ui.section]} · Aero Job Finder`;
-  renderCounts();
-  if(ui.section === 'browse') renderBrowse();
+const TITLES = {today: 'Today', browse: 'Internships', saved: 'My list', applied: 'My list', outlook: 'Outlook', more: 'More'};
+// What each view needs beyond the first file, and a way to fetch it
+function need(){
+  const n = [];
+  if(ui.section === 'browse' && ui.view !== 'foryou') n.push('rest');
+  if(ui.section === 'outlook' && ui.out === 'big') n.push('rest');
+  if(ui.section === 'outlook' && ui.out === 'predicted') n.push('pred');
+  if((ui.section === 'saved' || ui.section === 'applied') && Object.keys(status).some(k => !byKey.has(k))) n.push('rest');
+  return n.filter(p => !loaded[p]);
+}
+function absorb(part, d){
+  if(part === 'rest'){
+    const add = d.jobs || [];
+    add.forEach(normJob);
+    for(const j of add){ j._big = BIG.some(p => coMatch(j.company, p.match || [])); byKey.set(j.key, j); }
+    D.jobs.push(...add);
+    carryOver(add);
+    buildPools();
+  } else if(part === 'pred'){
+    D.predicted = P = d.predicted || [];
+    pTerms = ((D.pred_info || {}).terms || []).filter(t => P.some(p => pTerm(p) === t));
+    pT = pTerms[0] || ''; pReady = false;
+  }
+  loaded[part] = true;
+}
+const load = part => loaded[part] ? Promise.resolve() : (inflight[part] = inflight[part] || window.AJF.get(part).then(d => { absorb(part, d); }).finally(() => { delete inflight[part]; }));
+function paint(){
+  if(ui.section === 'today') renderToday();
+  else if(ui.section === 'more') renderMore();
+  else if(ui.section === 'browse') renderBrowse();
   else if(ui.section === 'outlook') renderOut();
   else renderMine();
+}
+function showSection(){
+  closeMenu();
+  const miss = need(), nk = navKey();
+  const show = (id, on) => { $(id).hidden = !on || miss.length > 0; };
+  show('todayView', ui.section === 'today'); show('moreView', ui.section === 'more'); show('browseView', ui.section === 'browse');
+  show('mineView', ui.section === 'saved' || ui.section === 'applied'); show('outView', ui.section === 'outlook');
+  document.title = `${TITLES[ui.section]} · Aero Job Finder`;
+  if(ui.section === 'saved' || ui.section === 'applied') ui.mine = ui.section;
+  renderCounts();
+  const box = $('loadBox');
+  box.hidden = !miss.length;
+  if(miss.length){
+    box.innerHTML = '<p class="loading">Loading more listings…</p>';
+    Promise.all(miss.map(load)).then(() => showSection(), err => {
+      box.innerHTML = `<div class="empty err" role="alert"><b>Couldn't load the rest of the listings.</b><p>${esc(err && err.message || err)}. Check your connection. Today, For You, Fall co-ops and My list don't need it.</p><button type="button" class="btn" data-retry>Try again</button> <a class="btn" href="#today">Back to Today</a></div>`;
+    });
+  } else paint();
   syncHash(); saveUI();
 }
 function toResults(){
   const y = $('viewTabs').getBoundingClientRect().bottom + scrollY;
   if(scrollY > y) scrollTo(0, y);
 }
-function onFilter(){ limit = PAGE; saveUI(); renderBrowse(); toResults(); }
+function onFilter(){ limit = PAGE; saveUI(); syncHash(); renderCounts(); renderBrowse(); toResults(); }
 function debounce(fn, ms){ let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
 function clearFilter(k){
   if(k === 'all'){ ui.f = Object.assign({}, F0); ui.unreadOnly = false; $('q').value = ''; }
@@ -2018,7 +2215,8 @@ document.addEventListener('click', e => {
     if(next){ const f = next.querySelector('.t, a, button'); if(f) f.focus(); }
     return;
   }
-  const cmd = e.target.closest('#mineView [data-m], #rhead [data-m]');
+  if(e.target.closest('[data-retry]')){ showSection(); return; }
+  const cmd = e.target.closest('#mineView [data-m], #rhead [data-m], #todayView [data-m], #moreView [data-m]');
   if(cmd){ command(cmd.dataset.m, cmd); return; }
 });
 $('rhead').addEventListener('click', e => {
@@ -2033,7 +2231,7 @@ $('presets').addEventListener('click', e => {
 $('viewTabs').addEventListener('click', e => { const b = e.target.closest('[data-view]'); if(!b || b.dataset.view === ui.view) return; ui.view = b.dataset.view; limit = PAGE; showSection(); toResults(); $('tab-' + ui.view).focus(); });
 $('outTabs').addEventListener('click', e => { const b = e.target.closest('[data-out]'); if(!b || b.dataset.out === ui.out) return; ui.out = b.dataset.out; showSection(); $('otab-' + ui.out).focus(); });
 // Arrow keys move between tabs (roving tabindex)
-for(const id of ['viewTabs', 'outTabs']) $(id).addEventListener('keydown', e => {
+for(const id of ['viewTabs', 'outTabs', 'mineTabs']) $(id).addEventListener('keydown', e => {
   const tabs = [...$(id).querySelectorAll('[role=tab]')], i = tabs.indexOf(document.activeElement);
   if(i < 0) return;
   const n = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
@@ -2051,6 +2249,270 @@ document.addEventListener('keydown', e => {
   if(dlg.open && !typing && !mod){ if(e.key === 'j') stepDetail(1); else if(e.key === 'k') stepDetail(-1); }
 });
 
+// ---------- Today: what changed, what's best, what's due
+// The last visit comes from this browser; reloads within the same tab keep the same "since" time
+const prevVisit = (() => {
+  let p = null;
+  try { p = sessionStorage.getItem('ajf-prev'); } catch(e){}
+  if(p === null){ p = sget('ajf-visit') || ''; try { sessionStorage.setItem('ajf-prev', p); } catch(e){} }
+  sset('ajf-visit', new Date().toISOString());
+  return p ? Date.parse(p) : NaN;
+})();
+let curToday = [];
+const tsec = (id, title, n, link, body) => `<section class="tsec" aria-labelledby="t-${id}"><div class="th"><h2 id="t-${id}">${title}${n == null ? '' : `<span class="n">${nf(n)}</span>`}</h2>${link || ''}</div>${body}</section>`;
+const seeAll = (href, text) => `<a class="linkbtn" href="${href}">${esc(text || 'See all')}</a>`;
+// "Northrop Grumman, RTX and 24 more: not fully read in 12 days"; the days keep counting after the page was built
+function staleText(list){
+  const extra = Math.max(0, Math.floor((Date.now() - updMs) / 864e5));
+  const st = list.map(s => ({name: s.name, days: s.days == null ? null : s.days + extra}));
+  const names = st.slice(0, 3).map(s => s.name), more = st.length - names.length;
+  const ds = st.slice(0, 3).map(s => s.days).filter(d => d != null), lo = ds.length ? Math.min(...ds) : null, hi = ds.length ? Math.max(...ds) : null;
+  return `${names.join(', ')}${more > 0 ? ` and ${more} more` : ''}: ${lo == null ? 'never fully read' : `not fully read in ${lo === hi ? lo : lo + '–' + hi} days`}`;
+}
+function renderToday(){
+  const out = [], shown = [];
+  $('todaySub').textContent = D.sources.length ? `Updated ${D.updated_label}.` : 'Waiting for the first scan.';
+  // (a) employers whose career pages haven't been read completely lately
+  if(D.stale.length) out.push(`<div class="callout" role="alert">${ICON.warn}<p><b>${esc(staleText(D.stale))}</b> — new postings from them may be missing. <button type="button" class="linkbtn" data-m="status">Which ones</button></p></div>`);
+  // (b) new fall co-ops near home since the last visit
+  if(T.fall){
+    const lbl = T.fall.season_label, fall = D.jobs.filter(j => !j.lead && j.tracks.fall && !gone(j) && !termEnded(j));
+    const since = isNaN(prevVisit) ? updMs - 7 * 864e5 : prevVisit;
+    const fresh = fall.filter(j => foundMs(j) > since).sort((a, b) => foundKey(b).localeCompare(foundKey(a)) || fyScore(b) - fyScore(a));
+    const gs = groupRows(fresh), top = gs.slice(0, 5);
+    shown.push(...top.flat());
+    out.push(tsec('fall', `New ${esc(lbl)} co-ops near ${esc(HOME)}`, fresh.length, seeAll('#fall-co-ops', fall.length > top.length ? `See all ${nf(fall.length)}` : 'See all'),
+      top.length ? `<p class="small muted tsub">Found ${isNaN(prevVisit) ? 'in the last week' : 'since ' + esc(fmtT(new Date(prevVisit).toISOString()))}.</p><ul class="list">${top.map(g => groupHTML(g, 'today')).join('')}</ul>`
+        : `<p class="tnone">Nothing new ${isNaN(prevVisit) ? 'in the last week' : 'since ' + esc(fmtT(new Date(prevVisit).toISOString()))}. ${fall.length ? `${plural(fall.length, 'posting is', 'postings are')} listed in all.` : `Fall co-ops are mostly posted January to April.`}</p>`));
+  }
+  // (c) the For You top three
+  {
+    const pool = D.jobs.filter(j => VIEWS.foryou.test(j) && keep(j, F0));
+    let list = pool.filter(inFresh); const wide = list.length < 3;
+    if(wide) list = pool;
+    sortJobs(list, 'fy');
+    const top = groupRows(list).slice(0, 3);
+    shown.push(...top.map(g => g[0]));
+    out.push(tsec('fy', 'For You: top 3', null, seeAll('#for-you', `See all ${nf(pool.length)}`),
+      top.length ? `<p class="small muted tsub">${wide ? 'Best matches overall (nothing unread from the last 7 days).' : 'Best unread matches from the last 7 days.'}</p><ul class="list">${top.map((g, i) => groupHTML(g, 'today', i + 1)).join('')}</ul>`
+        : '<p class="tnone">Nothing matches yet. New listings show up here after the next scan.</p>'));
+  }
+  // (d) program and application deadlines in the next three weeks
+  if(PROGS.length){
+    const base = Date.parse(NOW_DAY + 'T12:00:00'), dl = [];
+    for(const p of PROGS) for(const d of p.deadlines || []){
+      const days = Math.round((Date.parse(d.date + 'T12:00:00') - base) / 864e5);
+      if(days >= 0 && days <= 21) dl.push({p, d, days});
+    }
+    dl.sort((a, b) => a.days - b.days);
+    out.push(tsec('dl', 'Deadlines in the next 3 weeks', dl.length, seeAll('#programs', 'All programs'),
+      dl.length ? `<ul class="list tl2">${dl.slice(0, 6).map(({p, d, days}) => `<li class="tdl"><b class="num">${esc(fmt(d.date))}</b><span><span class="co">${esc(p.name)}</span> · ${esc(d.term)}<small class="muted"> ${days === 0 ? 'today' : days === 1 ? 'tomorrow' : `in ${days} days`}</small></span><a class="btn sm" href="${esc(p.apply)}" target="_blank" rel="noopener">Apply${ICON.ext}<span class="sr"> to ${esc(p.name)} (opens in a new tab)</span></a></li>`).join('')}</ul>`
+        : '<p class="tnone">No program deadlines in the next 3 weeks.</p>'));
+  }
+  // (e) applications with no reply after 10 days
+  {
+    const due = Object.keys(status).filter(followUp).sort((a, b) => activity[a].at.localeCompare(activity[b].at));
+    const nApplied = markCount('applied');
+    if(due.length || nApplied)
+      out.push(tsec('fu', 'Follow-ups due', due.length, seeAll('#applied', 'My applications'),
+        due.length ? `<ul class="list">${due.slice(0, 5).map(k => { const a = activity[k], j = byKey.get(k), link = (j && j.url) || a.u;
+          return `<li class="fu" data-key="${esc(k)}"><div><span class="co">${esc(cleanCompany(a.c))}</span> · ${j ? `<button type="button" class="linkbtn" data-fu="open">${esc(a.t)}</button>` : esc(a.t)}` +
+            `<div class="small muted">Applied ${esc(fmt(a.at))} · ${esc(agoDays(daysSince(a.at)))}${a.n ? ' · ' + esc(a.n) : ''}</div></div>` +
+            `<div class="acts"><button type="button" class="btn sm" data-fu="heard">Heard back</button>${link ? `<a class="btn sm" href="${esc(link)}" target="_blank" rel="noopener">Posting${ICON.ext}<span class="sr"> (opens in a new tab)</span></a>` : ''}</div></li>`; }).join('')}</ul>`
+          : `<p class="tnone">No follow-ups due. ${plural(nApplied, 'application')} marked, none older than ${FOLLOW_DAYS} days without a reply.</p>`));
+  }
+  curToday = shown;
+  $('todayBody').innerHTML = out.join('');
+}
+$('todayBody').addEventListener('click', e => {
+  const b = e.target.closest('[data-fu]');
+  if(!b){ if(!e.target.closest('[data-m]')) onList(e); return; }
+  const key = b.closest('.fu').dataset.key;
+  if(b.dataset.fu === 'open'){ const j = byKey.get(key); if(j){ curToday = [j]; openDetail(j, 'today'); } }
+  else { setHeard(key, true); refresh(); toast('Marked as heard back.', () => { setHeard(key, false); refresh(); }); }
+});
+
+// ---------- More: every other view, and the tools
+function renderMore(){
+  const live = f => D.jobs.filter(j => !j.lead && f(j) && !gone(j)).length;
+  const card = ([href, name, desc, n]) => `<a class="mc" href="${href}"><b>${esc(name)}${n == null || n === '' ? '' : `<span class="n">${nf(n)}</span>`}</b><span>${esc(desc)}</span></a>`;
+  const btn = ([m, name, desc, n]) => `<button type="button" class="mc" data-m="${m}"><b>${esc(name)}${n ? `<span class="n">${esc(n)}</span>` : ''}</b><span>${esc(desc)}</span></button>`;
+  const restN = f => loaded.rest ? live(f) : null;
+  const groups = [
+    ['Listings', [
+      T.summer && ['#summer', `${T.summer.tab} aerospace`, 'Aerospace internships for the summer, scored against your resume', live(j => j.tracks.summer)],
+      T.motor && ['#motorsports', T.motor.tab, 'Racing teams and motorsport companies', live(j => j.tracks.motor)],
+      ['#all', 'All engineering', 'Every engineering internship, any company and major', restN(j => j.tracks.broad)],
+      ['#all-opportunities', 'All opportunities', 'Everything found, at any score', restN(j => j.tracks.all)],
+      ['#new', 'New this week', 'Posting date in the last 7 days', restN(postedThisWeek)],
+      ['#new-internships', 'New internships', 'First found by the scan in the last 3 days', restN(j => updMs - foundMs(j) <= 3 * 864e5)],
+      ['#unread', 'Unread', 'Listings you haven\'t opened or marked yet', restN(isUnread)],
+      ['#date-unknown', 'Posting date unknown', 'No employer or list date; counted from when the scan found them', restN(j => !j.posted)],
+    ].filter(Boolean)],
+    ['Outlook: not confirmed postings', [
+      ['#programs', 'Programs', 'Government and lab programs with their own deadlines', outCount('programs')],
+      ['#predicted', 'Predicted', 'Roles expected to be posted, from past cycles', null],
+      ['#leads', 'Leads without a link', 'Found only on a list that doesn\'t link to the employer', LEADS.filter(j => !gone(j)).length],
+      ['#big-names', 'Big names', 'Typical recruiting windows at the big aerospace employers', BIG.length],
+    ]],
+  ];
+  const tools = [
+    ['status', 'Data status', 'Which career pages were read, and which to check by hand', targetIssues.length ? `${targetIssues.length} to check` : ''],
+    ['sync', 'Sync across devices', 'Keep saved, applied and notes the same on your phone and computer', syncOn() ? 'on' : 'off'],
+    ['export', 'Export my list', 'Saved, applied, dismissed and notes as a file', ''],
+    ['import', 'Import a list', 'Merge an exported file into this browser', ''],
+    ['markall', 'Mark everything as read', 'Clears the unread dots', ''],
+  ];
+  $('moreBody').innerHTML = groups.map(([h, items]) => `<section class="msec"><h2 class="h2s">${esc(h)}</h2><div class="mgrid">${items.map(card).join('')}</div></section>`).join('') +
+    `<section class="msec"><h2 class="h2s">Tools</h2><div class="mgrid">${tools.map(btn).join('')}</div></section>`;
+}
+
+// ---------- sync marks between devices through one private gist
+// The token a person pastes lives only in this browser's localStorage ('ajf-sync'): it is never in the page, the address or the repo,
+// and it is left out of Export. Each job's marks carry a last-changed time; whichever side changed last wins, per job.
+const SYNC_FILE = 'aero-job-finder-marks.json', GH = 'https://api.github.com', MARK_STATES = ['saved', 'applied', 'dismissed'];
+let sync = jget('ajf-sync', null);
+if(!sync || typeof sync.token !== 'string' || !sync.token) sync = null;
+const syncOn = () => !!sync;
+const saveSync = () => { try { if(sync) localStorage.setItem('ajf-sync', JSON.stringify(sync)); else localStorage.removeItem('ajf-sync'); } catch(e){} };
+let syncBusy = false, syncAgain = false, syncTimer = null, syncAsk = false, syncMsg = '';
+const itemM = k => meta[k] || Date.parse((activity[k] || {}).at || '') || 0;
+const itemOf = (k, st, a, m) => ({s: st || '', at: (a && a.at) || '', c: (a && a.c) || '', t: (a && a.t) || '', u: (a && a.u) || '', n: (a && a.n) || '', h: (a && a.h) || '', m});
+function snapshot(){
+  const out = {}, cut = Date.now() - 120 * 864e5;   // a removed mark is remembered for 120 days so other devices see it go
+  for(const k of new Set(Object.keys(status).concat(Object.keys(meta)))){
+    const s = status[k] || '', m = itemM(k);
+    if(!s && m < cut){ delete meta[k]; continue; }
+    out[k] = itemOf(k, s, activity[k], m);
+  }
+  return out;
+}
+const canon = o => JSON.stringify(Object.keys(o || {}).sort().map(k => { const r = itemOf(k, o[k].s, o[k], +o[k].m || 0); return [k, r.s, r.at, r.c, r.t, r.u, r.n, r.h, r.m]; }));
+// Take the newer side of every job in `remote`; returns how many visible marks changed here
+function mergeInto(remote, ignoreRemovals){
+  let n = 0;
+  for(const [k, r] of Object.entries(remote || {})){
+    if(!r || typeof r !== 'object') continue;
+    const rm = +r.m || 0, s = MARK_STATES.includes(r.s) ? r.s : '';
+    if(ignoreRemovals && !s) continue;
+    if((k in status || k in meta) && rm <= itemM(k)) continue;
+    const was = status[k] + '|' + ((activity[k] || {}).n || '') + '|' + ((activity[k] || {}).h || '');
+    if(s){ status[k] = s; activity[k] = Object.assign({s, at: String(r.at || ''), c: String(r.c || ''), t: String(r.t || ''), u: String(r.u || '')}, r.n ? {n: String(r.n)} : {}, r.h ? {h: String(r.h)} : {}); }
+    else { delete status[k]; delete activity[k]; }
+    meta[k] = rm;
+    if(was !== status[k] + '|' + ((activity[k] || {}).n || '') + '|' + ((activity[k] || {}).h || '')) n++;
+  }
+  saveMarks();
+  return n;
+}
+function syncSoon(ms){
+  if(!sync) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(syncRun, ms == null ? 3000 : ms);
+}
+async function gh(path, init){
+  const r = await fetch(GH + path, Object.assign({}, init, {headers: Object.assign({Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', Authorization: 'Bearer ' + sync.token}, init && init.body ? {'Content-Type': 'application/json'} : {})}));
+  if(!r.ok){ const e = new Error('GitHub answered ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function findGist(){
+  for(let page = 1; page <= 5; page++){
+    const list = await gh(`/gists?per_page=100&page=${page}`);
+    const g = list.find(x => x.files && x.files[SYNC_FILE]);
+    if(g) return g.id;
+    if(list.length < 100) break;
+  }
+  return null;
+}
+function syncProblem(e){
+  if(e && e.status === 401) return 'GitHub rejected the token. It may have expired or been revoked: disconnect and connect with a new one.';
+  if(e && (e.status === 403 || e.status === 404)) return 'GitHub wouldn\'t let this token use gists (or a rate limit was hit). Give a fine-grained token "Gists: Read and write", or a classic token the gist scope.';
+  if(!navigator.onLine || (e && (e.name === 'TypeError' || /fetch|network/i.test(e.message || '')))) return 'Offline, or GitHub can\'t be reached. Your marks are safe in this browser and will sync when you\'re back online.';
+  return 'Sync failed: ' + (e && e.message || e);
+}
+async function syncRun(){
+  if(!sync) return {ok: false};
+  if(syncBusy){ syncAgain = true; return {ok: false, busy: true}; }
+  syncBusy = true; syncMsg = ''; renderSync();
+  let res = {ok: true};
+  try {
+    if(!navigator.onLine){ const e = new Error('offline'); e.name = 'TypeError'; throw e; }
+    if(!sync.gist) sync.gist = await findGist();
+    let remote = {};
+    if(sync.gist){
+      try {
+        const g = await gh('/gists/' + sync.gist), f = g.files && g.files[SYNC_FILE];
+        if(f){
+          let txt = f.content;
+          if(f.truncated || txt == null){ const r = await fetch(f.raw_url); if(!r.ok) throw new Error('raw ' + r.status); txt = await r.text(); }
+          const parsed = JSON.parse(txt || '{}');
+          remote = parsed && typeof parsed.items === 'object' && parsed.items ? parsed.items : {};
+        } else sync.gist = null;
+      } catch(e){ if(e && e.status === 404) sync.gist = null; else throw e; }
+    }
+    const changed = mergeInto(remote);
+    const items = snapshot(), body = JSON.stringify({app: 'aero-job-finder', version: 2, updated: new Date().toISOString(), items}, null, 1);
+    if(!sync.gist){
+      const g = await gh('/gists', {method: 'POST', body: JSON.stringify({description: 'Aero Job Finder marks (private, written by the job page)', public: false, files: {[SYNC_FILE]: {content: body}}})});
+      sync.gist = g.id;
+    } else if(canon(items) !== canon(remote)) await gh('/gists/' + sync.gist, {method: 'PATCH', body: JSON.stringify({files: {[SYNC_FILE]: {content: body}}})});
+    sync.last = Date.now(); sync.err = ''; sync.errStatus = 0;
+    if(changed){ refresh(); toast(`Synced ${plural(changed, 'change')} from another device.`); }
+  } catch(e){
+    sync.err = syncProblem(e); sync.errStatus = (e && e.status) || 0;
+    res = {ok: false, status: sync.errStatus, msg: sync.err};
+  }
+  saveSync(); syncBusy = false;
+  if(syncAgain){ syncAgain = false; syncSoon(1500); }
+  renderSync();
+  return res;
+}
+async function syncConnect(token){
+  token = String(token || '').trim();
+  if(!token){ syncMsg = 'Paste a token first.'; return renderSync(); }
+  sync = {token, gist: null, last: 0, err: '', errStatus: 0}; saveSync();
+  const r = await syncRun();
+  if(!r.ok && [401, 403, 404].includes(r.status)){ syncMsg = r.msg; sync = null; saveSync(); }   // a token that can't work isn't kept
+  else if(r.ok){ syncMsg = 'Connected. Marks now sync automatically.'; }
+  renderSync(); renderCounts(); refresh(true);
+}
+function syncDisconnect(){
+  clearTimeout(syncTimer); sync = null; saveSync(); syncAsk = false;
+  syncMsg = 'Disconnected. The token was removed from this browser; your marks stay here. The private gist stays on GitHub (delete it there if you like), and you can revoke the token in GitHub settings.';
+  renderSync(); refresh(true);
+}
+const ago2 = ms => { const s = Math.round((Date.now() - ms) / 1000); return s < 60 ? 'just now' : s < 3600 ? `${Math.round(s / 60)} min ago` : s < 86400 ? `${Math.round(s / 3600)} h ago` : `${Math.round(s / 86400)} days ago`; };
+function renderSync(){
+  const el = $('syncBody'); if(!el) return;
+  let h = '';
+  if(sync){
+    h += `<p><b>Sync is on.</b> ${syncBusy ? 'Syncing…' : sync.last ? `Last synced ${esc(ago2(sync.last))}.` : 'Not synced yet.'} Saved, applied and dismissed jobs, notes and heard-back dates are kept in a private gist named “${SYNC_FILE}” on your GitHub account and merged on every device.</p>`;
+    if(sync.err) h += `<div class="callout">${ICON.warn}<p>${esc(sync.err)}</p></div>`;
+    h += '<div class="sf2"><button type="button" class="btn" data-sync="now"' + (syncBusy ? ' disabled' : '') + '>Sync now</button>' +
+      (syncAsk ? '<span class="small">Remove the token from this browser?</span> <button type="button" class="btn primary" data-sync="off">Yes, disconnect</button> <button type="button" class="btn" data-sync="cancel">Keep it</button>'
+        : '<button type="button" class="btn" data-sync="ask">Disconnect this browser</button>') + '</div>';
+  } else {
+    h += '<p>Keep saved, applied and dismissed jobs, notes and application dates in step across your phone and computer. No export or import needed.</p>' +
+      '<ol class="small steps"><li>On GitHub open Settings, Developer settings, Personal access tokens, Fine-grained tokens, Generate new token.</li><li>Under Account permissions set <b>Gists</b> to Read and write (a classic token with just the <b>gist</b> scope works too). No repository access is needed.</li><li>Paste the token here. The first device creates a private gist; the others find it.</li></ol>' +
+      '<form id="syncForm" class="sform"><label class="fld"><span>GitHub token</span><input class="txt" type="password" id="syncToken" autocomplete="off" spellcheck="false" placeholder="github_pat_…"><small>Stored only in this browser (localStorage). It is never put in the page, the address or the repository, and Export leaves it out. Use a separate token on each device so you can revoke one alone.</small></label><button type="submit" class="btn primary">Connect</button></form>';
+    if(syncMsg) h += `<div class="callout">${ICON.warn}<p>${esc(syncMsg)}</p></div>`;
+  }
+  if(sync && syncMsg) h += `<p class="small muted">${esc(syncMsg)}</p>`;
+  el.innerHTML = h;
+}
+$('syncBody').addEventListener('click', e => {
+  const b = e.target.closest('[data-sync]'); if(!b) return;
+  const a = b.dataset.sync;
+  if(a === 'now') syncRun();
+  else if(a === 'ask'){ syncAsk = true; renderSync(); }
+  else if(a === 'cancel'){ syncAsk = false; renderSync(); }
+  else if(a === 'off') syncDisconnect();
+});
+$('syncBody').addEventListener('submit', e => { e.preventDefault(); const t = $('syncToken'); const v = t.value; t.value = ''; syncConnect(v); });
+function openSync(trigger){ syncAsk = false; syncMsg = ''; renderSync(); openSheet($('syncDlg'), trigger); }
+addEventListener('online', () => syncSoon(500));
+document.addEventListener('visibilitychange', () => { if(!document.hidden && sync && (!sync.last || Date.now() - sync.last > 5 * 60e3)) syncSoon(300); });
+
 // ---------- footer and start
 const okN = D.sources.filter(s => s.ok).length;
 $('browseSub').textContent = D.sources.length ? `Engineering internships from the last ${D.max_age} days, found on ${nf(okN)} career sites and lists and scored against your resume.` : 'Waiting for the first scan.';
@@ -2064,6 +2526,7 @@ if('scrollRestoration' in history) history.scrollRestoration = 'manual';
 if(back && back.h === hashOf()){ limit = Math.max(PAGE, back.limit || PAGE); leadLimit = Math.max(PAGE, back.ll || PAGE); }
 if(history.state && history.state.ajfDetail) history.replaceState(null, '');
 showSection();
+if(sync) setTimeout(syncRun, 700);
 if(back && back.h === hashOf() && back.y) scrollTo(0, back.y);
 const saveScroll = () => { try { sessionStorage.setItem(SKEY, JSON.stringify({h: hashOf(), y: Math.round(scrollY), limit, ll: leadLimit})); } catch(err){} };
 addEventListener('pagehide', saveScroll);
@@ -2162,9 +2625,89 @@ def _blob(data: dict) -> str:
     return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
+# ---- the page is a small shell; the listings live in data/ files next to it, fetched by the page ----
+PARTS = ("core", "rest", "pred")
+STALE_DAYS = 3
+# Every link that has ever pointed at the page. Each must stay a key the template's router understands.
+HASHES = ("today", "for-you", "fall-co-ops", "fall", "my-list", "more", "saved", "applied", "new", "all-opportunities",
+          "all", "summer", "motorsports", "new-internships", "unread", "date-unknown", "programs", "predicted",
+          "leads", "big-names")
+
+
+def is_core_job(j: dict) -> bool:
+    """Listings the first views (Today, For You, Fall co-ops, My list) can need. Everything else
+    (engineering-only and all-opportunities postings) loads when a More view asks for it."""
+    tr = j.get("tracks") or {}
+    if j.get("lead") or any(k in tr for k in ("summer", "fall", "motor")):
+        return True
+    return bool(tr.get("broad") and tr["broad"].get("tier") != "look")
+
+
+def split_data(data: dict) -> dict[str, dict]:
+    jobs = data.get("jobs", [])
+    core = {k: v for k, v in data.items() if k not in ("jobs", "predicted")}
+    core["jobs"] = [j for j in jobs if is_core_job(j)]
+    return {"core": core, "rest": {"jobs": [j for j in jobs if not is_core_job(j)]},
+            "pred": {"predicted": data.get("predicted", [])}}
+
+
+def write_data(data: dict, data_dir: Path) -> dict[str, str]:
+    """Write the cache-busted data files (core-<hash>.json ...) and manifest.json; delete the previous
+    generation. Returns {part: path relative to the page}."""
+    data_dir.mkdir(parents=True, exist_ok=True)
+    manifest = {}
+    for name, part in split_data(data).items():
+        raw = json.dumps(part, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        fn = f"{name}-{hashlib.sha1(raw).hexdigest()[:10]}.json"
+        (data_dir / fn).write_bytes(raw)
+        manifest[name] = f"{data_dir.name}/{fn}"
+    keep = {Path(v).name for v in manifest.values()}
+    for p in data_dir.glob("*.json"):
+        if p.name not in keep and re.fullmatch(r"(?:%s)-[0-9a-f]{10}\.json" % "|".join(PARTS), p.name):
+            p.unlink()
+    # A page cached from before an update asks for this when its files are gone
+    (data_dir / "manifest.json").write_bytes(json.dumps(manifest, separators=(",", ":")).encode("utf-8"))
+    return manifest
+
+
+def stale_sources(sources: list[dict], now: dt.datetime, min_days: int = STALE_DAYS) -> list[dict]:
+    """Target employers whose career page wasn't read completely for min_days or more, worst first:
+    [{name, days (None: never), n}]. An employer with several sources counts as fresh when any was."""
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=dt.timezone.utc)
+    groups: dict[str, dict] = {}
+    for s in sources or []:
+        if not s.get("target"):
+            continue
+        name = re.sub(r"\s*\([^)]*\)\s*$", "", s.get("name") or "").strip() or (s.get("name") or "")
+        days = None
+        try:
+            t = dt.datetime.fromisoformat(s["last_complete"]) if s.get("last_complete") else None
+        except ValueError:
+            t = None
+        if t is not None:
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=dt.timezone.utc)
+            days = max(0, int((now - t).total_seconds() // 86400))
+        g = groups.setdefault(name.lower(), {"name": name, "days": None, "n": 0, "fresh": False})
+        g["n"] += int(s.get("interns") or s.get("count") or 0)
+        if days is not None:
+            g["days"] = days if g["days"] is None else min(g["days"], days)
+            g["fresh"] = g["fresh"] or days < min_days
+    out = [{"name": g["name"], "days": g["days"], "n": g["n"]} for g in groups.values() if not g["fresh"]]
+    out.sort(key=lambda r: (-(10 ** 6 if r["days"] is None else r["days"]), -r["n"], r["name"].lower()))
+    return out
+
+
+def _shell(manifest: dict[str, str]) -> str:
+    return TEMPLATE.replace("__MANIFEST__", _blob(manifest))
+
+
 def build_page(jobs: list[dict], sources: list[dict], profile: dict, now: dt.datetime,
                popular: list[dict] | None = None, predicted: list[dict] | None = None,
-               pred_info: dict | None = None, extras: dict | None = None) -> str:
+               pred_info: dict | None = None, extras: dict | None = None,
+               data_dir: Path | None = None) -> str:
+    """Returns the page shell (docs/index.html). The data goes to data_dir (default docs/data) as a side effect."""
     today = now.date().isoformat()
     page_jobs = [_page_job(j) for j in jobs]
     try:
@@ -2186,6 +2729,7 @@ def build_page(jobs: list[dict], sources: list[dict], profile: dict, now: dt.dat
         **focus_info(profile),
         "jobs": page_jobs,
         "sources": sources,
+        "stale": stale_sources(sources, now),
         "popular": popular or [],
         "predicted": predicted or [],
         "pred_info": pred_info or {"postings": 0, "since": today},
@@ -2196,21 +2740,39 @@ def build_page(jobs: list[dict], sources: list[dict], profile: dict, now: dt.dat
         },
         **(extras or {}),
     }
-    return TEMPLATE.replace("__DATA__", _blob(data))
+    if data_dir is None:
+        data_dir = Path(__file__).resolve().parent.parent / "docs" / "data"
+    return _shell(write_data(data, data_dir))
 
 
 DATA_RX = re.compile(r'<script id="data" type="application/json">(.*?)</script>', re.S)
+MANIFEST_RX = re.compile(r'<script id="manifest" type="application/json">(.*?)</script>', re.S)
+
+
+def load_page_data(page: Path) -> dict:
+    """All the data behind a built page: the inline block of an old page, or the files a shell points to."""
+    text = page.read_text(encoding="utf-8")
+    m = DATA_RX.search(text)
+    if m:
+        return json.loads(m.group(1))
+    m = MANIFEST_RX.search(text)
+    if not m:
+        raise ValueError(f"{page} has no embedded data")
+    data: dict = {"jobs": []}
+    for rel in json.loads(m.group(1)).values():
+        part = json.loads((page.parent / rel).read_text(encoding="utf-8"))
+        data["jobs"] += part.pop("jobs", [])
+        data.update(part)
+    return data
 
 
 def rebuild(page_in: Path, page_out: Path, profile: dict | None = None, matcher=None) -> None:
     """Re-render an already built page with the current template (no scan): takes the data
-    embedded in page_in, refreshes the section texts from profile.toml when given, and writes page_out.
+    behind page_in, refreshes the section texts from profile.toml when given, and writes page_out
+    with its data files in a data/ folder beside it.
     With a matcher, today's eligibility, term and duplicate-requisition rules are applied to the
     saved listings too (Matcher.recheck), and target employers are marked in the source list."""
-    m = DATA_RX.search(page_in.read_text(encoding="utf-8"))
-    if not m:
-        raise ValueError(f"{page_in} has no embedded data")
-    data = json.loads(m.group(1))
+    data = load_page_data(page_in)
     if profile:
         data["tracks"] = track_info(profile)
         data.update(focus_info(profile))
@@ -2220,8 +2782,12 @@ def rebuild(page_in: Path, page_out: Path, profile: dict | None = None, matcher=
         for s in data.get("sources", []):
             name = re.sub(r"\s*\([^)]*\)$", "", s["name"])
             s["target"] = any(f(n) for f in (matcher.is_aero_company, matcher.is_motor_company) for n in (name, s["name"]))
+    try:
+        data["stale"] = stale_sources(data.get("sources", []), dt.datetime.fromisoformat(data["updated"]))
+    except (KeyError, ValueError):
+        data.setdefault("stale", [])
     page_out.parent.mkdir(parents=True, exist_ok=True)
-    page_out.write_text(TEMPLATE.replace("__DATA__", _blob(data)), encoding="utf-8")
+    page_out.write_text(_shell(write_data(data, page_out.parent / "data")), encoding="utf-8")
 
 
 def _readme_predicted(preds: list[dict], page_url: str, now: dt.datetime, top: int = 15) -> list[str]:

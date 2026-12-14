@@ -220,6 +220,18 @@ class PageText(unittest.TestCase):
         self.assertNotIn('data-f="field" aria-label="Field"', t.split('id="filtDlg"')[0])  # Field lives in Filters
         self.assertIn("'ajf-fy'", t)
 
+    def test_today_top_three_uses_the_for_you_shortlist_rules(self):
+        t = render.TEMPLATE
+        today = t[t.index("function renderToday()"):t.index("$('todayBody').addEventListener")]
+        self.assertIn("VIEWS.foryou.test(j) && keep(j, F0)", today)   # same pool as For You, applied and dismissed left out
+        self.assertIn("pool.filter(inFresh)", today)                   # unread from the last 7 days first
+        self.assertIn("sortJobs(list, 'fy')", today)                   # the same ranking
+        self.assertIn("slice(0, 3)", today)
+
+    def test_fall_co_ops_tab_lists_everything_not_the_daily_shortlist(self):
+        # Only plain For You is the unread-this-week shortlist; a quick filter such as Fall co-ops shows all of its matches
+        self.assertIn("ui.view === 'foryou' && !ui.f.preset && !fy.wide", render.TEMPLATE)
+
     def test_focus_fields_reach_the_page(self):
         info = render.focus_info(PROFILE)
         self.assertEqual([f["name"] for f in info["focus"]][:2], ["Propulsion", "Aerodynamics/CFD"])
