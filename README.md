@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**232 Summer 2027 aerospace matches** (1 in Motorsports, 12 Fall 2027 co-ops near home, 719 in All engineering, 82 leads without a direct link) as of Dec 13, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**235 Summer 2027 aerospace matches** (1 in Motorsports, 12 Fall 2027 co-ops near home, 718 in All engineering, 151 leads without a direct link) as of Dec 14, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -102,6 +102,8 @@ history fills more of that in.
 | 83 | Lockheed Martin | Aerospace or Industrial Engineer (Aviation Safety & Airworthiness) - Intern | 2 of 3 | 3 of 3 | Marietta, GA | 2026-12-02 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477970297) |
 | 83 | Redwire | Mechanical Engineering Intern - Summer 2027 | 3 of 5 | – | Albuquerque, New Mexico, US | 2026-12-04 | [Apply](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states) |
 | 82 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Systems & Analysis (Group 10-09) | 3 of 3 | – | Lexington, MA, US | 2026-12-10 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&-Analysis-%28Group-10-09%29-MA-02420/1439633800/) |
+| 82 | The Aerospace Corporation | 2027 Communication Architectures Modeling and Analysis Engineering Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-12-11 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Undergraduate-Intern_R017009) |
+| 82 | The Aerospace Corporation | 2027 Communication Architectures Modeling and Analysis Engineering Grad Intern | – | 5 of 5 | El Segundo, CA | 2026-12-03 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Grad-Intern_R017010) |
 | 80 | Lockheed Martin | Mechanical Engineer Intern | 3.5 of 6 | 4 of 4 | Archbald, PA | 2026-11-30 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477812765) |
 | 79 | The Aerospace Corporation | 2027 Thermostructures Undergraduate Intern | – | 5 of 5 | El Segundo, CA | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
 | 79 | Safran Defense & Space | Mechanical Engineering Internship | – | 3 of 3 | Bedford, NH, US, 03110 | 2026-12-13 | [Apply](https://careers.safran-dsi.com/job/Bedford-Mechanical-Engineering-Internship-NH-03110/1431029700/) |
@@ -116,8 +118,6 @@ history fills more of that in.
 | 77 | Rocket Lab | Flight Software Intern Summer 2027 | 2 of 3 | 1.5 of 2 | Long Beach, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | 76 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Tactical Autonomy (Group 10-03) | – | 4 of 4 | Lexington, MA, US | 2026-12-07 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Autonomy-%28Group-10-03%29-MA-02420/1456506000/) |
 | 75 | Space Dynamics Laboratory | Student: Chemical Analysis Lab Engineering Assistant | 2 of 2 | 3 of 4 | North Logan, UT | 2026-12-04 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/mOFpM9hYxY/Student-Chemical-Analysis-Lab-Engineering-Assistant) |
-| 75 | SpaceX | Summer 2027 Internship/Co-op | 2 of 3 | 3 of 3 | Flexible - Any SpaceX Site | 2026-12-10 | [Apply](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) |
-| 74 | RTX (Raytheon, Pratt & Whitney, Collins) | Manufacturing Engineering Ops Co-Op (Spring/Summer 2027) | – | 4 of 4 | US-FL-MELBOURNE-308 ~ 1100 W Hibiscus Bl | 2026-11-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886463) |
 <!-- JOBS:END -->
 
 ## Expected soon

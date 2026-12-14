@@ -510,13 +510,13 @@
   }
  },
  "report": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "added": [],
   "states": {
-   "active": 547,
-   "repair": 6,
+   "active": 548,
    "candidate": 9,
    "covered": 6,
+   "repair": 5,
    "moved": 1
   },
   "repair": [
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 38,
+    "fails": 39,
     "error": "HTTP 404",
-    "next_try": "2026-12-27",
+    "next_try": "2026-12-28",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -537,9 +537,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 15,
+    "fails": 16,
     "error": "HTTP 404",
-    "next_try": "2026-12-27",
+    "next_try": "2026-12-28",
     "last_ok": "2026-12-06",
     "since": "2026-12-06",
     "moved_to": ""
@@ -578,18 +578,6 @@
     "next_try": "2026-12-16",
     "last_ok": "2026-12-07",
     "since": "2026-12-08",
-    "moved_to": ""
-   },
-   {
-    "name": "Roush Yates Engines",
-    "kind": "applicantpro",
-    "via": "list link (2026-11-12)",
-    "link": "https://roushyates.isolvedhire.com/jobs/",
-    "fails": 1,
-    "error": "HTTP 503",
-    "next_try": "2026-12-13",
-    "last_ok": "2026-12-13",
-    "since": "2026-12-13",
     "moved_to": ""
    }
   ],
@@ -674,7 +662,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-13",
+    "last_ok": "2026-12-14",
     "since": "",
     "moved_to": ""
    }
