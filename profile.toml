@@ -142,6 +142,26 @@ enabled = false
 # Sent on the first scan at or after this hour, Eastern time (scans run about every 3 hours)
 hour = 9
 
+[alerts]
+# Instant phone push (ntfy) after each scan for NEW postings that are either in the Fall 2027
+# co-op section within its drive limit, or score at least min_score in any section. Needs the
+# NTFY_TOPIC secret (NTFY_SERVER optional); sends nothing without it. The first run only
+# records what is already there (data/alerted.json) so you are not flooded. Separate from the
+# daily digest in [notify].
+enabled = true
+min_score = 70
+max_lines = 8
+keep_days = 60
+
+[junk]
+# Postings that are not for students are dropped before scoring. Whole-word, case-insensitive;
+# a trailing * means "starts with". Edit freely.
+# title: matched against the posting title only
+title = ["skillbridge", "skill bridge", "transitioning service member*", "high school", "postdoc*",
+         "postdoctoral", "post grad student"]
+# description: matched against the full description (keep these specific)
+description = ["skillbridge", "skill bridge", "transitioning service member*"]
+
 [ai]
 # Optional: a short written fit review by Claude for top matches.
 # Only runs if you add an ANTHROPIC_API_KEY secret (see README).

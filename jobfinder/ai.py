@@ -5,12 +5,16 @@ once and cached in data/ai_reviews.json, so the daily cost stays small.
 """
 from __future__ import annotations
 
+import datetime as dt
 import hashlib
 import json
 import os
 import re
+from pathlib import Path
 
 from .util import FetchError, post_json
+
+MODEL = "claude-haiku-5-5"  # current id; override with [ai] model in profile.toml
 
 
 def profile_summary(profile: dict) -> str:
@@ -50,10 +54,35 @@ need senior standing or graduate study. Respond with ONLY a JSON object, no othe
   "talking_point": "one resume item the student should lead with in this application"}}"""
 
 
-def review_jobs(jobs: list[dict], descriptions: dict, profile: dict, cache: dict) -> int:
+STATUS_FILE = Path(__file__).resolve().parent.parent / "data" / "ai_status.json"
+
+
+def write_status(state: str, message: str, cfg: dict, reviewed: int = 0, path: Path | None = None) -> None:
+    """data/ai_status.json: {state, message, model, reviewed_this_run, updated}. state is one of
+    "off" (disabled in profile.toml), "no_key" (ANTHROPIC_API_KEY not set), "ok", "error". The page
+    can fetch it to show why there are no AI reviews. Never raises."""
+    try:
+        p = path or STATUS_FILE
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps({
+            "state": state, "message": message, "model": cfg.get("model", MODEL),
+            "reviewed_this_run": reviewed,
+            "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}, indent=1), encoding="utf-8")
+    except OSError:
+        pass
+
+
+def review_jobs(jobs: list[dict], descriptions: dict, profile: dict, cache: dict,
+                status_path: Path | None = None) -> int:
     cfg = profile.get("ai", {})
     key = os.environ.get("ANTHROPIC_API_KEY")
-    if not key or not cfg.get("enabled", True):
+    if not cfg.get("enabled", True):
+        write_status("off", "AI reviews are off ([ai] enabled = false in profile.toml)", cfg, path=status_path)
+        return 0
+    if not key:
+        msg = "AI reviews skipped: ANTHROPIC_API_KEY not set"
+        print(msg)
+        write_status("no_key", msg, cfg, path=status_path)
         return 0
     ph = profile_hash(profile)
     limit = int(cfg.get("max_reviews_per_run", 20))
@@ -62,12 +91,13 @@ def review_jobs(jobs: list[dict], descriptions: dict, profile: dict, cache: dict
             if j["score"] >= floor and descriptions.get(j["key"])
             and cache.get(j["key"], {}).get("profile") != ph][:limit]
     done = 0
+    errored = ""
     for j in todo:
         prompt = PROMPT.format(profile=profile_summary(profile), company=j["company"], title=j["title"],
                                location=j["location"], description=descriptions[j["key"]][:6000])
         try:
             resp = post_json("https://api.anthropic.com/v1/messages", {
-                "model": cfg.get("model", "claude-haiku-5-5"),
+                "model": cfg.get("model", MODEL),
                 "max_tokens": 300,
                 "messages": [{"role": "user", "content": prompt}],
             }, headers={"x-api-key": key, "anthropic-version": "2023-06-01"}, timeout=60, retries=1)
@@ -82,5 +112,11 @@ def review_jobs(jobs: list[dict], descriptions: dict, profile: dict, cache: dict
             print(f"  AI review skipped for {j['company']} / {j['title']}: {e}")
             if "401" in str(e) or "403" in str(e):
                 print("  Check your ANTHROPIC_API_KEY secret.")
+                errored = "API key rejected (401/403)"
                 break
+            errored = errored or str(e)[:120]
+    if errored and not done:
+        write_status("error", f"AI reviews failed: {errored}", cfg, path=status_path)
+    else:
+        write_status("ok", f"{done} reviewed this run, {len(cache)} cached", cfg, reviewed=done, path=status_path)
     return done

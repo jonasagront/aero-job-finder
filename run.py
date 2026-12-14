@@ -527,6 +527,8 @@ def main() -> int:
         digest.prune(log, today)
         digest.save_log(NOTIFY_LOG, log)
     print(f"11) digest: {d['relevant']} new in curated tabs, {d['new']} new in all; delivery {why}")
+    # 11b) Instant ntfy alerts for new Fall co-ops near home / high scores (digest.run_alerts never raises)
+    print("11b) instant alerts: " + digest.run_alerts(final, profile.get("alerts", {}), DATA / "alerted.json", today, PAGE_URL))
 
     # 12) Discovery report, then the page and README
     disc_report = discover.report(found, today, probe_added + replaced, unsupported, disc_state, len(probe_names))
