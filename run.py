@@ -2,11 +2,14 @@
 engineering internship found (All opportunities).
 
 Run locally with:   python run.py
+Home PC fallback:   python run.py --workday-only   (reads only the Workday sources and writes
+                    data/workday_local.json, which the GitHub scan uses when Workday blocks it)
 GitHub Actions runs this about every 3 hours and publishes docs/index.html.
 """
 from __future__ import annotations
 
 import datetime as dt
+import argparse
 import json
 import os
 import re
@@ -49,6 +52,7 @@ PROGRAMS_STATE = DATA / "programs.json"
 AUDIT_FILE = DATA / "coverage_audit.json"
 NOTIFY_LOG = DATA / "notify_log.json"
 DIGEST_FILE = DATA / "digest_preview.md"
+WORKDAY_LOCAL_FILE = DATA / "workday_local.json"
 PAGE_URL = "https://jonasagront.github.io/aero-job-finder/"
 
 MAX_NEW_LOOKUPS = 500   # full-description lookups per run for list-only postings
@@ -87,7 +91,7 @@ def fill_in(dst: dict, src: dict) -> None:
             dst["posted_from"] = src.get("posted_from") or src.get("source", "")
 
 
-def main() -> int:
+def main(workday_only: bool = False, only: list[str] | None = None) -> int:
     t0 = time.time()
     minutes = lambda: (time.time() - t0) / 60  # noqa: E731
     now = dt.datetime.now(dt.timezone.utc)
@@ -127,6 +131,12 @@ def main() -> int:
         links to it, and their leads kept (see below)."""
         return matcher.is_aero_company(company) or matcher.is_motor_company(company)
 
+    def is_target(name: str) -> bool:
+        return wanted_co(re.sub(r"\s*\([^)]*\)$", "", name)) or wanted_co(name)
+
+    if workday_only:
+        return run_workday_only(sources_cfg, is_target, keep_fetch, max_age, only or [], now, t0)
+
     # Every engineering internship seen so far, for the Predicted tab (see history.py);
     # old copies of the lists are read into it once
     hist = history.load(HISTORY_FILE)
@@ -164,7 +174,7 @@ def main() -> int:
     sources_mod.DEADLINE = time.monotonic() - (time.time() - t0) + COLLECT_MINUTES * 60
     util.NO_WAIT_AFTER = sources_mod.DEADLINE  # past it, rate-limited requests aren't waited out
     sources_mod.MAX_AGE_DAYS = max_age  # Workday sites are read newest first down to this age
-    raw, status = fetch_all(scan_cfg, keep=keep_fetch)
+    raw, status = fetch_all(scan_cfg, keep=keep_fetch, is_target=is_target, found=found_names)
     for s in status:
         if s["name"] in found_names:
             s["kind"] += " (found automatically)"
@@ -174,6 +184,10 @@ def main() -> int:
     # when their scans keep failing
     for s in status:
         s["target"] = wanted_co(re.sub(r"\s*\([^)]*\)$", "", s["name"])) or wanted_co(s["name"])
+    # Workday sources the runner could not read: use the home PC's read (python run.py --workday-only)
+    from_home = pipeline.apply_workday_local(raw, status, load_json(WORKDAY_LOCAL_FILE, None), now)
+    if from_home:
+        print(f"   {len(from_home)} Workday sources read at home are used instead of the runner's failed read")
     print(f"   sources read in {minutes():.1f} min")
     n_thr = sum(1 for s in status if s.get("throttled"))
     for fam, times in util.breaker_report().items():
@@ -200,6 +214,7 @@ def main() -> int:
                                     if j.get("source_id") in lists), wanted_co, today)
     health_db = health.load(HEALTH_FILE)
     health.update(health_db, status, stamp)
+    pipeline.stamp_home_reads(status, health_db)
     cov = health.summary(status)
     print(f"   {len(raw)} postings read; {n_new} new career sites found for next time; sources: "
           + ", ".join(f"{v} {k}" for k, v in cov["counts"].items() if v))
@@ -555,5 +570,37 @@ def main() -> int:
     return 0
 
 
+def run_workday_only(sources_cfg: dict, is_target, keep_fetch, max_age: int, only: list[str],
+                     now: dt.datetime, t0: float) -> int:
+    """Read only the Workday sources (the configured ones and the career sites found automatically)
+    and write data/workday_local.json. Touches no other file: no page, history, seen or digest."""
+    found: dict = load_json(FOUND_FILE, {})
+    extra, _ = discover.as_sources(found, sources_cfg, now.date().isoformat())  # found is not saved
+    wd = sources_cfg.get("workday", []) + extra.get("workday", [])
+    found_names = {c["name"] for c in extra.get("workday", [])}
+    if only:
+        wd = [c for c in wd if any(o.lower() in c["name"].lower() for o in only)]
+    sources_mod.DEADLINE = time.monotonic() + COLLECT_MINUTES * 60
+    util.NO_WAIT_AFTER = sources_mod.DEADLINE
+    sources_mod.MAX_AGE_DAYS = max_age
+    raw, status = fetch_all({"workday": wd}, keep=keep_fetch, is_target=is_target, found=found_names, workday_only=True)
+    doc = pipeline.workday_local_doc(raw, status, now.isoformat(timespec="seconds"))
+    WORKDAY_LOCAL_FILE.parent.mkdir(parents=True, exist_ok=True)
+    tmp = WORKDAY_LOCAL_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(doc, indent=1, ensure_ascii=False), encoding="utf-8")
+    tmp.replace(WORKDAY_LOCAL_FILE)
+    n_ok = sum(1 for s in doc["sources"].values() if s["ok"])
+    n_full = sum(1 for s in doc["sources"].values() if s["ok"] and s["complete"])
+    print(f"Workday only: {n_ok}/{len(doc['sources'])} sources read ({n_full} complete), {len(raw)} postings, "
+          f"written to {WORKDAY_LOCAL_FILE.name} in {(time.time() - t0) / 60:.1f} min.")
+    return 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    ap = argparse.ArgumentParser(description="Internship scan (see the module docstring)")
+    ap.add_argument("--workday-only", action="store_true",
+                    help="read only the Workday sources and write data/workday_local.json (nothing else)")
+    ap.add_argument("--only", action="append", default=[], metavar="NAME",
+                    help="with --workday-only: only sources whose name contains NAME (repeatable, for testing)")
+    args = ap.parse_args()
+    sys.exit(main(workday_only=args.workday_only, only=args.only))

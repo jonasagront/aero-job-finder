@@ -350,5 +350,107 @@ class Programs(unittest.TestCase):
                 self.assertTrue(d.get("text"), p["name"])
 
 
+class WorkdayPacing(unittest.TestCase):
+    """Workday requests are paced, ordered target-first, and the breaker waits for 5 sites."""
+
+    def setUp(self):
+        for d in (util._streak, util._open_until, util._tripped, util._next, util._slow):
+            d.clear()
+
+    tearDown = setUp
+
+    def test_order_targets_first_found_last(self):
+        names = ["Zeta Found", "Other Co", "Northrop Grumman", "Boeing", "Alpha Found"]
+        tasks = [(n, "Workday", "workday", {}, None) for n in names] + [("Lever Co", "Lever", "lever", {}, None)]
+        out = sources.workday_order(tasks, is_target=lambda n: n in ("Northrop Grumman", "Boeing"),
+                                    found={"Zeta Found", "Alpha Found"})
+        self.assertEqual([t[0] for t in out],
+                         ["Northrop Grumman", "Boeing", "Other Co", "Zeta Found", "Alpha Found"])
+
+    def test_fetch_all_runs_workday_target_first(self):
+        order = []
+        def mk(n):
+            return (n, "Workday", "workday", {}, lambda: order.append(n) or [])
+        tasks = [mk("Found X"), mk("Plain"), mk("Target")]
+        with mock.patch.object(sources, "source_tasks", return_value=tasks), \
+                mock.patch.object(sources, "WD_WORKERS", 1):
+            sources.fetch_all({}, is_target=lambda n: n == "Target", found={"Found X"})
+        self.assertEqual(order, ["Target", "Plain", "Found X"])
+
+    def test_gap_is_randomized_per_host_and_global_slot_is_two(self):
+        sleeps = []
+        with mock.patch("time.sleep", sleeps.append), mock.patch("random.uniform", return_value=2.0):
+            u = "https://a.wd1.myworkdayjobs.com/wday/cxs/a/S/jobs"
+            util._wait_turn(u)      # first request: no wait
+            util._wait_turn(u)      # same host: waits the gap
+            util._wait_turn("https://b.wd5.myworkdayjobs.com/x")  # another host: no wait
+        self.assertEqual(len(sleeps), 1)
+        self.assertAlmostEqual(sleeps[0], 2.0, delta=0.2)
+        self.assertIs(util._slot(u), util._slot("https://zzz.wd3.myworkdaysite.com/x"))
+        self.assertEqual(util.WORKDAY_CONCURRENCY, 2)
+        self.assertEqual(util.WORKDAY_GAP, (1.0, 2.5))
+        self.assertIsNot(util._slot("https://boards-api.greenhouse.io/x"), util._slot(u))
+
+    def test_gap_range_used(self):
+        with mock.patch("random.uniform", return_value=1.7) as ru:
+            util._wait_turn("https://c.wd1.myworkdayjobs.com/x")
+        ru.assert_called_with(1.0, 2.5)
+
+    def test_retry_after_is_honoured_and_capped(self):
+        import io
+        import urllib.error
+        url = "https://q.wd1.myworkdayjobs.com/wday/cxs/q/S/jobs"
+        hdrs = {"Retry-After": "500"}
+        err = urllib.error.HTTPError(url, 429, "busy", hdrs, io.BytesIO(b""))
+        ok = mock.MagicMock()
+        ok.__enter__.return_value = ok
+        ok.read.return_value = b"{}"
+        ok.headers = {}
+        ok.status = 200
+        with mock.patch("urllib.request.urlopen", side_effect=[err, ok]), mock.patch("time.sleep"):
+            util.request(url, retries=2)
+        wait = util._next[ "q.wd1.myworkdayjobs.com"] - __import__("time").monotonic()
+        self.assertTrue(20 < wait < 36)  # honoured, but capped at 30 s (not 500)
+
+    def test_four_sites_do_not_trip_five_do(self):
+        def answers(n):
+            for _ in range(5):
+                for h in range(n):
+                    util.note_answer(f"https://t{h}.wd1.myworkdayjobs.com/x", 429)
+        answers(4)
+        self.assertFalse(util.throttled("https://t0.wd1.myworkdayjobs.com/x"))
+        answers(5)
+        self.assertTrue(util.throttled("https://t0.wd1.myworkdayjobs.com/x"))
+        self.assertGreater(util.breaker_wait("https://t0.wd1.myworkdayjobs.com/x"), 0)
+
+    def test_throttled_sources_are_read_again_after_cool_off(self):
+        calls = {"n": 0}
+
+        def flaky():
+            calls["n"] += 1
+            if calls["n"] == 1:
+                raise util.Throttled("Workday is rate-limiting", 429)
+            return [{"title": "Intern", "url": "u"}]
+        tasks = [("Acme", "Workday", "workday", {}, flaky)]
+        with mock.patch.object(sources, "source_tasks", return_value=tasks), \
+                mock.patch.object(sources, "breaker_wait", return_value=1.0), \
+                mock.patch("time.sleep") as sl:
+            jobs, status = sources.fetch_all({})
+        self.assertEqual(calls["n"], 2)
+        self.assertTrue(status[0]["ok"])
+        self.assertEqual(len(jobs), 1)
+        sl.assert_called_once()
+
+    def test_no_retry_when_deadline_is_near(self):
+        tasks = [("Acme", "Workday", "workday", {}, lambda: (_ for _ in ()).throw(util.Throttled("x", 429)))]
+        with mock.patch.object(sources, "source_tasks", return_value=tasks), \
+                mock.patch.object(sources, "breaker_wait", return_value=200.0), \
+                mock.patch.object(sources, "DEADLINE", __import__("time").monotonic() + 100), \
+                mock.patch("time.sleep") as sl:
+            _, status = sources.fetch_all({})
+        sl.assert_not_called()
+        self.assertTrue(status[0]["throttled"])
+
+
 if __name__ == "__main__":
     unittest.main()

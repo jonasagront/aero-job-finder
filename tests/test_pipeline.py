@@ -6,6 +6,7 @@ import sys
 import tomllib
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -316,6 +317,100 @@ class Health(unittest.TestCase):
         health.update(db, st, "2026-11-17T20:00:00+00:00")
         self.assertEqual(st[0]["state"], "stale")
         self.assertEqual(st[0]["last_success"], "2026-11-15T15:00:00+00:00")
+
+
+def _wd_status(name, ok=True, complete=True, kind="Workday", **kw):
+    return {"name": name, "kind": kind, "ok": ok, "complete": complete, "count": 0, "error": "", "notes": [], **kw}
+
+
+class WorkdayLocal(unittest.TestCase):
+    NOW = dt.datetime(2026, 12, 14, 12, 0, tzinfo=dt.timezone.utc)
+
+    def local(self, hours_ago=2, **srcs):
+        at = (self.NOW - dt.timedelta(hours=hours_ago)).isoformat(timespec="seconds")
+        return {"scanned_at": at, "host": "home-pc", "sources": srcs}
+
+    def post(self, title, src):
+        return {"company": src, "title": title, "url": f"https://x/{title}", "source_id": src}
+
+    def test_doc_shape(self):
+        raw = [self.post("A", "Acme"), self.post("B", "Acme")]
+        status = [_wd_status("Acme"), _wd_status("Down", ok=False, error="HTTP 429")]
+        doc = pipeline.workday_local_doc(raw, status, "2026-12-14T10:00:00+00:00")
+        self.assertEqual(set(doc), {"scanned_at", "host", "sources"})
+        self.assertEqual(doc["host"], "home-pc")
+        self.assertEqual(doc["sources"]["Acme"]["postings"], raw)
+        self.assertEqual(set(doc["sources"]["Acme"]), {"ok", "complete", "postings", "error"})
+        self.assertFalse(doc["sources"]["Down"]["ok"])
+        self.assertEqual(doc["sources"]["Down"]["error"], "HTTP 429")
+
+    def test_failed_source_uses_home_read(self):
+        raw = [self.post("Keep", "Fine")]
+        status = [_wd_status("Fine"), _wd_status("Acme", ok=False, error="HTTP 429", throttled=True)]
+        loc = self.local(Acme={"ok": True, "complete": True, "postings": [self.post("Intern", "Acme")], "error": ""})
+        used = pipeline.apply_workday_local(raw, status, loc, self.NOW)
+        self.assertEqual(used, ["Acme"])
+        self.assertEqual([j["title"] for j in raw], ["Keep", "Intern"])
+        st = status[1]
+        self.assertTrue(st["ok"] and st["complete"])
+        self.assertEqual(st["count"], 1)
+        self.assertNotIn("throttled", st)
+        self.assertIn("read from home PC at 2026-12-14 10:00", st["notes"][0])
+        # health marks it ok, and the last-success dates are the home scan's
+        db = {}
+        health.update(db, status, "2026-12-14T12:00:00+00:00")
+        pipeline.stamp_home_reads(status, db)
+        self.assertEqual(st["state"], "ok")
+        self.assertEqual(st["last_success"], "2026-12-14T10:00:00+00:00")
+        self.assertEqual(db["Acme"]["last_complete"], "2026-12-14T10:00:00+00:00")
+
+    def test_runner_result_preferred(self):
+        raw = [self.post("Runner", "Acme")]
+        status = [_wd_status("Acme", count=1)]
+        loc = self.local(Acme={"ok": True, "complete": True, "postings": [self.post("Home", "Acme")], "error": ""})
+        self.assertEqual(pipeline.apply_workday_local(raw, status, loc, self.NOW), [])
+        self.assertEqual(raw[0]["title"], "Runner")
+
+    def test_old_or_failed_home_read_ignored(self):
+        status = [_wd_status("Acme", ok=False)]
+        good = {"ok": True, "complete": True, "postings": [self.post("Home", "Acme")], "error": ""}
+        self.assertEqual(pipeline.apply_workday_local([], status, self.local(hours_ago=31, Acme=good), self.NOW), [])
+        bad = {"ok": False, "complete": False, "postings": [], "error": "x"}
+        self.assertEqual(pipeline.apply_workday_local([], status, self.local(Acme=bad), self.NOW), [])
+        self.assertEqual(pipeline.apply_workday_local([], status, None, self.NOW), [])
+        self.assertFalse(status[0]["ok"])
+
+    def test_partial_runner_read_replaced_by_complete_home_read(self):
+        raw = [self.post("Part", "Acme")]
+        status = [_wd_status("Acme", complete=False, kind="Workday (found automatically)")]
+        loc = self.local(Acme={"ok": True, "complete": True, "postings": [self.post("Full", "Acme"), self.post("Full2", "Acme")], "error": ""})
+        self.assertEqual(pipeline.apply_workday_local(raw, status, loc, self.NOW), ["Acme"])
+        self.assertEqual([j["title"] for j in raw], ["Full", "Full2"])
+
+    def test_workday_only_writes_only_its_file(self):
+        import json
+        import tempfile
+        import run
+        fake_raw = [self.post("Intern", "Acme")]
+        fake_status = [_wd_status("Acme", count=1), _wd_status("Down", ok=False, error="HTTP 429")]
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "data" / "workday_local.json"
+            with mock.patch.object(run, "WORKDAY_LOCAL_FILE", out), \
+                    mock.patch.object(run, "FOUND_FILE", Path(d) / "none.json"), \
+                    mock.patch.object(run.sources_mod, "DEADLINE", None), \
+                    mock.patch.object(run.sources_mod, "MAX_AGE_DAYS", 0), \
+                    mock.patch.object(run.util, "NO_WAIT_AFTER", None), \
+                    mock.patch.object(run, "fetch_all", return_value=(fake_raw, fake_status)) as fa:
+                rc = run.run_workday_only({"workday": [{"name": "Acme", "host": "a.wd1.myworkdayjobs.com", "site": "S"}]},
+                                          lambda n: True, lambda t, loc=None: True, 0,
+                                          [], self.NOW, __import__("time").time())
+            self.assertEqual(rc, 0)
+            self.assertTrue(fa.call_args.kwargs["workday_only"])
+            doc = json.loads(out.read_text(encoding="utf-8"))
+            self.assertEqual(sorted(doc), ["host", "scanned_at", "sources"])
+            self.assertEqual(doc["host"], "home-pc")
+            self.assertEqual(doc["sources"]["Acme"]["postings"], fake_raw)
+            self.assertEqual(sorted(p.name for p in Path(d).rglob("*") if p.is_file()), ["workday_local.json"])
 
 
 if __name__ == "__main__":

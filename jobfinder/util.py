@@ -30,50 +30,58 @@ class Throttled(FetchError):
     request was skipped. Not the site's fault: it doesn't count as the source failing."""
 
 
-# Hosts that rate-limit busy scans (HTTP 429): at most this many requests at once, spaced at
-# least this many seconds apart, per host. Workday's limit is per company site; reading a
-# big site to its last page is fine at this pace. The gap doubles (up to 3 s) after a 429.
-PACED = {"myworkdayjobs.com": (3, 0.35), "myworkdaysite.com": (3, 0.35)}
+# Workday rate-limits busy scans (HTTP 429), so all Workday requests (every company site) go
+# through one small limiter: at most WORKDAY_CONCURRENCY in flight at once across the whole
+# run, and a random WORKDAY_GAP seconds between two requests to the same host. After a 429
+# the host's gap is multiplied (up to 2x). The gap is waited out before taking a slot, so
+# sleeping requests never hold one.
+WORKDAY_CONCURRENCY = 2
+WORKDAY_GAP = (1.0, 2.5)
+RETRY_AFTER_CAP = {"Workday": 30.0}  # longest Retry-After honoured per hiring system (others: 60)
 
 _slots: dict[str, threading.BoundedSemaphore] = {}
 _slots_lock = threading.Lock()
-_gap: dict[str, float] = {}
-_next: dict[str, float] = {}
-
-
-def _paced(host: str):
-    return next((v for suffix, v in PACED.items() if host == suffix or host.endswith("." + suffix)), None)
+_next: dict[str, float] = {}      # host -> monotonic time its next request may start
+_slow: dict[str, float] = {}      # host -> gap multiplier after 429s
+_wd_slot = threading.BoundedSemaphore(WORKDAY_CONCURRENCY)
 
 
 def _slot(url: str) -> threading.BoundedSemaphore:
+    """The semaphore a request to url runs inside: one global one for Workday, else per host."""
     host = urlparse(url).netloc.lower()
+    if _family(host) == "Workday":
+        return _wd_slot
     with _slots_lock:
         if host not in _slots:
-            p = _paced(host)
-            _slots[host] = threading.BoundedSemaphore(p[0] if p else PER_HOST)
-            if p:
-                _gap[host] = p[1]
+            _slots[host] = threading.BoundedSemaphore(PER_HOST)
         return _slots[host]
 
 
 def _wait_turn(url: str) -> None:
+    """Sleep until this host's randomized gap since its previous request has passed (Workday)."""
     host = urlparse(url).netloc.lower()
-    if host not in _gap:
+    if _family(host) != "Workday":
         return
     with _slots_lock:
         now = time.monotonic()
         at = max(now, _next.get(host, 0.0))
-        _next[host] = at + _gap[host]
+        _next[host] = at + random.uniform(*WORKDAY_GAP) * _slow.get(host, 1.0)
     if at > now:
         time.sleep(at - now)
 
 
 def _slow_down(url: str) -> None:
     host = urlparse(url).netloc.lower()
-    with _slots_lock:
-        if host in _gap:
-            _gap[host] = min(3.0, _gap[host] * 2)
+    if _family(host) == "Workday":
+        with _slots_lock:
+            _slow[host] = min(2.0, _slow.get(host, 1.0) * 1.5)
 
+
+def _hold_host(url: str, seconds: float) -> None:
+    """The host asked us to wait (Retry-After): no request to it starts before then."""
+    host = urlparse(url).netloc.lower()
+    with _slots_lock:
+        _next[host] = max(_next.get(host, 0.0), time.monotonic() + seconds)
 
 def backoff(attempt: int, cap: float = 30.0) -> float:
     """Seconds to wait before retry number attempt+1: 1.5, 3, 6, 12... plus jitter."""
@@ -87,10 +95,12 @@ def backoff(attempt: int, cap: float = 30.0) -> float:
 # throttled answers in a row (429/503) from at least TRIP_HOSTS different sites of one
 # hiring system, its requests fail at once (Throttled) for COOL_OFF seconds; then requests
 # go through again, and one more throttled answer trips it straight back. Any good answer
-# from that system resets the count.
+# from that system resets the count. (TRIP_HOSTS is 5 since the pacing above: a few sites
+# throttling is normal, five different ones in a row means the machine itself is limited.
+# fetch_all waits out the cool-off and re-reads the skipped sources while time allows.)
 FAMILIES = {"myworkdayjobs.com": "Workday", "myworkdaysite.com": "Workday"}
 TRIP_AFTER = 10
-TRIP_HOSTS = 3
+TRIP_HOSTS = 5
 COOL_OFF = 240.0
 _streak: dict[str, list[str]] = {}    # family -> hosts of the throttled answers in a row
 _open_until: dict[str, float] = {}    # family -> monotonic time its requests resume
@@ -131,6 +141,12 @@ def note_answer(url: str, code: int) -> None:
             _open_until[fam] = 0.0
 
 
+def breaker_wait(url: str) -> float:
+    """Seconds until url's hiring system's breaker closes again (0 when it isn't open)."""
+    fam = _family(url)
+    return max(0.0, _open_until.get(fam, 0.0) - time.monotonic()) if fam else 0.0
+
+
 def breaker_report() -> dict[str, int]:
     """{hiring system: times its breaker tripped this run}."""
     return dict(_tripped)
@@ -156,8 +172,8 @@ def request(url: str, method: str = "GET", data=None, headers: dict | None = Non
             raise _throttled_error(url)
         try:
             req = urllib.request.Request(url, data=body, headers=hdrs, method=method)
+            _wait_turn(url)
             with _slot(url):
-                _wait_turn(url)
                 with urllib.request.urlopen(req, timeout=timeout) as resp:
                     raw = resp.read()
                     if resp.headers.get("Content-Encoding") == "gzip":
@@ -177,8 +193,13 @@ def request(url: str, method: str = "GET", data=None, headers: dict | None = Non
                 if NO_WAIT_AFTER is not None and time.monotonic() > NO_WAIT_AFTER:
                     break  # past the collect phase: not worth waiting out
                 if attempt < retries:  # busy or rate limited: wait as asked, then retry
-                    wait = e.headers.get("Retry-After", "")
-                    time.sleep(min(60, int(wait)) if wait.isdigit() else backoff(attempt + 2))
+                    wait = e.headers.get("Retry-After", "") if e.headers else ""
+                    cap = RETRY_AFTER_CAP.get(_family(url) or "", 60.0)
+                    secs = min(cap, float(wait)) if wait.strip().isdigit() else min(cap, backoff(attempt + 2))
+                    if _family(url):
+                        _hold_host(url, secs)  # the retry's turn (and everyone else's) waits for it
+                    else:
+                        time.sleep(secs)
                     continue
         except Exception as e:  # timeouts, DNS, bad SSL...
             last = FetchError(str(e) or e.__class__.__name__)

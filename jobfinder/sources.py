@@ -28,7 +28,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from .util import (FetchError, Throttled, _slot, _wait_turn, get_json, html_to_text, note_answer, parse_ats_url,
+from .util import (FetchError, Throttled, _slot, _wait_turn, breaker_wait, get_json, html_to_text, note_answer, parse_ats_url,
                    post_json, request, strip_tracking, throttled)
 
 
@@ -2074,15 +2074,37 @@ def run_source(name: str, label: str, fn) -> tuple[list[dict], dict]:
     return jobs, st
 
 
-def fetch_all(cfg: dict, keep=_keep_all, workers: int = 8) -> tuple[list[dict], list[dict]]:
+WD_WORKERS = 6         # Workday sources read at once (the limiter in util.py lets only 2 requests fly)
+WD_RETRY_PASSES = 2    # times the throttled Workday sources are re-read after the breaker's cool-off
+WD_RETRY_MIN_LEFT = 150  # seconds that must remain before the collect deadline to bother retrying
+
+
+def workday_order(tasks: list, is_target=None, found=()) -> list:
+    """The Workday tasks, important ones first: employers we target (is_target(name)), then the
+    other configured sites, then career sites found automatically. Stable within each group."""
+    def rank(t):
+        if t[0] in found:
+            return 2
+        return 0 if is_target and is_target(t[0]) else 1
+    return sorted((t for t in tasks if t[1] == "Workday"), key=rank)
+
+
+def fetch_all(cfg: dict, keep=_keep_all, workers: int = 8, is_target=None, found=(),
+              workday_only: bool = False) -> tuple[list[dict], list[dict]]:
     """Returns (jobs, source_status). One broken source never stops the rest.
     keep(title) lets sites that need one request per posting skip unwanted titles.
     Each status says ok (the request worked), complete (nothing cut it short), the
-    error or notes, and the career-site link to check by hand."""
+    error or notes, and the career-site link to check by hand.
+
+    Workday sources run in their own pool (so a slow, paced Workday scan doesn't hold up the
+    others), target employers first and automatically found sites last (see workday_order).
+    Workday sources the breaker skipped are re-read after its cool-off while time allows."""
     tasks = source_tasks(cfg, keep)
-    # Workday, Oracle and Eightfold sites take longest, so they start first
-    slow = {"Workday": 0, "Oracle": 1, "Eightfold": 1, "SuccessFactors": 1, "Phenom": 2, "iCIMS": 2}
-    tasks.sort(key=lambda t: slow.get(t[1], 3))
+    wd = workday_order(tasks, is_target, found)
+    # Oracle and Eightfold sites take longest, so they start first
+    slow = {"Oracle": 1, "Eightfold": 1, "SuccessFactors": 1, "Phenom": 2, "iCIMS": 2}
+    rest = [] if workday_only else sorted((t for t in tasks if t[1] != "Workday"), key=lambda t: slow.get(t[1], 3))
+    tasks = wd + rest
 
     def run(task):
         name, label, kind, entry, fn = task
@@ -2091,20 +2113,39 @@ def fetch_all(cfg: dict, keep=_keep_all, workers: int = 8) -> tuple[list[dict], 
         st["careers"] = board_url(kind, entry) if kind else ""
         return got, st
 
-    jobs, status = [], []
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        # Logged as each source finishes, so a slow one is easy to spot
-        for fut in as_completed([pool.submit(run, t) for t in tasks]):
-            got, st = fut.result()
-            jobs.extend(got)
-            status.append(st)
-            mark = "ok " if st["ok"] and st["complete"] else "prt" if st["ok"] else "ERR"
-            print(f"  [{mark}] {st['name']:<45} {st['count']:>5} jobs {st['seconds']:>6}s  "
-                  f"{st['error'] or '; '.join(st['notes'])[:120]}", flush=True)
-    order = {t[0]: i for i, t in enumerate(tasks)}
-    status.sort(key=lambda s: order.get(s["name"], 0))
-    return jobs, status
+    def log(st):
+        mark = "ok " if st["ok"] and st["complete"] else "prt" if st["ok"] else "ERR"
+        print(f"  [{mark}] {st['name']:<45} {st['count']:>5} jobs {st['seconds']:>6}s  "
+              f"{st['error'] or '; '.join(st['notes'])[:120]}", flush=True)
 
+    results: dict[str, tuple[list[dict], dict]] = {}
+    with ThreadPoolExecutor(max_workers=workers) as pool, ThreadPoolExecutor(max_workers=WD_WORKERS) as wd_pool:
+        # Logged as each source finishes, so a slow one is easy to spot
+        futs = [wd_pool.submit(run, t) for t in wd] + [pool.submit(run, t) for t in rest]
+        for fut in as_completed(futs):
+            got, st = fut.result()
+            results[st["name"]] = (got, st)
+            log(st)
+        # Throttled Workday sources: wait out the breaker's cool-off, then read them again
+        by_name = {t[0]: t for t in wd}
+        for n_pass in range(WD_RETRY_PASSES):
+            again = [by_name[n] for n, (_, st) in results.items() if n in by_name and st.get("throttled")]
+            if not again:
+                break
+            wait = breaker_wait("https://x.wd1.myworkdayjobs.com/") + 5
+            if DEADLINE is not None and time.monotonic() + wait + WD_RETRY_MIN_LEFT > DEADLINE:
+                break
+            print(f"  Workday throttled {len(again)} sources: waiting {wait:.0f} s, then reading them again "
+                  f"(pass {n_pass + 1})", flush=True)
+            time.sleep(wait)
+            for fut in as_completed([wd_pool.submit(run, t) for t in again]):
+                got, st = fut.result()
+                results[st["name"]] = (got, st)
+                log(st)
+    order = {t[0]: i for i, t in enumerate(tasks)}
+    status = sorted((st for _, st in results.values()), key=lambda s: order.get(s["name"], 0))
+    jobs = [j for _, (got, _) in sorted(results.items(), key=lambda kv: order.get(kv[0], 0)) for j in got]
+    return jobs, status
 
 # ------------------------------------------------------------ fill in descriptions
 
@@ -2238,9 +2279,8 @@ def _answer(url: str, accept: str = "application/json") -> tuple[int, str]:
         return 0, ""  # its hiring system is rate-limiting the run: unclear, like a timeout
     req = urllib.request.Request(url, headers={**_PAGE_HEADERS, "Accept": accept, "Accept-Encoding": "identity"})
     try:
-        with _slot(url):
-            _wait_turn(url)  # same pacing as request() on sites that rate-limit
-        with urllib.request.urlopen(req, timeout=20) as resp:
+        _wait_turn(url)  # same pacing as request() on sites that rate-limit
+        with _slot(url), urllib.request.urlopen(req, timeout=20) as resp:
             note_answer(url, resp.status)
             return resp.status, resp.read(200_000).decode("utf-8", "replace")
     except urllib.error.HTTPError as e:

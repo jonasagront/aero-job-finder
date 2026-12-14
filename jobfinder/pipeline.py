@@ -251,3 +251,80 @@ def merge(scored: list[dict], old: dict[str, dict], states: dict[str, str], seen
             final.append(j)
         # else: missing from a complete scan of a working source (closed), or a source no longer read
     return [j for j in final if not too_old(j, today, max_age)]
+
+
+# ---------------------------------------------------------------- Workday read at home
+# The GitHub runner is often rate-limited by Workday; `python run.py --workday-only` on the
+# owner's PC writes data/workday_local.json (see workday_local_doc), and a full scan uses it for
+# Workday sources the runner couldn't read.
+LOCAL_MAX_HOURS = 30   # a home read older than this isn't used
+
+
+def workday_local_doc(raw: list[dict], status: list[dict], scanned_at: str, host: str = "home-pc") -> dict:
+    """The data/workday_local.json document: {"scanned_at", "host", "sources": {name: {"ok",
+    "complete", "postings": [raw postings], "error"}}} for the Workday sources just read."""
+    by: dict[str, list[dict]] = {}
+    for j in raw:
+        by.setdefault(j.get("source_id", ""), []).append(j)
+    return {"scanned_at": scanned_at, "host": host,
+            "sources": {s["name"]: {"ok": bool(s["ok"]), "complete": bool(s["ok"] and s.get("complete", True)),
+                                    "postings": by.get(s["name"], []) if s["ok"] else [],
+                                    "error": s.get("error", "")}
+                        for s in status}}
+
+
+def _age_hours(then: str, now: dt.datetime) -> float:
+    try:
+        t = dt.datetime.fromisoformat(then)
+    except (TypeError, ValueError):
+        return 1e9
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=dt.timezone.utc)
+    return (now - t).total_seconds() / 3600
+
+
+def apply_workday_local(raw: list[dict], status: list[dict], local: dict | None, now: dt.datetime,
+                        max_hours: float = LOCAL_MAX_HOURS) -> list[str]:
+    """For each Workday source this run couldn't read (failed, throttled, or cut short while the
+    home read was complete), swap in the home PC's postings from `local` when it's under
+    max_hours old. Edits raw and status in place; returns the names replaced. A source the
+    runner read fine is never touched."""
+    if not local or not isinstance(local.get("sources"), dict):
+        return []
+    at = local.get("scanned_at", "")
+    if _age_hours(at, now) > max_hours or _age_hours(at, now) < -1:
+        return []
+    used = []
+    for s in status:
+        if not str(s.get("kind", "")).startswith("Workday") or s.get("waiting"):
+            continue
+        mine = local["sources"].get(s["name"])
+        if not mine or not mine.get("ok"):
+            continue
+        runner_ok = s["ok"] and s.get("complete", True)
+        if runner_ok or (s["ok"] and not mine.get("complete")):
+            continue  # the runner read it fine, or the home read isn't any better than its partial one
+        raw[:] = [j for j in raw if j.get("source_id") != s["name"]]
+        posts = [dict(j, source_id=s["name"]) for j in mine.get("postings", [])]
+        raw.extend(posts)
+        when = at[:16].replace("T", " ") + " UTC"
+        s.update(ok=True, complete=bool(mine.get("complete", True)), count=len(posts), error="",
+                 notes=[f"read from home PC at {when}"], from_home=at,
+                 interns=sum(1 for j in posts if re.search(r"(?i)intern|co-?op|student", j.get("title", ""))))
+        s.pop("throttled", None)
+        used.append(s["name"])
+    return used
+
+
+def stamp_home_reads(status: list[dict], health_db: dict) -> None:
+    """After health.update: a source read at home was last read then, not now."""
+    for s in status:
+        at = s.get("from_home")
+        if not at:
+            continue
+        s["last_success"] = at
+        rec = health_db.get(s["name"], {})
+        rec["last_success"] = at
+        if s.get("complete", True):
+            s["last_complete"] = at
+            rec["last_complete"] = at
