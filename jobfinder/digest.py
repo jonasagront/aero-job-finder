@@ -227,6 +227,114 @@ def prune(log: dict, today: str) -> None:
     log["sent"] = {k: v for k, v in log["sent"].items() if v >= cut}
 
 
+# ---------------------------------------------------------------- instant alerts
+# A separate, immediate ntfy push after each scan (see [alerts] in profile.toml). Independent of the
+# daily digest: its own state file, data/alerted.json, and it only needs NTFY_TOPIC.
+
+ALERT_KEEP_DAYS = 60
+SITE = "https://jonasagront.github.io/aero-job-finder/"
+
+
+def alert_matches(jobs: list[dict], min_score: int = 70) -> list[dict]:
+    """Live postings worth an instant alert, best first: in the Fall co-op section with a drive time
+    (so within its limit; remote ones have none), or scoring min_score or more in any curated section."""
+    out = []
+    for j in jobs:
+        if j.get("stale"):
+            continue
+        tracks = j.get("tracks") or {}
+        fall = (tracks.get("fall") or {}).get("drive_min")
+        best = max((t.get("score", 0) for k, t in tracks.items() if k != "all"), default=0)
+        if fall is not None or best >= min_score:
+            out.append({"job": j, "fall": fall is not None, "drive": fall, "score": best})
+    out.sort(key=lambda m: (not m["fall"], m["drive"] if m["fall"] else 0, -m["score"]))
+    return out
+
+
+def _alert_keys(j: dict) -> list[str]:
+    return [j["key"]] + list(j.get("aka") or [])
+
+
+def build_alert(new: list[dict], max_lines: int = 8, page_url: str = SITE) -> dict:
+    """The push for these alert_matches() entries: title, body, click URL, priority, tags."""
+    nf = sum(1 for m in new if m["fall"])
+    no = len(new) - nf
+    s = lambda n: "" if n == 1 else "s"  # noqa: E731
+    if nf and no:
+        title = f"{nf} new co-op{s(nf)} near home, {no} strong match{'es' if no != 1 else ''}"
+    elif nf:
+        title = f"{nf} new co-op{s(nf)} near home"
+    else:
+        title = f"{no} new strong match{'es' if no != 1 else ''}"
+    lines = []
+    for m in new[:max_lines]:
+        j = m["job"]
+        city = (j.get("location") or "").split(";")[0].split(",")[0].strip()
+        parts = [f"{j.get('company', '')} — {j.get('title', '')}"]
+        if city:
+            parts.append(city)
+        if m["drive"] is not None:
+            parts.append(f"~{m['drive']} min")
+        else:
+            parts.append(f"score {m['score']}")
+        lines.append(" · ".join(parts))
+    if len(new) > max_lines:
+        lines.append(f"+{len(new) - max_lines} more")
+    return {"title": title, "body": "\n".join(lines),
+            "click": f"{page_url}#fall-co-ops" if nf else page_url,
+            "priority": "high" if nf else "default",
+            "tags": "airplane,house" if nf else "airplane,star"}
+
+
+def _send_alert(topic: str, server: str, a: dict) -> None:
+    _post(f"{server.rstrip('/')}/{topic}", a["body"].encode("utf-8"),
+          {"Title": a["title"].encode("ascii", "replace").decode(), "Click": a["click"],
+           "Priority": a["priority"], "Tags": a["tags"]})
+
+
+def run_alerts(jobs: list[dict], cfg: dict, path: Path, today: str, page_url: str = SITE, send=None) -> str:
+    """One alert pass after a scan. Returns a one-line status for the log. Never raises.
+
+    No NTFY_TOPIC: does nothing (state untouched, so setting it later still seeds quietly first).
+    No data/alerted.json yet: records everything matching now and sends nothing.
+    A failed send leaves the postings un-alerted so the next scan retries."""
+    try:
+        if not cfg.get("enabled", False):
+            return "off ([alerts] enabled = false)"
+        topic = os.environ.get("NTFY_TOPIC")
+        if not topic:
+            return "skipped (NTFY_TOPIC not set)"
+        matches = alert_matches(jobs, int(cfg.get("min_score", 70)))
+        try:
+            state = json.loads(path.read_text(encoding="utf-8"))
+            first = not isinstance(state.get("alerted"), dict)
+        except (FileNotFoundError, ValueError, AttributeError):
+            state, first = {}, True
+        seen = {} if first else state["alerted"]
+        new = [m for m in matches if not any(k in seen for k in _alert_keys(m["job"]))]
+        sent = False
+        if new and not first:
+            a = build_alert(new, int(cfg.get("max_lines", 8)), page_url)
+            try:
+                (send or _send_alert)(topic, os.environ.get("NTFY_SERVER") or "https://ntfy.sh", a)
+                sent = True
+            except Exception as e:  # noqa: BLE001 - never fail the scan
+                return f"send failed ({e.__class__.__name__}); will retry next scan"
+        if first or sent:
+            for m in new:
+                for k in _alert_keys(m["job"]):
+                    seen.setdefault(k, today)
+        cut = (dt.date.fromisoformat(today) - dt.timedelta(days=int(cfg.get("keep_days", ALERT_KEEP_DAYS)))).isoformat()
+        seen = {k: v for k, v in seen.items() if v >= cut}
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"alerted": seen}, indent=1, ensure_ascii=False), encoding="utf-8")
+        if first:
+            return f"first run: recorded {len(new)} current matches, sent nothing"
+        return f"sent {len(new)} new" if sent else "no new matches"
+    except Exception as e:  # noqa: BLE001
+        return f"error ({e.__class__.__name__})"
+
+
 def main() -> int:
     """Print the digest the latest scan would send, from data/ (sends nothing)."""
     root = Path(__file__).resolve().parent.parent

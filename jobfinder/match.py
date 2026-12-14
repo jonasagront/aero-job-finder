@@ -229,6 +229,10 @@ class Matcher:
         self.majors = {k.lower(): v for k, v in rel.get("majors", {}).items()}
         self.exclude = compile_terms(rel.get("exclude", {}).get("title", []))
         self.exclude_always = compile_terms(rel.get("exclude", {}).get("title_always", []))
+        # Postings that aren't for students (DoD SkillBridge, high-school programs...): [junk] in profile.toml
+        junk = profile.get("junk", {})
+        self.junk_title = compile_terms(junk.get("title", []))
+        self.junk_text = compile_terms(junk.get("description", []))
 
         self.skills = []
         for s in profile.get("skill", []):
@@ -655,6 +659,10 @@ class Matcher:
         t = title.lower()
         d = desc.lower()
         full = f"{t}\n{d}"
+
+        junk_hit = hits(self.junk_title, t) or hits(self.junk_text, d)
+        if junk_hit:
+            return None, f"not for students ({junk_hit[0]})"
 
         istatus, inote = self.intern_status(title, desc, job.get("emp_type") or "")
         if istatus == "no":
