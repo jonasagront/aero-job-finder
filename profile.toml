@@ -159,8 +159,9 @@ keep_days = 60
 # title: matched against the posting title only
 title = ["skillbridge", "skill bridge", "transitioning service member*", "high school", "postdoc*",
          "postdoctoral", "post grad student"]
-# description: matched against the full description (keep these specific)
-description = ["skillbridge", "skill bridge", "transitioning service member*"]
+# description: matched against the full description (keep these specific: company boilerplate
+# often mentions SkillBridge on ordinary internships, so only the title list catches that word)
+description = ["transitioning service member*"]
 
 [ai]
 # Optional: a short written fit review by Claude for top matches.
