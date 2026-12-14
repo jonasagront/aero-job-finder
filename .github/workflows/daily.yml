@@ -65,6 +65,26 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Restore scan state (history + descriptions) from the scan-state branch
+        run: |
+          # The two big state files live on an orphan branch with ONE commit that is force-pushed
+          # every scan, so the repo does not grow by ~19 MB per scan. Branch absent (first deploy):
+          # the copies still tracked on main are used.
+          if git ls-remote --exit-code --heads origin scan-state > /dev/null; then
+            git fetch --depth=1 origin scan-state
+            for f in history.json descriptions.json; do
+              if git cat-file -e "FETCH_HEAD:data/$f" 2> /dev/null; then
+                git show "FETCH_HEAD:data/$f" > "data/$f"
+                echo "Restored data/$f from scan-state."
+              fi
+            done
+          else
+            echo "No scan-state branch yet: using the files on main."
+          fi
+          if [ ! -s data/history.json ]; then
+            echo "::error::data/history.json missing and no scan-state branch. Refusing to scan from scratch."
+            exit 1
+          fi
       - name: Check the scan's rules (age limit, pagination, merging)
         run: python -m unittest discover tests
 
@@ -91,10 +111,33 @@ jobs:
         run: |
           git config user.name "job-scan-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # 1) State files -> orphan branch scan-state, a single fresh commit, force-pushed.
+          idx="$(mktemp -u)"
+          for f in history.json descriptions.json; do
+            if [ -s "data/$f" ]; then
+              blob=$(git hash-object -w "data/$f")
+              GIT_INDEX_FILE="$idx" git update-index --add --cacheinfo "100644,$blob,data/$f"
+            fi
+          done
+          tree=$(GIT_INDEX_FILE="$idx" git write-tree)
+          commit=$(git commit-tree "$tree" -m "Scan state $(date -u +%Y-%m-%dT%H:%MZ)")
+          git push --force origin "$commit:refs/heads/scan-state"
+
+          # 2) Everything else -> main, as before. The state files are untracked on main
+          #    (and in .gitignore) so they never get committed there again.
+          git rm -r --cached --ignore-unmatch -q data/history.json data/descriptions.json
           git add docs data README.md
           if git diff --staged --quiet; then
             echo "No changes today."
           else
             git commit -m "Job scan $(date -u +%Y-%m-%d)"
-            git push || (git pull --rebase && git push)
+            # The home PC also pushes (data/workday_local.json), so retry after rebasing.
+            for i in 1 2 3; do
+              if git push; then ok=1; break; fi
+              echo "Push rejected (try $i); rebasing."
+              git pull --rebase origin main || { git rebase --abort || true; sleep 5; }
+              sleep $((i * 3))
+            done
+            if [ "${ok:-0}" != "1" ]; then echo "::error::Could not push to main after 3 tries."; exit 1; fi
           fi

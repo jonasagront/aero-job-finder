@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .claude/
 preview/
+
+# scan state lives on the scan-state branch (see docs-ops/OPERATIONS.md)
+data/history.json
+data/descriptions.json
