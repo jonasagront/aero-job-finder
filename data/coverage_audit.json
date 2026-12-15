@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-12-11",
+  "10x Genomics": "2026-12-15",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2026-12-13",
   "AMCA": "2026-11-21",
@@ -122,7 +122,9 @@
   "CAE": "2026-12-13",
   "CSX": "2026-12-13",
   "CX2": "2026-12-13",
-  "Cadence Design Systems": "2026-12-13"
+  "Cadence Design Systems": "2026-12-13",
+  "Cadence Design Systems (Univ_Careers)": "2026-12-15",
+  "Cadillac Formula 1 Team": "2026-12-15"
  },
  "runs": [
   {
@@ -1862,6 +1864,36 @@
   {
    "date": "2026-12-14",
    "boards": []
+  },
+  {
+   "date": "2026-12-15",
+   "boards": [
+    {
+     "source": "Cadence Design Systems (Univ_Careers)",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Cadillac Formula 1 Team",
+     "kind": "workable",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 14
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
   }
  ]
 }
