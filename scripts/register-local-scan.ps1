@@ -5,7 +5,8 @@ $ErrorActionPreference = 'Stop'
 $name = 'Aero Job Finder - home scan'
 $script = Join-Path $PSScriptRoot 'local-scan.ps1'
 $arg = "-NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$script`" -RepoRoot `"$RepoRoot`""
-$action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $arg -WorkingDirectory $RepoRoot
+# conhost --headless keeps the console from flashing a "system32\...powershell.exe" window every run.
+$action = New-ScheduledTaskAction -Execute 'conhost.exe' -Argument "--headless powershell.exe $arg" -WorkingDirectory $RepoRoot
 $trigger = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(2) -RepetitionInterval (New-TimeSpan -Hours 3) -RepetitionDuration (New-TimeSpan -Days 3650)
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -Hidden `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 1)
