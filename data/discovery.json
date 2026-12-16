@@ -513,8 +513,8 @@
   "date": "2026-12-16",
   "added": [],
   "states": {
-   "active": 550,
-   "candidate": 9,
+   "active": 552,
+   "candidate": 8,
    "covered": 6,
    "repair": 6,
    "moved": 1
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 42,
+    "fails": 43,
     "error": "HTTP 404",
     "next_try": "2026-12-30",
     "last_ok": "2026-11-25",
@@ -537,7 +537,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 19,
+    "fails": 20,
     "error": "HTTP 404",
     "next_try": "2026-12-30",
     "last_ok": "2026-12-06",
@@ -585,9 +585,9 @@
     "kind": "ashby",
     "via": "list link",
     "link": "https://jobs.ashbyhq.com/firstordereffects",
-    "fails": 3,
+    "fails": 4,
     "error": "HTTP 404",
-    "next_try": "2026-12-17",
+    "next_try": "2026-12-18",
     "last_ok": "2026-12-14",
     "since": "2026-12-15",
     "moved_to": ""
@@ -762,18 +762,6 @@
     "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-25",
-    "moved_to": ""
-   },
-   {
-    "name": "7-Eleven",
-    "kind": "workday",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Engineer Intern)",
-    "link": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers",
-    "fails": 0,
-    "error": "",
-    "next_try": "",
-    "last_ok": "",
-    "since": "",
     "moved_to": ""
    },
    {

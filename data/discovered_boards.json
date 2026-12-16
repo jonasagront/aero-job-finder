@@ -166,6 +166,19 @@
   "label": "Carbon Robotics",
   "last_ok": "2026-12-16"
  },
+ "ashby:cobot": {
+  "kind": "ashby",
+  "board": "cobot",
+  "name": "Cobot",
+  "first_seen": "2026-12-16",
+  "fails": 0,
+  "state": "active",
+  "via": "4 mechanical/aerospace internships on the lists (e.g. Mechanical Engineer Intern, Design & Validation)",
+  "engineering": true,
+  "last_seen": "2026-12-16",
+  "label": "Cobot",
+  "last_ok": "2026-12-16"
+ },
  "ashby:constellationspace": {
   "kind": "ashby",
   "board": "constellationspace",
@@ -326,13 +339,13 @@
   "board": "firstordereffects",
   "name": "First Order Effects",
   "first_seen": "2026-10-28",
-  "fails": 3,
+  "fails": 4,
   "last_seen": "2026-11-30",
   "state": "repair",
   "last_ok": "2026-12-14",
   "error": "HTTP 404",
   "fail_since": "2026-12-15",
-  "next_try": "2026-12-17"
+  "next_try": "2026-12-18"
  },
  "ashby:formenergy": {
   "kind": "ashby",
@@ -1343,7 +1356,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 42,
+  "fails": 43,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1636,7 +1649,7 @@
   "board": "jetzero",
   "name": "JetZero",
   "first_seen": "2026-11-05",
-  "fails": 19,
+  "fails": 20,
   "last_seen": "2026-10-05",
   "state": "repair",
   "last_ok": "2026-12-06",
@@ -5190,7 +5203,7 @@
   "name": "The Boeing Company",
   "first_seen": "2026-10-27",
   "fails": 0,
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-15",
   "state": "active",
   "last_ok": "2026-12-16"
  },
@@ -5314,7 +5327,7 @@
   "fails": 0,
   "last_seen": "2026-12-16",
   "state": "active",
-  "last_ok": "2026-12-01"
+  "last_ok": "2026-12-16"
  },
  "workday:carrier.wd5.myworkdayjobs.com/jobs": {
   "kind": "workday",
@@ -5425,7 +5438,7 @@
   "name": "Crane",
   "first_seen": "2026-11-05",
   "fails": 0,
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-16",
   "state": "active",
   "last_ok": "2026-12-16"
  },
@@ -6527,12 +6540,14 @@
   "name": "7-Eleven",
   "first_seen": "2026-12-16",
   "fails": 0,
-  "state": "candidate",
+  "state": "active",
   "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Engineer Intern)",
   "engineering": true,
   "last_seen": "2026-12-14",
   "label": "7-Eleven",
-  "tried": "2026-12-16"
+  "tried": "2026-12-16",
+  "last_ok": "2026-12-16",
+  "validated": "2026-12-16"
  },
  "workday:ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site": {
   "kind": "workday",
@@ -6634,7 +6649,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-10-20",
+  "last_seen": "2026-12-16",
   "state": "active",
   "last_ok": "2026-12-16"
  },
@@ -6645,7 +6660,7 @@
   "name": "Amentum",
   "first_seen": "2026-10-28",
   "fails": 0,
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "state": "active",
   "last_ok": "2026-12-16"
  },
