@@ -35,7 +35,7 @@
   "Bio-Techne": "2026-11-23",
   "AirCapture": "2026-11-24",
   "Airbus": "2026-11-24",
-  "Caterpillar Inc.": "2026-12-12",
+  "Caterpillar Inc.": "2026-12-16",
   "Albedo": "2026-11-24",
   "Allegion": "2026-11-24",
   "Johnson Controls": "2026-11-24",
@@ -126,7 +126,9 @@
   "Cadence Design Systems (Univ_Careers)": "2026-12-15",
   "Cadillac Formula 1 Team": "2026-12-15",
   "7-Eleven": "2026-12-16",
-  "Canyon AeroConnect": "2026-12-16"
+  "Canyon AeroConnect": "2026-12-16",
+  "Cadence Design Systems (University_Talent)": "2026-12-16",
+  "Carbon Robotics": "2026-12-16"
  },
  "runs": [
   {
@@ -1925,6 +1927,36 @@
      "misses": [],
      "read": "full list, no title filter",
      "openings": 81
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "boards": [
+    {
+     "source": "Cadence Design Systems (University_Talent)",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Carbon Robotics",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 6
+    },
+    {
+     "source": "Caterpillar Inc.",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
     }
    ]
   }

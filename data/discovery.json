@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 41,
+    "fails": 42,
     "error": "HTTP 404",
     "next_try": "2026-12-30",
     "last_ok": "2026-11-25",
@@ -537,7 +537,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 18,
+    "fails": 19,
     "error": "HTTP 404",
     "next_try": "2026-12-30",
     "last_ok": "2026-12-06",
@@ -585,9 +585,9 @@
     "kind": "ashby",
     "via": "list link",
     "link": "https://jobs.ashbyhq.com/firstordereffects",
-    "fails": 2,
+    "fails": 3,
     "error": "HTTP 404",
-    "next_try": "2026-12-16",
+    "next_try": "2026-12-17",
     "last_ok": "2026-12-14",
     "since": "2026-12-15",
     "moved_to": ""
@@ -765,18 +765,6 @@
     "moved_to": ""
    },
    {
-    "name": "Plexus",
-    "kind": "workday",
-    "via": "2 mechanical/aerospace internships on the lists (e.g. Intern Hardware Engineer)",
-    "link": "https://plexus.wd5.myworkdayjobs.com/Plexus_Careers",
-    "fails": 5,
-    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
-    "next_try": "2026-12-04",
-    "last_ok": "",
-    "since": "2026-11-25",
-    "moved_to": ""
-   },
-   {
     "name": "7-Eleven",
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Engineer Intern)",
@@ -786,6 +774,18 @@
     "next_try": "",
     "last_ok": "",
     "since": "",
+    "moved_to": ""
+   },
+   {
+    "name": "Plexus",
+    "kind": "workday",
+    "via": "2 mechanical/aerospace internships on the lists (e.g. Intern Hardware Engineer)",
+    "link": "https://plexus.wd5.myworkdayjobs.com/Plexus_Careers",
+    "fails": 5,
+    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
+    "next_try": "2026-12-04",
+    "last_ok": "",
+    "since": "2026-11-25",
     "moved_to": ""
    }
   ],
