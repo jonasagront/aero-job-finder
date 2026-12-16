@@ -11,7 +11,7 @@
   "Atomic Semi": "2026-12-13",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
-  "Archer": "2026-12-11",
+  "Archer": "2026-12-16",
   "ASML": "2026-11-21",
   "AST SpaceMobile": "2026-11-21",
   "Modernizing Medicine": "2026-11-21",
@@ -124,7 +124,9 @@
   "CX2": "2026-12-13",
   "Cadence Design Systems": "2026-12-13",
   "Cadence Design Systems (Univ_Careers)": "2026-12-15",
-  "Cadillac Formula 1 Team": "2026-12-15"
+  "Cadillac Formula 1 Team": "2026-12-15",
+  "7-Eleven": "2026-12-16",
+  "Canyon AeroConnect": "2026-12-16"
  },
  "runs": [
   {
@@ -1892,6 +1894,37 @@
      "found": 0,
      "misses": [],
      "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "boards": [
+    {
+     "source": "7-Eleven",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Canyon AeroConnect",
+     "kind": "bamboohr",
+     "in_scope": 2,
+     "found": 2,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 6
+    },
+    {
+     "source": "Archer",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 81
     }
    ]
   }

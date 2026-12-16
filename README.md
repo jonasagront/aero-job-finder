@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**271 Summer 2027 aerospace matches** (0 in Motorsports, 14 Fall 2027 co-ops near home, 942 in All engineering, 137 leads without a direct link) as of Dec 15, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**262 Summer 2027 aerospace matches** (0 in Motorsports, 13 Fall 2027 co-ops near home, 916 in All engineering, 131 leads without a direct link) as of Dec 16, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -103,8 +103,7 @@ history fills more of that in.
 | 84 | Howmet Aerospace | Product Engineer Co-Op | 2 of 2 | 2 of 2 | LaPorte, IN, United States | 2026-12-04 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875) |
 | 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Mechanical Engineer- Intelligence Surveillance & Reconnaissance | – | – | Laurel, Maryland | 2026-12-07 | [Apply](https://careers.jhuapl.edu/jobs/61313) |
 | 83 | Lockheed Martin | Aerospace or Industrial Engineer (Aviation Safety & Airworthiness) - Intern | 2 of 3 | 3 of 3 | Marietta, GA | 2026-12-02 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477970297) |
-| 83 | Redwire | Mechanical Engineering Intern - Summer 2027 | 3 of 5 | – | Albuquerque, New Mexico, US | 2026-12-04 | [Apply](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states) |
-| 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Vehicle Design and Technologies Intern | – | – | Laurel, Maryland | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/60909) |
+| 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Vehicle Design and Technologies | – | – | Laurel, Maryland | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/60909) |
 | 82 | Firefly Aerospace | Internship - Manufacturing (Tooling Design) - Summer 2027 | 4 of 6 | 5.5 of 6 | Briggs, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497) |
 | 82 | Firefly Aerospace | Internship - Materials & Processes - Summer 2027 | 2 of 3 | 2 of 2 | Briggs, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Materials---Processes---Summer-2027_JR100496) |
 | 82 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Systems & Analysis (Group 10-09) | 3 of 3 | – | Lexington, MA, US | 2026-12-10 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&-Analysis-%28Group-10-09%29-MA-02420/1439633800/) |
@@ -113,11 +112,12 @@ history fills more of that in.
 | 79 | Safran Defense & Space | Mechanical Engineering Internship | – | 3 of 3 | Bedford, NH, US, 03110 | 2026-12-13 | [Apply](https://careers.safran-dsi.com/job/Bedford-Mechanical-Engineering-Internship-NH-03110/1431029700/) |
 | 79 | Los Alamos National Laboratory | Mechanical Engineering Post-Bachelor Intern | 3 of 5 | 3 of 3 | Los Alamos, NM | 2026-12-01 | [Apply](https://lanl.jobs/search/jobdetails/mechanical-engineering-post-bachelor-intern/3535e9e4-c560-44f8-bd8b-a90df3dd2d20) |
 | 79 | General Dynamics OTS | Intern, Technical Support (Engineering Intern) | – | 1 of 1 | US-AL-Huntsville | 2026-12-07 | [Apply](https://careers-gd-ots.icims.com/jobs/38163/intern%2c-technical-support-%28engineering-intern%29/job) |
-| 78 | Parsons | Electrical Engineering Intern - Summer 2027 🆕 | 3.5 of 4 | 3.5 of 4 | US - AL, Huntsville | 2026-12-14 | [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) |
+| 78 | Parsons | Electrical Engineering Intern - Summer 2027 | 3.5 of 4 | 3.5 of 4 | US - AL, Huntsville | 2026-12-14 | [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) |
 | 78 | Firefly Aerospace | Internship - Electrical Components Manufacturing - Summer 2027 | 1 of 2 | 4 of 4 | Cedar Park, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501) |
 | 78 | Lockheed Martin | Aerospace/Mechanical Engineer (Ground Test)- Intern | 1 of 2 | 2 of 2 | Stratford, CT | 2026-12-07 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477644857) |
 | 77 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Lincoln Space Surveillance Complex (Group 09-92) | – | 6 of 6 | Westford, MA, US | 2026-12-11 | [Apply](https://careers.ll.mit.edu/job/Westford-Summer-Research-Program-Intern-2027%2C-Lincoln-Space-Surveillance-Complex-%28Group-09-92%29-MA-01886/1440116800/) |
 | 77 | Cowboy Space | Internship 2027 | 2 of 3 | 4.5 of 5 | Kent, Washington | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/cowboyspace/785956e4-2d57-4b5a-9621-c2e54e99ccc0) |
+| 77 | Impulse Space | Materials Engineering Internship (Summer 2027) | 3 of 4 | 2.5 of 4 | Redondo Beach  | 2026-12-04 | [Apply](https://impulsespace.pinpointhq.com/en/postings/7d043c9d-a30e-42ab-ab28-3f25017f7700) |
 <!-- JOBS:END -->
 
 ## Expected soon

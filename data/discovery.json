@@ -510,11 +510,11 @@
   }
  },
  "report": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "added": [],
   "states": {
-   "active": 549,
-   "candidate": 8,
+   "active": 550,
+   "candidate": 9,
    "covered": 6,
    "repair": 6,
    "moved": 1
@@ -525,9 +525,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 40,
+    "fails": 41,
     "error": "HTTP 404",
-    "next_try": "2026-12-29",
+    "next_try": "2026-12-30",
     "last_ok": "2026-11-25",
     "since": "2026-11-26",
     "moved_to": ""
@@ -537,9 +537,9 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 17,
+    "fails": 18,
     "error": "HTTP 404",
-    "next_try": "2026-12-29",
+    "next_try": "2026-12-30",
     "last_ok": "2026-12-06",
     "since": "2026-12-06",
     "moved_to": ""
@@ -557,6 +557,18 @@
     "moved_to": ""
    },
    {
+    "name": "AMCA",
+    "kind": "greenhouse",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern (Summer 2027))",
+    "link": "https://job-boards.greenhouse.io/amca",
+    "fails": 6,
+    "error": "HTTP 404",
+    "next_try": "2026-12-24",
+    "last_ok": "2026-12-07",
+    "since": "2026-12-08",
+    "moved_to": ""
+   },
+   {
     "name": "Dell Technologies (External)",
     "kind": "workday",
     "via": "1 mechanical/aerospace internship on the lists (e.g. Dell CSG Hardware Engineering Intern)",
@@ -569,25 +581,13 @@
     "moved_to": ""
    },
    {
-    "name": "AMCA",
-    "kind": "greenhouse",
-    "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern (Summer 2027))",
-    "link": "https://job-boards.greenhouse.io/amca",
-    "fails": 5,
-    "error": "HTTP 404",
-    "next_try": "2026-12-16",
-    "last_ok": "2026-12-07",
-    "since": "2026-12-08",
-    "moved_to": ""
-   },
-   {
     "name": "First Order Effects",
     "kind": "ashby",
     "via": "list link",
     "link": "https://jobs.ashbyhq.com/firstordereffects",
-    "fails": 1,
+    "fails": 2,
     "error": "HTTP 404",
-    "next_try": "2026-12-15",
+    "next_try": "2026-12-16",
     "last_ok": "2026-12-14",
     "since": "2026-12-15",
     "moved_to": ""
@@ -674,7 +674,7 @@
     "fails": 0,
     "error": "",
     "next_try": "",
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-16",
     "since": "",
     "moved_to": ""
    }
@@ -774,6 +774,18 @@
     "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-25",
+    "moved_to": ""
+   },
+   {
+    "name": "7-Eleven",
+    "kind": "workday",
+    "via": "1 mechanical/aerospace internship on the lists (e.g. Robotics Engineer Intern)",
+    "link": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers",
+    "fails": 0,
+    "error": "",
+    "next_try": "",
+    "last_ok": "",
+    "since": "",
     "moved_to": ""
    }
   ],
