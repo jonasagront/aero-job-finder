@@ -1,4 +1,4 @@
-# 214 new internships, 1 deadline soon, 9 sources failing (Dec 16)
+# 171 new internships, 1 deadline soon, 9 sources failing (Dec 17)
 
 ## New since the last digest (best fits first)
 
@@ -11,19 +11,19 @@
 - **82** Boston Dynamics: [Manipulation Mechanical Engineer Co-Op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Manipulation-Mechanical-Engineer-Co-Op_R3412) · Waltham Office (POST) · posted 2026-12-02 · All engineering
 - **81** Philips: [Intern - R&D NPI Intern, Disposables – San Diego, CA – 2027](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---R-D-NPI-Intern--Disposables---San-Diego--CA---2027_590830) · San Diego, California, United States · posted 2026-12-15 · All engineering
 - **80** Cobot: [Mechanical Engineer Intern, Design & Validation](https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a) · Santa Clara · posted 2026-12-16 · All engineering
-- **80** Skyworks: [Operations Co-Op (Jun - Dec 2027)](https://careers.skyworksinc.com/job/Operations-Co-Op-%28Jun-Dec-2027%29/78179-en_US) · Milpitas, CA, USA · posted 2026-12-15 · All engineering _(uncertain: Field taken from the majors the description lists)_
-- **79** Sandia National Laboratories: [Intern, Technical Undergraduate Year-Round - Explosives R&D, Onsite](https://sandia.jobs/5156F739AC934C9B904B0BC31B33194725) · Albuquerque, NM, USA · posted 2026-12-16 · All engineering
-- **78** AbbVie: [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017461776-2027-combination-product-development-lab-and-verification-intern) · North Chicago, IL, United States · posted 2026-12-15 · All engineering
-- **78** Ralliant: [AI Product Quality & Innovation Intern (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) · Beaverton, OR, United States · posted 2026-12-15 · All engineering
 - **77** BWXT: [Mechanical Engineering Intern](https://careers.bwxt.com/job/Jonesborough-Mechanical-Engineering-Intern-TN-37659/1431238200/) · Jonesborough, TN, US · posted 2026-12-16 · All engineering
 - **76** Crane: [Test Engineering Intern (Electrical Test)](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) · Burbank, California · posted 2026-12-16 · All engineering
-- ...and 199 more
+- **75** Cowboy Space: [Intern, Launch & Satellite 2027](https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad) · Kent, Washington · posted 2026-12-16 · Summer 2027
+- **75** Lockheed Martin: [College Student - Technical - N3](https://lockheedmartin.eightfold.ai/careers/job/996478567870) · Greenville, SC · posted 2026-12-16 · All engineering _(uncertain: Field taken from the majors the description lists)_
+- **75** Sandia National Laboratories: [Intern, R&D Graduate Summer - Pathfinder Navigation, Pointing, and Control (NPC), Onsite](https://sandia.jobs/D4A248A09048420489480A61C7CD977B25) · Albuquerque, NM, USA · posted 2026-12-16 · Summer 2027
+- **74** Paccar: [Summer Internship 2027 - Vehicle Integration Validation Intern](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Vehicle-Integration-Validation-Intern-WA-98273-9671/1467043833/) · Mount Vernon, WA, US, 98273-9671 · posted 2026-12-17 · All engineering
+- ...and 156 more
 
-All 269 newly found (55 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 212 newly found (41 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
-- 2027-01-06 (21 days): DOE Science Undergraduate Laboratory Internships (SULI), Summer 2027 — https://wdts.orau.gov/suli/Account/Login
+- 2027-01-06 (20 days): DOE Science Undergraduate Laboratory Internships (SULI), Summer 2027 — https://wdts.orau.gov/suli/Account/Login
 
 ## Collection problems
 
@@ -36,16 +36,16 @@ All 269 newly found (55 only in All opportunities): https://jonasagront.github.i
 - Dawn Aerospace: stale — HTTP 404 (last worked 2026-11-25) — check by hand: https://job-boards.greenhouse.io/dawnaerospace
 - First Order Effects: stale — HTTP 404 (last worked 2026-12-14) — check by hand: https://jobs.ashbyhq.com/firstordereffects
 - AMCA: stale — skipped: retry scheduled for 2026-12-24 after 6 failed runs (HTTP 404) (last worked 2026-12-07) — check by hand: https://job-boards.greenhouse.io/amca
-- Rolls-Royce: dropped from about 25 postings to 4
-- Entegris: dropped from about 26 postings to 0
-- Fresenius Medical Care: dropped from about 6 postings to 0
-- Global Infrastructure: dropped from about 39 postings to 3
-- GlobalFoundries: dropped from about 22 postings to 0
-- Highmark Health: dropped from about 7 postings to 0
-- HNTB: dropped from about 9 postings to 0
-- Hewlett Packard Enterprise: dropped from about 30 postings to 0
-- Johnson Controls: dropped from about 18 postings to 0
-- KION Group (kiongroup): dropped from about 6 postings to 0
+- Entegris: dropped from about 9 postings to 0
+- Global Infrastructure: dropped from about 21 postings to 3
+- GlobalFoundries: dropped from about 11 postings to 0
+- Hewlett Packard Enterprise: dropped from about 14 postings to 0
+- Johnson Controls: dropped from about 8 postings to 0
+- KION Group (kiongroup): dropped from about 5 postings to 0
+- LabCorp: dropped from about 12 postings to 0
+- Magna: dropped from about 6 postings to 0
+- Micron Technology: dropped from about 32 postings to 1
+- NVIDIA: dropped from about 24 postings to 0
 - 89 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/

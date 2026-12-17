@@ -23,7 +23,7 @@
   "Pivotal Software": "2026-11-22",
   "Advanced Space": "2026-11-22",
   "AeroVironment": "2026-11-22",
-  "AnySignal": "2026-12-13",
+  "AnySignal": "2026-12-17",
   "ADT": "2026-11-23",
   "Aerotech": "2026-11-23",
   "Continental": "2026-11-23",
@@ -130,7 +130,9 @@
   "Cadence Design Systems (University_Talent)": "2026-12-16",
   "Carbon Robotics": "2026-12-16",
   "Cadence Design Systems (University_Talent_Intern)": "2026-12-16",
-  "Castelion": "2026-12-16"
+  "Castelion": "2026-12-16",
+  "Carpenter Technology": "2026-12-17",
+  "CesiumAstro": "2026-12-17"
  },
  "runs": [
   {
@@ -1985,6 +1987,36 @@
     {
      "source": "Atomic Semi",
      "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "boards": [
+    {
+     "source": "Carpenter Technology",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "CesiumAstro",
+     "kind": "lever",
+     "in_scope": 1,
+     "found": 1,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 469
+    },
+    {
+     "source": "AnySignal",
+     "kind": "lever",
      "in_scope": 0,
      "found": 0,
      "misses": [],
