@@ -141,38 +141,6 @@
    "date": "2026-11-20",
    "boards": [
     {
-     "source": "23XI Racing",
-     "kind": "adp",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 0
-    },
-    {
-     "source": "3M",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 813
-    },
-    {
-     "source": "Mill",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 23
-    }
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "boards": [
-    {
      "source": "ABB",
      "kind": "workday",
      "in_scope": 12,
@@ -2055,6 +2023,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "boards": []
   }
  ]
 }

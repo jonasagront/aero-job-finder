@@ -89,19 +89,18 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**240 Summer 2027 aerospace matches** (0 in Motorsports, 15 Fall 2027 co-ops near home, 963 in All engineering, 147 leads without a direct link) as of Dec 17, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**235 Summer 2027 aerospace matches** (0 in Motorsports, 15 Fall 2027 co-ops near home, 968 in All engineering, 174 leads without a direct link) as of Dec 17, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | 92 | LiquidPiston | Mechanical Engineering Internship - Skunkworks / LiquidPiston | 6 of 7 | 4 of 4 | Suffield, CT | 2026-12-09 | [Apply](https://liquidpiston.applytojob.com/apply/U1CuskI2Oa/Mechanical-Engineering-Internship-Skunkworks-LiquidPiston) |
 | 91 | Lockheed Martin | Flight Control Hardware - Intern | 2 of 2 | 1 of 1 | Fort Worth, TX | 2026-12-07 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478359868) |
-| 88 | Iridium | Market Research Analyst Internship – Summer 2027 | 2 of 2 | 2 of 2 | US-VA-McLean | 2026-12-11 | [Apply](https://careers-iridium.icims.com/jobs/5410/market-research-analyst-internship-%e2%80%93-summer-2027/job) |
 | 87 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Fabrication Engineering Integration (Group 07-72) | 5 of 7 | 4 of 4 | Lexington, MA, US | 2026-12-05 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Fabrication-Engineering-Integration-%28Group-07-72%29-MA-02420/1448734700/) |
 | 86 | AeroVironment | Mechanical Engineering Intern -Titan | 3 of 4 | 5 of 5 | San Diego, CA | 2026-12-02 | [Apply](https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201) |
 | 85 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Advanced Sensor Systems and Test Beds (Group 03-33) | 1 of 1 | 4 of 4 | Lexington, MA, US | 2026-12-16 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Advanced-Sensor-Systems-and-Test-Beds-%28Group-03-33%29-MA-02420/1441287700/) |
 | 84 | Howmet Aerospace | Product Engineer Co-Op | 2 of 2 | 2 of 2 | LaPorte, IN, United States | 2026-12-04 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875) |
-| 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Mechanical Engineer- Intelligence Surveillance & Reconnaissance | – | – | Laurel, Maryland | 2026-12-07 | [Apply](https://careers.jhuapl.edu/jobs/61313) |
 | 83 | Airbus | Summer Internship - Mechanical Engineering | 3 of 3 | 2 of 3 | Mukilteo, WA | 2026-12-03 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Mukilteo-WA/Summer-Internship---Mechanical-Engineering_JR10460691) |
+| 83 | Redwire | Mechanical Engineering Intern - Summer 2027 | 3 of 5 | – | Albuquerque, New Mexico, US | 2026-12-04 | [Apply](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states) |
 | 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Vehicle Design and Technologies | – | – | Laurel, Maryland | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/60909) |
 | 82 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Systems & Analysis (Group 10-09) | 3 of 3 | – | Lexington, MA, US | 2026-12-10 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&-Analysis-%28Group-10-09%29-MA-02420/1439633800/) |
 | 81 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Space Systems Analysis and Test (Group 09-95) | 3 of 3 | – | Lexington, MA, US | 2026-12-16 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Space-Systems-Analysis-and-Test-%28Group-09-95%29-MA-02420/1441316600/) |
@@ -116,8 +115,9 @@ history fills more of that in.
 | 77 | Impulse Space | Materials Engineering Internship (Summer 2027) | 3 of 4 | 2.5 of 4 | Redondo Beach  | 2026-12-04 | [Apply](https://impulsespace.pinpointhq.com/en/postings/7d043c9d-a30e-42ab-ab28-3f25017f7700) |
 | 77 | Rocket Lab | Flight Software Intern Summer 2027 | 2 of 3 | 1.5 of 2 | Long Beach, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | 76 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Tactical Autonomy (Group 10-03) | – | 4 of 4 | Lexington, MA, US | 2026-12-07 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Autonomy-%28Group-10-03%29-MA-02420/1456506000/) |
-| 75 | Viasat | Mechanical Engineer Intern | – | – | Duluth, Georgia | 2026-12-16 | [Apply](https://careers.viasat.com/jobs/14669) |
 | 75 | Sandia National Laboratories | Intern, Technical Undergraduate Year-Round - Explosives R&D, Onsite | – | 4 of 4 | Albuquerque, NM, USA | 2026-12-16 | [Apply](https://sandia.jobs/5156F739AC934C9B904B0BC31B33194725) |
+| 75 | Cowboy Space | Intern, Launch & Satellite 2027 🆕 | 2.5 of 6 | 6 of 6 | Kent, Washington | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad) |
+| 75 | L3Harris | Intern, Tool Design Engineer | 4.5 of 8 | 1 of 1 | Huntsville, AL, US, 35824 | 2026-12-14 | [Apply](https://jobs.l3harris.com/job/Huntsville-Intern%2C-Tool-Design-Engineer-AL-35824/1458250500/) |
 <!-- JOBS:END -->
 
 ## Expected soon
