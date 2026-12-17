@@ -1,25 +1,25 @@
-# 171 new internships, 1 deadline soon, 9 sources failing (Dec 17)
+# 83 new internships, 1 deadline soon, 141 sources failing (Dec 17)
 
 ## New since the last digest (best fits first)
 
-- **99** Amentum: [Mechanical Engineering Intern - Summer 2027](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TN-Oak-Ridge/Mechanical-Engineering-Intern---Summer-2027_R0178240-1) · US-TN-Oak Ridge · posted 2026-12-15 · All engineering
 - **94** Cobot: [Test Engineering Intern](https://jobs.ashbyhq.com/cobot/588be72a-87f1-4c61-80df-19d8656113f7) · Santa Clara · posted 2026-12-16 · All engineering
-- **89** Oshkosh: [Mechanical Engineer Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Mechanical-Engineer-Intern_R52016-1) · Oshkosh, Wisconsin, United States · posted 2026-12-15 · All engineering
 - **87** Cobot: [Mechanical Engineer Intern – Rising Freshmen, Sophomores & Juniors](https://jobs.ashbyhq.com/cobot/f4dc3335-555e-4b6e-9b47-5340cd8bafe1) · Santa Clara · posted 2026-12-16 · All engineering
-- **84** GE Vernova: [Decarbonization Analyst Intern – Scope 3 Category 11 & SBTi](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) · Washington DC; Cambridge · posted 2026-12-09 · All engineering _(uncertain: Field taken from the majors the description lists)_
-- **82** Boston Dynamics: [Actuation Mechanical Engineer Co-Op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452) · Waltham Office (POST) · posted 2026-12-03 · All engineering
-- **82** Boston Dynamics: [Manipulation Mechanical Engineer Co-Op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Manipulation-Mechanical-Engineer-Co-Op_R3412) · Waltham Office (POST) · posted 2026-12-02 · All engineering
-- **81** Philips: [Intern - R&D NPI Intern, Disposables – San Diego, CA – 2027](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---R-D-NPI-Intern--Disposables---San-Diego--CA---2027_590830) · San Diego, California, United States · posted 2026-12-15 · All engineering
 - **80** Cobot: [Mechanical Engineer Intern, Design & Validation](https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a) · Santa Clara · posted 2026-12-16 · All engineering
+- **79** The Aerospace Corporation: [2027 Flight Loads Structural Dynamics Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Undergraduate-Intern_R016671) · El Segundo, CA · posted 2026-12-16 · Summer 2027
 - **77** BWXT: [Mechanical Engineering Intern](https://careers.bwxt.com/job/Jonesborough-Mechanical-Engineering-Intern-TN-37659/1431238200/) · Jonesborough, TN, US · posted 2026-12-16 · All engineering
 - **76** Crane: [Test Engineering Intern (Electrical Test)](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) · Burbank, California · posted 2026-12-16 · All engineering
 - **75** Cowboy Space: [Intern, Launch & Satellite 2027](https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad) · Kent, Washington · posted 2026-12-16 · Summer 2027
 - **75** Lockheed Martin: [College Student - Technical - N3](https://lockheedmartin.eightfold.ai/careers/job/996478567870) · Greenville, SC · posted 2026-12-16 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **75** Sandia National Laboratories: [Intern, R&D Graduate Summer - Pathfinder Navigation, Pointing, and Control (NPC), Onsite](https://sandia.jobs/D4A248A09048420489480A61C7CD977B25) · Albuquerque, NM, USA · posted 2026-12-16 · Summer 2027
 - **74** Paccar: [Summer Internship 2027 - Vehicle Integration Validation Intern](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Vehicle-Integration-Validation-Intern-WA-98273-9671/1467043833/) · Mount Vernon, WA, US, 98273-9671 · posted 2026-12-17 · All engineering
-- ...and 156 more
+- **73** Redwire: [Hardware Engineering Internship](https://careers.rdw.com/jobs/hardware-engineering-internship-marlborough-massachusetts-united-states-49b52739-d8bc-4e3c-9b07-d69b1468b2e1) ·  · posted 2026-12-16 · All engineering
+- **72** Antares: [Systems Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483) · Los Angeles · posted 2026-12-17 · Summer 2027
+- **70** Cobot: [Mechanical Engineer Intern — Rising Senior](https://jobs.ashbyhq.com/cobot/bf3aded4-d792-4ad1-b3c8-af21f642a494) · Santa Clara · posted 2026-12-15 · All engineering
+- **68** Lockheed Martin: [College Student - Technical - N3](https://lockheedmartin.eightfold.ai/careers/job/996477578798) · Sunnyvale, CA · posted 2026-12-16 · All engineering _(uncertain: Field taken from the majors the description lists)_
+- **66** AeroVironment: [Electrical Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Electrical-Engineering-Intern_9633) · Moorpark, CA · posted 2026-12-15 · Summer 2027
+- ...and 68 more
 
-All 212 newly found (41 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 113 newly found (30 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -27,25 +27,26 @@ All 212 newly found (41 only in All opportunities): https://jonasagront.github.i
 
 ## Collection problems
 
-- Dell Technologies (External): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://dell.wd1.myworkdayjobs.com/External
-- Hitachi: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://gtsgbu.wd3.myworkdayjobs.com/Careers
-- Mii: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://mii.wd5.myworkdayjobs.com/universityrecruiting
-- NXP Semiconductors: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://nxp.wd3.myworkdayjobs.com/careers
-- Plexus: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://plexus.wd5.myworkdayjobs.com/Plexus_Careers
-- JetZero: stale — HTTP 404 (last worked 2026-12-06) — check by hand: https://job-boards.greenhouse.io/jetzero
-- Dawn Aerospace: stale — HTTP 404 (last worked 2026-11-25) — check by hand: https://job-boards.greenhouse.io/dawnaerospace
-- First Order Effects: stale — HTTP 404 (last worked 2026-12-14) — check by hand: https://jobs.ashbyhq.com/firstordereffects
-- AMCA: stale — skipped: retry scheduled for 2026-12-24 after 6 failed runs (HTTP 404) (last worked 2026-12-07) — check by hand: https://job-boards.greenhouse.io/amca
-- Entegris: dropped from about 9 postings to 0
-- Global Infrastructure: dropped from about 21 postings to 3
-- GlobalFoundries: dropped from about 11 postings to 0
-- Hewlett Packard Enterprise: dropped from about 14 postings to 0
-- Johnson Controls: dropped from about 8 postings to 0
-- KION Group (kiongroup): dropped from about 5 postings to 0
-- LabCorp: dropped from about 12 postings to 0
-- Magna: dropped from about 6 postings to 0
-- Micron Technology: dropped from about 32 postings to 1
-- NVIDIA: dropped from about 24 postings to 0
-- 89 sources read only partly this run (postings they didn't return are kept, not treated as closed)
+- Airbus: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
+- Thales: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://thales.wd3.myworkdayjobs.com/Careers
+- Jabil: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://jabil.wd5.myworkdayjobs.com/Jabil_Careers
+- Carpenter Technology: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://cartech.wd5.myworkdayjobs.com/CTCExternal
+- The Toro Company: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://ttc.wd1.myworkdayjobs.com/toro_external_careers
+- GE Appliances: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://haier.wd3.myworkdayjobs.com/ge_appliances
+- BorgWarner: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers
+- Brunswick: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://brunswick.wd1.myworkdayjobs.com/search
+- Hitachi Energy: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://hitachi.wd1.myworkdayjobs.com/hitachi
+- ABB: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://abb.wd3.myworkdayjobs.com/external_career_page
+- Generac: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://generac.wd5.myworkdayjobs.com/external
+- Allegion: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://allegion.wd5.myworkdayjobs.com/careers
+- Aptiv: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://aptiv.wd5.myworkdayjobs.com/aptiv_careers
+- Nissan: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://alliance.wd3.myworkdayjobs.com/nissanjobs
+- Xcel Energy: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://xcelenergy.wd1.myworkdayjobs.com/external
+- Schweitzer Engineering Laboratories: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://selinc.wd1.myworkdayjobs.com/sel
+- Nidec: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://nidec.wd1.myworkdayjobs.com/nidec
+- Johnson & Johnson: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://jj.wd5.myworkdayjobs.com/JJ
+- Philips: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://philips.wd3.myworkdayjobs.com/jobs-and-careers
+- Solar Turbines: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://cat.wd5.myworkdayjobs.com/solarturbines
+- 3 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/

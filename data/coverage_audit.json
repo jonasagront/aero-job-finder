@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-12-15",
+  "10x Genomics": "2026-12-17",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2026-12-16",
   "AMCA": "2026-11-21",
@@ -132,7 +132,9 @@
   "Cadence Design Systems (University_Talent_Intern)": "2026-12-16",
   "Castelion": "2026-12-16",
   "Carpenter Technology": "2026-12-17",
-  "CesiumAstro": "2026-12-17"
+  "CesiumAstro": "2026-12-17",
+  "Carrier": "2026-12-17",
+  "Chaos Industries": "2026-12-17"
  },
  "runs": [
   {
@@ -2017,6 +2019,36 @@
     {
      "source": "AnySignal",
      "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "boards": [
+    {
+     "source": "Carrier",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Chaos Industries",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 176
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
      "in_scope": 0,
      "found": 0,
      "misses": [],

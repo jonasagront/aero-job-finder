@@ -513,7 +513,7 @@
   "date": "2026-12-17",
   "added": [],
   "states": {
-   "active": 553,
+   "active": 554,
    "candidate": 8,
    "covered": 6,
    "repair": 6,
@@ -525,7 +525,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 44,
+    "fails": 45,
     "error": "HTTP 404",
     "next_try": "2026-12-31",
     "last_ok": "2026-11-25",
@@ -537,7 +537,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 21,
+    "fails": 22,
     "error": "HTTP 404",
     "next_try": "2026-12-31",
     "last_ok": "2026-12-06",
@@ -554,6 +554,18 @@
     "next_try": "2026-12-04",
     "last_ok": "",
     "since": "2026-11-20",
+    "moved_to": ""
+   },
+   {
+    "name": "First Order Effects",
+    "kind": "ashby",
+    "via": "list link",
+    "link": "https://jobs.ashbyhq.com/firstordereffects",
+    "fails": 6,
+    "error": "HTTP 404",
+    "next_try": "2026-12-25",
+    "last_ok": "2026-12-14",
+    "since": "2026-12-15",
     "moved_to": ""
    },
    {
@@ -578,18 +590,6 @@
     "next_try": "2026-12-06",
     "last_ok": "2026-11-20",
     "since": "2026-11-20",
-    "moved_to": ""
-   },
-   {
-    "name": "First Order Effects",
-    "kind": "ashby",
-    "via": "list link",
-    "link": "https://jobs.ashbyhq.com/firstordereffects",
-    "fails": 5,
-    "error": "HTTP 404",
-    "next_try": "2026-12-21",
-    "last_ok": "2026-12-14",
-    "since": "2026-12-15",
     "moved_to": ""
    }
   ],
