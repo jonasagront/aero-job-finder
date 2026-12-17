@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**235 Summer 2027 aerospace matches** (0 in Motorsports, 15 Fall 2027 co-ops near home, 968 in All engineering, 174 leads without a direct link) as of Dec 17, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**237 Summer 2027 aerospace matches** (0 in Motorsports, 16 Fall 2027 co-ops near home, 987 in All engineering, 171 leads without a direct link) as of Dec 17, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -102,7 +102,9 @@ history fills more of that in.
 | 83 | Airbus | Summer Internship - Mechanical Engineering | 3 of 3 | 2 of 3 | Mukilteo, WA | 2026-12-03 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Mukilteo-WA/Summer-Internship---Mechanical-Engineering_JR10460691) |
 | 83 | Redwire | Mechanical Engineering Intern - Summer 2027 | 3 of 5 | – | Albuquerque, New Mexico, US | 2026-12-04 | [Apply](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states) |
 | 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Vehicle Design and Technologies | – | – | Laurel, Maryland | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/60909) |
+| 82 | Lockheed Martin | College Student - Technical - N3 🆕 | 2.5 of 3 | 3 of 3 | Orlando, FL | 2026-12-17 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478430354) |
 | 82 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Systems & Analysis (Group 10-09) | 3 of 3 | – | Lexington, MA, US | 2026-12-10 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&-Analysis-%28Group-10-09%29-MA-02420/1439633800/) |
+| 81 | Lockheed Martin | College Student - Technical - N3 | 2.5 of 3 | 4 of 4 | Eagan, MN | 2026-12-17 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477473620) |
 | 81 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Space Systems Analysis and Test (Group 09-95) | 3 of 3 | – | Lexington, MA, US | 2026-12-16 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Space-Systems-Analysis-and-Test-%28Group-09-95%29-MA-02420/1441316600/) |
 | 80 | MIT Lincoln Laboratory | Structural & Thermal-Fluids Engineering Co-Op (Spring/Summer 2027) - Group 07-74 | – | 0.5 of 1 | Lexington, MA, US | 2026-12-17 | [Apply](https://careers.ll.mit.edu/job/Lexington-Structural-&-Thermal-Fluids-Engineering-Co-Op-%28SpringSummer-2027%29-Group-07-74-MA-02420/1451968600/) |
 | 79 | AeroVironment | Mechanical Engineering Intern | 2.5 of 3 | 2.5 of 3 | Albuquerque, NM | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Mechanical-Engineering-Intern_9587) |
@@ -116,8 +118,6 @@ history fills more of that in.
 | 77 | Rocket Lab | Flight Software Intern Summer 2027 | 2 of 3 | 1.5 of 2 | Long Beach, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | 76 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Tactical Autonomy (Group 10-03) | – | 4 of 4 | Lexington, MA, US | 2026-12-07 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Autonomy-%28Group-10-03%29-MA-02420/1456506000/) |
 | 75 | Sandia National Laboratories | Intern, Technical Undergraduate Year-Round - Explosives R&D, Onsite | – | 4 of 4 | Albuquerque, NM, USA | 2026-12-16 | [Apply](https://sandia.jobs/5156F739AC934C9B904B0BC31B33194725) |
-| 75 | Cowboy Space | Intern, Launch & Satellite 2027 🆕 | 2.5 of 6 | 6 of 6 | Kent, Washington | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad) |
-| 75 | L3Harris | Intern, Tool Design Engineer | 4.5 of 8 | 1 of 1 | Huntsville, AL, US, 35824 | 2026-12-14 | [Apply](https://jobs.l3harris.com/job/Huntsville-Intern%2C-Tool-Design-Engineer-AL-35824/1458250500/) |
 <!-- JOBS:END -->
 
 ## Expected soon
