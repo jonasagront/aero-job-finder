@@ -138,36 +138,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-20",
-   "boards": [
-    {
-     "source": "10x Genomics",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    },
-    {
-     "source": "ALSO",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 20
-    },
-    {
-     "source": "Atomic Semi",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
-  {
    "date": "2026-11-21",
    "boards": [
     {
@@ -1998,6 +1968,10 @@
   },
   {
    "date": "2026-12-17",
+   "boards": []
+  },
+  {
+   "date": "2026-12-18",
    "boards": []
   }
  ]
