@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**226 Summer 2027 aerospace matches** (0 in Motorsports, 18 Fall 2027 co-ops near home, 931 in All engineering, 178 leads without a direct link) as of Dec 18, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**238 Summer 2027 aerospace matches** (0 in Motorsports, 19 Fall 2027 co-ops near home, 959 in All engineering, 160 leads without a direct link) as of Dec 18, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -123,12 +123,11 @@ history fills more of that in.
 ## Expected soon
 
 <!-- PREDICTED:START -->
-**36 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
+**35 aerospace internships expected in the next 60 days**, from past cycles' posting dates. All of them, with filters: **[Predicted tab](https://jonasagront.github.io/aero-job-finder/#predicted)**
 
 | Expected | Company | Role | For | Last cycle's posting date | Career site |
 |---|---|---|---|---|---|
 | ~2026-11-27 (due now) | Shield AI | Intern - Radio Frequency Engineering | Summer 2027 | 2025-11-27 | [Open](https://jobs.lever.co/shieldai) |
-| ~2026-12-01 (due now) | Shield AI | Flight Test Engineering Intern | Summer 2027 | 2025-12-01 | [Open](https://jobs.lever.co/shieldai) |
 | ~2026-12-06 (due now) | Parsons | Space Systems Engineer Intern | Summer 2027 | 2024-12-06 | [Open](https://parsons.wd5.myworkdayjobs.com/search) |
 | ~2026-12-10 (due now) | General Dynamics Mission Systems | Intern Engineer Co-op - Start | Summer 2027 | 2025-12-10 | [Open](https://careers-gdeb.icims.com/jobs/search?ss=1&searchKeyword=intern) |
 | ~2026-12-12 (due now) | Nightwing | RF Engineering Intern | Summer 2027 | 2025-12-12 | [Open](https://nwis.wd12.myworkdayjobs.com/NW) |
@@ -142,6 +141,7 @@ history fills more of that in.
 | ~2027-01-21 | Shield AI | Embedded Engineering Co-op | Fall 2027 | 2026-01-21 | [Open](https://jobs.lever.co/shieldai) |
 | ~2027-01-26 | Curtiss-Wright Corporation | Product Engineer Intern/Co-op | Summer 2027 | 2025-11-20 | [Open](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site) |
 | ~2027-01-29 | Astranis | Flight Software Intern | Fall 2027 | 2026-04-29 | [Open](https://job-boards.greenhouse.io/astranis) |
+| ~2027-01-31 | Astranis | Radiation Effects Engineer Intern | Summer 2027 | 2026-01-31 | [Open](https://job-boards.greenhouse.io/astranis) |
 <!-- PREDICTED:END -->
 
 ---

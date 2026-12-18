@@ -1,25 +1,25 @@
-# 80 new internships, 1 deadline soon, 181 sources failing (Dec 18)
+# 74 new internships, 1 deadline soon, 180 sources failing (Dec 18)
 
 ## New since the last digest (best fits first)
 
+- **92** Lockheed Martin: [College Student - Technical - N3](https://lockheedmartin.eightfold.ai/careers/job/996478430354) · Orlando, FL · posted 2026-12-17 · All engineering _(uncertain: Field taken from the majors the description lists)_
+- **90** Lucid Motors: [AME Intern - Vehicle ExT](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) · Phoenix, AZ · posted 2026-12-18 · All engineering
+- **88** Lucid Motors: [AME Intern - Powertrain](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) · Phoenix, AZ · posted 2026-12-18 · All engineering
+- **82** Lucid Motors: [AME Intern - Tech Developmnent](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) · Phoenix, AZ · posted 2026-12-18 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **78** Sandia National Laboratories: [Intern, R&D Graduate Year Round - Hydrodynamic Energy Systems, Remote](https://sandia.jobs/E0F488560E44420AAD8A444F72DF719125) · Albuquerque, NM, USA · posted 2026-12-18 · All engineering
+- **77** Shield AI (shield): [Summer 2027 - Flight Test Engineering Intern - 001](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f) · Dallas, TX, US · posted 2026-12-18 · Summer 2027
 - **76** Moog: [Intern, Development & Additive Manufacturing - FastWorks](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--Development---Additive-Manufacturing---FastWorks_R-26-22166) · Buffalo, NY · posted 2026-12-17 · All engineering
-- **76** StandardAero: [Engineering Intern/Co-Op (Process Engineering)](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10378) · Dallas, TX, United States · posted 2026-12-17 · All engineering
+- **75** Lockheed Martin: [College Student - Technical - Summer Intern](https://lockheedmartin.eightfold.ai/careers/job/996478265895) · Huntsville, AL · posted 2026-12-18 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **73** Sandia National Laboratories: [Intern, R&D Graduate Summer - Engineering Sciences Summer Institute (ESSI), Onsite](https://sandia.jobs/A3E254C5805043C188ED555E81CAE1C325) · Livermore, CA, USA · posted 2026-12-18 · All engineering
-- **69** WSP: [Civil Engineering Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26718) · Arlington, TX, United States · posted 2026-12-17 · All engineering
+- **71** MIT Lincoln Laboratory: [Summer Research Program Intern 2027, Transportation Safety and Resilience (Group 04-42)](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Transportation-Safety-and-Resilience-%28Group-04-42%29-MA-02420/1459974600/) · Lexington, MA, US · posted 2026-12-18 · All engineering
+- **68** Vertiv: [Technical Innovation Intern (Summer 2027)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288) · Columbus, OH, United States · posted 2026-12-18 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **67** Scout Motors: [Kettering Co-Op, Engineering](https://job-boards.greenhouse.io/scoutmotors/jobs/5330065007) · Novi, Michigan, United States · posted 2026-12-17 · All engineering
 - **66** AeroVironment: [Electrical Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639) · San Luis Obispo, CA · posted 2026-12-17 · Summer 2027
 - **65** Bastion Technologies: [Engineering Intern - Part Time (BT-26250)](https://bastiontechnologies.applicantpro.com/jobs/4311477) · Huntsville, AL, USA · posted 2026-12-17 · All engineering
-- **65** Sherwin-Williams: [2027 Summer Engineering Co-Op - Morrow, GA](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625171) · Morrow, GA, United States · posted 2026-12-17 · All engineering
-- **64** Leonardo DRS: [Supplier Quality Engineer Intern (Summer 2027)](https://careers.leonardodrs.com/job/Melbourne-Supplier-Quality-Engineer-Intern-%28Summer-2027%29-FL-32935/1459499100/) · Melbourne, FL, US, 32935 · posted 2026-12-17 · All engineering
-- **61** Planet: [Intern, Electrical Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) · San Francisco, CA · posted 2026-12-17 · Summer 2027
-- **59** GE Vernova: [GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-2) · Schenectady · posted 2026-12-17 · All engineering
-- **58** Sandia National Laboratories: [Intern, R&D Undergraduate Summer - Exploratory Nuclear Weapons Systems, Onsite](https://sandia.jobs/53709DA882004D5699E8CCEB74C10D7A25) · Albuquerque, NM, USA · posted 2026-12-18 · All engineering
-- **56** Sandia National Laboratories: [Intern, Clerical Union Undergraduate Year-Round - Exploratory Nuclear Weapon Systems, Onsite](https://sandia.jobs/B5787DEB5C4846A3888978E8D35527BB25) · Albuquerque, NM, USA · posted 2026-12-17 · All engineering
-- **56** Stantec: [Civil Engineering Intern (Summer 2027)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009316) · Sturgeon Bay, WI, United States · posted 2026-12-17 · All engineering
-- ...and 65 more
+- **65** Sherwin-Williams: [2027 Summer Engineering Co-Op - Moline, IL](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625167) · Moline, IL, United States · posted 2026-12-18 · All engineering
+- ...and 59 more
 
-All 99 newly found (19 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 92 newly found (18 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
