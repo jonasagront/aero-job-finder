@@ -138,37 +138,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-21",
-   "boards": [
-    {
-     "source": "ASML",
-     "kind": "workday",
-     "in_scope": 31,
-     "found": 31,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 853
-    },
-    {
-     "source": "AST SpaceMobile",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 277
-    },
-    {
-     "source": "Modernizing Medicine",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
-  {
    "date": "2026-11-22",
    "boards": [
     {
@@ -1936,6 +1905,10 @@
   },
   {
    "date": "2026-12-17",
+   "boards": []
+  },
+  {
+   "date": "2026-12-18",
    "boards": []
   },
   {
