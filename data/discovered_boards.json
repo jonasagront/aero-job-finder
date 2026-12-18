@@ -350,7 +350,7 @@
   "board": "firstordereffects",
   "name": "First Order Effects",
   "first_seen": "2026-10-28",
-  "fails": 12,
+  "fails": 13,
   "last_seen": "2026-11-30",
   "state": "repair",
   "last_ok": "2026-12-14",
@@ -618,13 +618,13 @@
   "board": "oligo",
   "name": "Oligo Space",
   "first_seen": "2026-10-30",
-  "fails": 5,
+  "fails": 6,
   "last_seen": "2026-11-04",
   "state": "repair",
   "last_ok": "2026-12-17",
   "error": "HTTP 404",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-22"
+  "next_try": "2026-12-26"
  },
  "ashby:outpost": {
   "kind": "ashby",
@@ -1385,7 +1385,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 51,
+  "fails": 52,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1678,7 +1678,7 @@
   "board": "jetzero",
   "name": "JetZero",
   "first_seen": "2026-11-05",
-  "fails": 28,
+  "fails": 29,
   "last_seen": "2026-10-05",
   "state": "repair",
   "last_ok": "2026-12-06",
@@ -2468,7 +2468,7 @@
   "first_seen": "2026-11-05",
   "fails": 0,
   "engineering": true,
-  "last_seen": "2026-09-02",
+  "last_seen": "2026-12-18",
   "state": "active",
   "label": "Verkada",
   "last_ok": "2026-12-18"
@@ -2513,42 +2513,42 @@
   "host": "careers-cirrusaircraft.icims.com",
   "name": "Cirrus Aircraft",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-10-19)",
   "last_seen": "2026-11-03",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-gd-ots.icims.com": {
   "kind": "icims",
   "host": "careers-gd-ots.icims.com",
   "name": "General Dynamics OTS",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-09-16)",
   "last_seen": "2026-12-16",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-gdbiw.icims.com": {
   "kind": "icims",
   "host": "careers-gdbiw.icims.com",
   "name": "General Dynamics Bath Iron Works",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-09-28)",
   "last_seen": "2026-09-28",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-gdeb.icims.com": {
   "kind": "icims",
@@ -2565,14 +2565,14 @@
   "host": "careers-gdms.icims.com",
   "name": "General Dynamics Mission Systems",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-10-26)",
   "last_seen": "2026-12-18",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-hexagonpositioning.icims.com": {
   "kind": "icims",
@@ -2633,28 +2633,28 @@
   "host": "careers-iridium.icims.com",
   "name": "Iridium",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-09-30)",
   "last_seen": "2026-12-18",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-jobyaviation.icims.com": {
   "kind": "icims",
   "host": "careers-jobyaviation.icims.com",
   "name": "Joby Aviation",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-10-17)",
   "last_seen": "2026-12-18",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-lmi.icims.com": {
   "kind": "icims",
@@ -2679,14 +2679,14 @@
   "host": "careers-magaero.icims.com",
   "name": "MAG Aerospace",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-08-24)",
   "last_seen": "2026-08-24",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-otterproducts.icims.com": {
   "kind": "icims",
@@ -2711,14 +2711,14 @@
   "host": "careers-peraton.icims.com",
   "name": "Peraton",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-06-01)",
   "last_seen": "2026-12-18",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-persistentsystems.icims.com": {
   "kind": "icims",
@@ -2741,14 +2741,14 @@
   "host": "careers-qinetiqus.icims.com",
   "name": "QinetiQ US",
   "first_seen": "2026-11-25",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-11-24)",
   "last_seen": "2026-12-18",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-rambus.icims.com": {
   "kind": "icims",
@@ -2809,14 +2809,14 @@
   "host": "careers-stellantsystems.icims.com",
   "name": "Stellant Systems",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-03-24)",
   "last_seen": "2026-04-09",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:careers-werfen.icims.com": {
   "kind": "icims",
@@ -2855,14 +2855,14 @@
   "host": "jobs-sierralobo.icims.com",
   "name": "Sierra Lobo",
   "first_seen": "2026-11-20",
-  "fails": 6,
+  "fails": 7,
   "state": "repair",
   "via": "list link (2026-09-14)",
   "last_seen": "2026-11-05",
   "last_ok": "2026-12-17",
   "error": "HTTP 504",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "icims:uscareers-lennox.icims.com": {
   "kind": "icims",
@@ -3003,6 +3003,21 @@
   "last_ok": "2026-12-18",
   "validated": "2026-11-22"
  },
+ "jazzhr:vectech": {
+  "kind": "jazzhr",
+  "board": "vectech",
+  "name": "VecTech",
+  "first_seen": "2026-12-18",
+  "fails": 0,
+  "state": "active",
+  "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering & Assembly Intern (Spring 2027))",
+  "engineering": true,
+  "last_seen": "2026-12-18",
+  "label": "VecTech",
+  "tried": "2026-12-18",
+  "last_ok": "2026-12-18",
+  "validated": "2026-12-18"
+ },
  "jibe:careers.amd.com": {
   "kind": "jibe",
   "host": "careers.amd.com",
@@ -3023,80 +3038,80 @@
   "host": "careers.arcfield.com",
   "name": "Arcfield",
   "first_seen": "2026-11-06",
-  "fails": 6,
+  "fails": 7,
   "last_seen": "2026-11-10",
   "state": "repair",
   "last_ok": "2026-12-17",
   "error": "<urlopen error timed out>",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "jibe:careers.garmin.com": {
   "kind": "jibe",
   "host": "careers.garmin.com",
   "name": "Garmin",
   "first_seen": "2026-11-05",
-  "fails": 6,
+  "fails": 7,
   "engineering": true,
   "last_seen": "2026-10-21",
   "state": "repair",
   "last_ok": "2026-12-17",
   "error": "Expecting value: line 1 column 1 (char 0)",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "jibe:careers.gov2x.com": {
   "kind": "jibe",
   "host": "careers.gov2x.com",
   "name": "V2X",
   "first_seen": "2026-11-02",
-  "fails": 6,
+  "fails": 7,
   "last_seen": "2026-12-18",
   "state": "repair",
   "last_ok": "2026-12-17",
   "error": "<urlopen error timed out>",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "jibe:careers.jhuapl.edu": {
   "kind": "jibe",
   "host": "careers.jhuapl.edu",
   "name": "Johns Hopkins Applied Physics Laboratory",
   "first_seen": "2026-10-27",
-  "fails": 6,
+  "fails": 7,
   "last_seen": "2026-12-18",
   "state": "repair",
   "last_ok": "2026-12-17",
   "error": "<urlopen error timed out>",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "jibe:careers.rivian.com": {
   "kind": "jibe",
   "host": "careers.rivian.com",
   "name": "Rivian",
   "first_seen": "2026-11-05",
-  "fails": 6,
+  "fails": 7,
   "engineering": true,
   "last_seen": "2026-12-01",
   "state": "repair",
   "last_ok": "2026-12-17",
   "error": "<urlopen error timed out>",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "jibe:careers.spiritaero.com": {
   "kind": "jibe",
   "host": "careers.spiritaero.com",
   "name": "Spirit AeroSystems",
   "first_seen": "2026-10-27",
-  "fails": 6,
+  "fails": 7,
   "last_seen": "2026-11-04",
   "state": "repair",
   "last_ok": "2026-12-17",
   "error": "<urlopen error timed out>",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "jibe:careers.viasat.com": {
   "kind": "jibe",
@@ -3176,13 +3191,13 @@
   "host": "spa.jibeapply.com",
   "name": "Systems Planning and Analysis",
   "first_seen": "2026-11-06",
-  "fails": 6,
+  "fails": 7,
   "last_seen": "2026-12-18",
   "state": "repair",
   "last_ok": "2026-12-17",
   "error": "<urlopen error timed out>",
   "fail_since": "2026-12-17",
-  "next_try": "2026-12-26"
+  "next_try": "2027-01-01"
  },
  "lever:acronaviation": {
   "kind": "lever",
