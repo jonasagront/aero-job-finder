@@ -1,4 +1,4 @@
-# 50 new internships, 1 deadline soon, 180 sources failing (Dec 19)
+# 53 new internships, 1 deadline soon, 181 sources failing (Dec 19)
 
 ## New since the last digest (best fits first)
 
@@ -17,9 +17,9 @@
 - **65** Sherwin-Williams: [2027 Summer Engineering Co-Op - Moline, IL](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625167) · Moline, IL, United States · posted 2026-12-18 · All engineering
 - **62** Stryker: [R&D Operations Intern](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Salt-Lake-City-Utah/R-D-Operations-Intern_R572768) · Salt Lake City, Utah · posted 2026-12-18 · All engineering
 - **56** Moog: [Intern, Design Engineering - Embedded Systems](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) · Blacksburg, VA · posted 2026-12-18 · All engineering
-- ...and 35 more
+- ...and 38 more
 
-All 61 newly found (11 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 65 newly found (12 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -27,6 +27,7 @@ All 61 newly found (11 only in All opportunities): https://jonasagront.github.io
 
 ## Collection problems
 
+- Airbus: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
 - CAE: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-18) — check by hand: https://cae.wd3.myworkdayjobs.com/career
 - Jabil: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://jabil.wd5.myworkdayjobs.com/Jabil_Careers
 - Carpenter Technology: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://cartech.wd5.myworkdayjobs.com/CTCExternal
@@ -46,7 +47,6 @@ All 61 newly found (11 only in All opportunities): https://jonasagront.github.io
 - Johnson & Johnson: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://jj.wd5.myworkdayjobs.com/JJ
 - Philips: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-16) — check by hand: https://philips.wd3.myworkdayjobs.com/jobs-and-careers
 - Solar Turbines: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://cat.wd5.myworkdayjobs.com/solarturbines
-- National Laboratory of the Rockies: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://nrel.wd5.myworkdayjobs.com/NLR
-- 4 sources read only partly this run (postings they didn't return are kept, not treated as closed)
+- 3 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/
