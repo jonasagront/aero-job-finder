@@ -143,38 +143,6 @@
    "date": "2026-11-24",
    "boards": [
     {
-     "source": "AirCapture",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 5
-    },
-    {
-     "source": "Airbus",
-     "kind": "workday",
-     "in_scope": 42,
-     "found": 42,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 1994
-    },
-    {
-     "source": "Caterpillar Inc.",
-     "kind": "workday",
-     "in_scope": 2,
-     "found": 2,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 979
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "boards": [
-    {
      "source": "Albedo",
      "kind": "greenhouse",
      "in_scope": 0,
@@ -1726,6 +1694,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "boards": []
   },
   {
    "date": "2026-12-19",
