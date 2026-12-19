@@ -140,37 +140,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-22",
-   "boards": [
-    {
-     "source": "Advanced Space",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 6
-    },
-    {
-     "source": "AeroVironment",
-     "kind": "workday",
-     "in_scope": 1,
-     "found": 1,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 407
-    },
-    {
-     "source": "AnySignal",
-     "kind": "lever",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
-  {
    "date": "2026-11-23",
    "boards": [
     {
@@ -1853,6 +1822,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "boards": []
   }
  ]
 }
