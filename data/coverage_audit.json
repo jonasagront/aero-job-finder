@@ -143,38 +143,6 @@
    "date": "2026-11-23",
    "boards": [
     {
-     "source": "ADT",
-     "kind": "oracle",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 0
-    },
-    {
-     "source": "Aerotech",
-     "kind": "jazzhr",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 6
-    },
-    {
-     "source": "Continental",
-     "kind": "smartrecruiters",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 29
-    }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "boards": [
-    {
      "source": "Aevex Aerospace",
      "kind": "greenhouse",
      "in_scope": 1,
@@ -1822,6 +1790,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "boards": []
   },
   {
    "date": "2026-12-19",

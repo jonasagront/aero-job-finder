@@ -350,7 +350,7 @@
   "board": "firstordereffects",
   "name": "First Order Effects",
   "first_seen": "2026-10-28",
-  "fails": 14,
+  "fails": 15,
   "last_seen": "2026-11-30",
   "state": "repair",
   "last_ok": "2026-12-14",
@@ -618,7 +618,7 @@
   "board": "oligo",
   "name": "Oligo Space",
   "first_seen": "2026-10-30",
-  "fails": 7,
+  "fails": 8,
   "last_seen": "2026-11-04",
   "state": "repair",
   "last_ok": "2026-12-17",
@@ -1073,12 +1073,15 @@
   ],
   "name": "General Atomics",
   "first_seen": "2026-11-20",
-  "fails": 0,
-  "state": "active",
+  "fails": 1,
+  "state": "repair",
   "via": "list link (2026-09-24)",
   "last_seen": "2026-12-17",
   "label": "General Atomics (25539)",
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-19",
+  "error": "site 5310: no search token on the page",
+  "fail_since": "2026-12-19",
+  "next_try": "2026-12-19"
  },
  "breezy:benchmark-space-systems-inc": {
   "kind": "breezy",
@@ -1385,7 +1388,7 @@
   "board": "dawnaerospace",
   "name": "Dawn Aerospace",
   "first_seen": "2026-10-28",
-  "fails": 53,
+  "fails": 54,
   "last_seen": "2026-11-11",
   "state": "repair",
   "last_ok": "2026-11-25",
@@ -1678,7 +1681,7 @@
   "board": "jetzero",
   "name": "JetZero",
   "first_seen": "2026-11-05",
-  "fails": 30,
+  "fails": 31,
   "last_seen": "2026-10-05",
   "state": "repair",
   "last_ok": "2026-12-06",
@@ -2513,7 +2516,7 @@
   "host": "careers-cirrusaircraft.icims.com",
   "name": "Cirrus Aircraft",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-10-19)",
   "last_seen": "2026-11-03",
@@ -2527,7 +2530,7 @@
   "host": "careers-gd-ots.icims.com",
   "name": "General Dynamics OTS",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-09-16)",
   "last_seen": "2026-12-16",
@@ -2541,7 +2544,7 @@
   "host": "careers-gdbiw.icims.com",
   "name": "General Dynamics Bath Iron Works",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-09-28)",
   "last_seen": "2026-09-28",
@@ -2565,7 +2568,7 @@
   "host": "careers-gdms.icims.com",
   "name": "General Dynamics Mission Systems",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-10-26)",
   "last_seen": "2026-12-19",
@@ -2633,7 +2636,7 @@
   "host": "careers-iridium.icims.com",
   "name": "Iridium",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-09-30)",
   "last_seen": "2026-12-19",
@@ -2647,7 +2650,7 @@
   "host": "careers-jobyaviation.icims.com",
   "name": "Joby Aviation",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-10-17)",
   "last_seen": "2026-12-19",
@@ -2679,7 +2682,7 @@
   "host": "careers-magaero.icims.com",
   "name": "MAG Aerospace",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-08-24)",
   "last_seen": "2026-08-24",
@@ -2711,7 +2714,7 @@
   "host": "careers-peraton.icims.com",
   "name": "Peraton",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-06-01)",
   "last_seen": "2026-12-19",
@@ -2741,7 +2744,7 @@
   "host": "careers-qinetiqus.icims.com",
   "name": "QinetiQ US",
   "first_seen": "2026-11-25",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-11-24)",
   "last_seen": "2026-12-19",
@@ -2809,7 +2812,7 @@
   "host": "careers-stellantsystems.icims.com",
   "name": "Stellant Systems",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-03-24)",
   "last_seen": "2026-04-09",
@@ -2855,7 +2858,7 @@
   "host": "jobs-sierralobo.icims.com",
   "name": "Sierra Lobo",
   "first_seen": "2026-11-20",
-  "fails": 8,
+  "fails": 9,
   "state": "repair",
   "via": "list link (2026-09-14)",
   "last_seen": "2026-11-05",
@@ -3038,7 +3041,7 @@
   "host": "careers.arcfield.com",
   "name": "Arcfield",
   "first_seen": "2026-11-06",
-  "fails": 8,
+  "fails": 9,
   "last_seen": "2026-11-10",
   "state": "repair",
   "last_ok": "2026-12-17",
@@ -3051,7 +3054,7 @@
   "host": "careers.garmin.com",
   "name": "Garmin",
   "first_seen": "2026-11-05",
-  "fails": 8,
+  "fails": 9,
   "engineering": true,
   "last_seen": "2026-10-21",
   "state": "repair",
@@ -3065,7 +3068,7 @@
   "host": "careers.gov2x.com",
   "name": "V2X",
   "first_seen": "2026-11-02",
-  "fails": 8,
+  "fails": 9,
   "last_seen": "2026-12-19",
   "state": "repair",
   "last_ok": "2026-12-17",
@@ -3078,7 +3081,7 @@
   "host": "careers.jhuapl.edu",
   "name": "Johns Hopkins Applied Physics Laboratory",
   "first_seen": "2026-10-27",
-  "fails": 8,
+  "fails": 9,
   "last_seen": "2026-12-19",
   "state": "repair",
   "last_ok": "2026-12-17",
@@ -3091,7 +3094,7 @@
   "host": "careers.rivian.com",
   "name": "Rivian",
   "first_seen": "2026-11-05",
-  "fails": 8,
+  "fails": 9,
   "engineering": true,
   "last_seen": "2026-12-01",
   "state": "repair",
@@ -3105,7 +3108,7 @@
   "host": "careers.spiritaero.com",
   "name": "Spirit AeroSystems",
   "first_seen": "2026-10-27",
-  "fails": 8,
+  "fails": 9,
   "last_seen": "2026-11-04",
   "state": "repair",
   "last_ok": "2026-12-17",
@@ -3191,7 +3194,7 @@
   "host": "spa.jibeapply.com",
   "name": "Systems Planning and Analysis",
   "first_seen": "2026-11-06",
-  "fails": 8,
+  "fails": 9,
   "last_seen": "2026-12-19",
   "state": "repair",
   "last_ok": "2026-12-17",
@@ -5020,7 +5023,7 @@
   "engineering": true,
   "last_seen": "2026-11-09",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:adobe.wd5.myworkdayjobs.com/external_experienced": {
   "kind": "workday",
@@ -5035,7 +5038,7 @@
   "last_seen": "2026-12-11",
   "label": "Adobe",
   "tried": "2026-12-15",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-12-15"
  },
  "workday:aero.wd5.myworkdayjobs.com/external": {
@@ -5073,7 +5076,7 @@
   "last_seen": "2026-08-27",
   "label": "Air Products",
   "tried": "2026-11-23",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-23"
  },
  "workday:allegion.wd5.myworkdayjobs.com/careers": {
@@ -5086,7 +5089,7 @@
   "engineering": true,
   "last_seen": "2026-10-02",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:allegion.wd5.myworkdayjobs.com/earlytalent_careers": {
   "kind": "workday",
@@ -5099,7 +5102,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Engineering Intern - Product Lifecycle Engineering)",
   "engineering": true,
   "last_seen": "2026-09-11",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-22",
   "label": "Allegion (EarlyTalent_Careers)"
  },
@@ -5113,7 +5116,7 @@
   "engineering": true,
   "last_seen": "2026-10-19",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:amainc.wd12.myworkdayjobs.com/ama_careers": {
   "kind": "workday",
@@ -5149,7 +5152,7 @@
   "last_seen": "2026-10-22",
   "state": "active",
   "label": "Ambarella",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:amcor.wd5.myworkdayjobs.com/amcor_external_career_site": {
   "kind": "workday",
@@ -5164,7 +5167,7 @@
   "last_seen": "2026-10-20",
   "label": "Amcor",
   "tried": "2026-11-23",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-23"
  },
  "workday:analogdevices.wd1.myworkdayjobs.com/external": {
@@ -5178,7 +5181,7 @@
   "last_seen": "2026-12-17",
   "state": "active",
   "label": "Analog Devices",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:aptiv.wd5.myworkdayjobs.com/aptiv_careers": {
   "kind": "workday",
@@ -5191,7 +5194,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern - Tooling)",
   "engineering": true,
   "last_seen": "2026-10-08",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-20"
  },
  "workday:asml.wd3.myworkdayjobs.com/asmlext1": {
@@ -5205,7 +5208,7 @@
   "last_seen": "2026-12-15",
   "state": "active",
   "label": "ASML",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:austalusa.wd1.myworkdayjobs.com/austal": {
   "kind": "workday",
@@ -5218,7 +5221,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. Mechanical Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-10-27",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-20"
  },
  "workday:avav.wd1.myworkdayjobs.com/avav": {
@@ -5256,7 +5259,7 @@
   "last_seen": "2026-10-06",
   "label": "Badger Meter",
   "tried": "2026-11-23",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-23"
  },
  "workday:bah.wd1.myworkdayjobs.com/bah_jobs": {
@@ -5283,7 +5286,7 @@
   "last_seen": "2026-11-25",
   "label": "Barr",
   "tried": "2026-11-23",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-23"
  },
  "workday:biotechne.wd5.myworkdayjobs.com/biotechne": {
@@ -5299,7 +5302,7 @@
   "last_seen": "2026-02-19",
   "label": "Bio-Techne",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers": {
@@ -5315,7 +5318,7 @@
   "last_seen": "2026-12-08",
   "label": "Bloom Energy",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:blueorigin.wd5.myworkdayjobs.com/blueorigin": {
@@ -5359,7 +5362,7 @@
   "fails": 0,
   "last_seen": "2026-12-15",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:borgwarner.wd5.myworkdayjobs.com/borgwarner_careers": {
   "kind": "workday",
@@ -5371,7 +5374,7 @@
   "engineering": true,
   "last_seen": "2026-10-28",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:bostondynamics.wd1.myworkdayjobs.com/boston_dynamics": {
   "kind": "workday",
@@ -5383,7 +5386,7 @@
   "engineering": true,
   "last_seen": "2026-12-17",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:brunswick.wd1.myworkdayjobs.com/search": {
   "kind": "workday",
@@ -5395,7 +5398,7 @@
   "engineering": true,
   "last_seen": "2026-09-03",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:caci.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -5421,7 +5424,7 @@
   "last_seen": "2026-12-07",
   "label": "Cadence Design Systems",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:cadence.wd1.myworkdayjobs.com/univ_careers": {
@@ -5437,7 +5440,7 @@
   "last_seen": "2026-02-27",
   "label": "Cadence Design Systems (Univ_Careers)",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:cadence.wd1.myworkdayjobs.com/university_talent": {
@@ -5453,7 +5456,7 @@
   "last_seen": "2026-02-27",
   "label": "Cadence Design Systems (University_Talent)",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:cadence.wd1.myworkdayjobs.com/university_talent_intern": {
@@ -5469,7 +5472,7 @@
   "last_seen": "2026-02-27",
   "label": "Cadence Design Systems (University_Talent_Intern)",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:cae.wd3.myworkdayjobs.com/career": {
@@ -5505,7 +5508,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. Maintenance Intern - Mechanical)",
   "engineering": true,
   "last_seen": "2026-12-10",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-20"
  },
  "workday:cat.wd5.myworkdayjobs.com/caterpillarcareers": {
@@ -5530,7 +5533,7 @@
   "engineering": true,
   "last_seen": "2026-11-24",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:chartermfg.wd5.myworkdayjobs.com/charter_careers": {
   "kind": "workday",
@@ -5545,7 +5548,7 @@
   "last_seen": "2026-10-14",
   "label": "Charter Manufacturing",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:ciena.wd5.myworkdayjobs.com/careers": {
@@ -5559,7 +5562,7 @@
   "last_seen": "2026-11-16",
   "state": "active",
   "label": "Ciena",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:cisco.wd5.myworkdayjobs.com/cisco_careers": {
   "kind": "workday",
@@ -5572,7 +5575,7 @@
   "last_seen": "2026-11-17",
   "state": "active",
   "label": "Cisco",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:citjpl.wd5.myworkdayjobs.com/jobs": {
   "kind": "workday",
@@ -5606,7 +5609,7 @@
   "last_seen": "2026-11-04",
   "state": "active",
   "label": "Cubic (cubic_global_careers)",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:cubic.wd1.myworkdayjobs.com/cubic_usa_careers": {
   "kind": "workday",
@@ -5641,7 +5644,7 @@
   "last_seen": "2026-12-09",
   "state": "active",
   "label": "Danaher Corporation",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:dell.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -5674,7 +5677,7 @@
   "last_seen": "2026-02-17",
   "label": "The Walt Disney Company",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:draper.wd5.myworkdayjobs.com/draper_careers": {
@@ -5699,7 +5702,7 @@
   "last_seen": "2026-11-17",
   "state": "active",
   "label": "Daimler Truck",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:ebi.wd5.myworkdayjobs.com/ebadcareers": {
   "kind": "workday",
@@ -5723,7 +5726,7 @@
   "last_seen": "2026-11-03",
   "state": "active",
   "label": "Zurn Elkay Water Solutions",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:entegris.wd1.myworkdayjobs.com/entegriscareers": {
   "kind": "workday",
@@ -5736,7 +5739,7 @@
   "last_seen": "2026-11-13",
   "state": "active",
   "label": "Entegris",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:entrust.wd1.myworkdayjobs.com/entrustcareers": {
   "kind": "workday",
@@ -5751,7 +5754,7 @@
   "last_seen": "2026-10-16",
   "label": "Entrust",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:everestre.wd5.myworkdayjobs.com/careers": {
@@ -5767,7 +5770,7 @@
   "last_seen": "2026-09-15",
   "label": "Everest",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:fermilab.wd5.myworkdayjobs.com/fermilabcareers": {
@@ -5781,7 +5784,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. VALOR VetTech Mechanical Internship - Summer 2027)",
   "engineering": true,
   "last_seen": "2026-10-05",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-20"
  },
  "workday:fireflyspace.wd115.myworkdayjobs.com/firefly": {
@@ -5806,7 +5809,7 @@
   "last_seen": "2026-11-04",
   "state": "active",
   "label": "Flextronics International",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:flir.wd1.myworkdayjobs.com/flircareers": {
   "kind": "workday",
@@ -5831,7 +5834,7 @@
   "last_seen": "2026-12-15",
   "label": "FOX",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:freseniusmedicalcare.wd3.myworkdayjobs.com/fme": {
@@ -5860,7 +5863,7 @@
   "last_seen": "2026-10-28",
   "label": "GAF",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:gdit.wd5.myworkdayjobs.com/external_career_site": {
@@ -5883,7 +5886,7 @@
   "last_seen": "2026-12-19",
   "state": "active",
   "label": "General Dynamics Information Technology",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:geaerospace.wd5.myworkdayjobs.com/ge_externalsite": {
   "kind": "workday",
@@ -5920,7 +5923,7 @@
   "engineering": true,
   "last_seen": "2026-10-26",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:generalmotors.wd5.myworkdayjobs.com/careers_gm": {
   "kind": "workday",
@@ -5947,7 +5950,7 @@
   "last_seen": "2026-09-09",
   "label": "GE Vernova (only_confidential_executive_recruiting)",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:gevernova.wd5.myworkdayjobs.com/vernova_externalsite": {
@@ -5975,7 +5978,7 @@
   "last_seen": "2026-11-06",
   "state": "active",
   "label": "Global Infrastructure",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:globalfoundries.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -5988,7 +5991,7 @@
   "last_seen": "2026-11-02",
   "state": "active",
   "label": "GlobalFoundries",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway": {
   "kind": "workday",
@@ -6011,7 +6014,7 @@
   "last_seen": "2026-11-02",
   "state": "active",
   "label": "Gorbel",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:granite.wd1.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -6026,7 +6029,7 @@
   "last_seen": "2026-11-06",
   "label": "Granite Construction",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:gtsgbu.wd3.myworkdayjobs.com/careers": {
@@ -6084,7 +6087,7 @@
   "last_seen": "2026-10-13",
   "label": "Heidelberg Materials",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:hendrick.wd5.myworkdayjobs.com/hmscareers": {
@@ -6122,7 +6125,7 @@
   "last_seen": "2025-10-02",
   "label": "Highmark Health",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:hitachi.wd1.myworkdayjobs.com/hitachi": {
@@ -6135,7 +6138,7 @@
   "engineering": true,
   "last_seen": "2026-11-06",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:hntb.wd5.myworkdayjobs.com/hntb_careers": {
   "kind": "workday",
@@ -6148,7 +6151,7 @@
   "last_seen": "2026-10-27",
   "state": "active",
   "label": "HNTB",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:hp.wd5.myworkdayjobs.com/externalcareersite": {
   "kind": "workday",
@@ -6161,7 +6164,7 @@
   "last_seen": "2026-09-28",
   "state": "active",
   "label": "Hewlett Packard",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:hp.wd5.myworkdayjobs.com/exteu-ac-careersite": {
   "kind": "workday",
@@ -6174,7 +6177,7 @@
   "last_seen": "2026-12-05",
   "state": "active",
   "label": "Hewlett Packard (EXTEU-AC-CareerSite)",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:hpe.wd5.myworkdayjobs.com/jobsathpe": {
   "kind": "workday",
@@ -6187,7 +6190,7 @@
   "last_seen": "2026-11-19",
   "state": "active",
   "label": "Hewlett Packard Enterprise",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:hypertherm.wd503.myworkdayjobs.com/hypertherm-careers": {
   "kind": "workday",
@@ -6202,7 +6205,7 @@
   "last_seen": "2026-11-06",
   "label": "Hypertherm",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:imeg.wd1.myworkdaysite.com/imeg_careers": {
@@ -6217,7 +6220,7 @@
   "last_seen": "2026-10-30",
   "state": "active",
   "label": "IMEG",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:intel.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -6244,7 +6247,7 @@
   "last_seen": "2026-09-01",
   "label": "Omnicom Group",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:irhythmtech.wd5.myworkdayjobs.com/irhythm": {
@@ -6260,7 +6263,7 @@
   "last_seen": "2026-04-17",
   "label": "iRhythm Technologies",
   "tried": "2026-11-24",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-24"
  },
  "workday:jabil.wd5.myworkdayjobs.com/jabil_careers": {
@@ -6273,7 +6276,7 @@
   "engineering": true,
   "last_seen": "2026-11-30",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:jci.wd5.myworkdayjobs.com/jci": {
   "kind": "workday",
@@ -6288,7 +6291,7 @@
   "last_seen": "2026-11-25",
   "label": "Johnson Controls",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:jj.wd5.myworkdayjobs.com/jj": {
@@ -6301,7 +6304,7 @@
   "engineering": true,
   "last_seen": "2026-09-23",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:kbr.wd5.myworkdayjobs.com/kbr_careers": {
   "kind": "workday",
@@ -6357,7 +6360,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. Opto-Mechanical Intern)",
   "engineering": true,
   "last_seen": "2026-10-16",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-20",
   "label": "KLA"
  },
@@ -6372,7 +6375,7 @@
   "last_seen": "2026-12-17",
   "state": "active",
   "label": "KLA (Search)",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:kla.wd1.myworkdayjobs.com/ur": {
   "kind": "workday",
@@ -6385,7 +6388,7 @@
   "last_seen": "2026-12-17",
   "state": "active",
   "label": "KLA (UR)",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:labcorp.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -6400,7 +6403,7 @@
   "last_seen": "2026-09-14",
   "label": "LabCorp",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:leidos.wd5.myworkdayjobs.com/external": {
@@ -6427,7 +6430,7 @@
   "last_seen": "2026-10-12",
   "label": "Life Fitness",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:lumentum.wd5.myworkdayjobs.com/lite": {
@@ -6443,7 +6446,7 @@
   "last_seen": "2026-10-19",
   "label": "Lumentum",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:magna.wd3.myworkdaysite.com/magna": {
@@ -6460,7 +6463,7 @@
   "last_seen": "2026-09-14",
   "label": "Magna",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:marvell.wd1.myworkdayjobs.com/marvellcareers": {
@@ -6474,7 +6477,7 @@
   "last_seen": "2026-11-19",
   "state": "active",
   "label": "Marvell",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:marvell.wd1.myworkdayjobs.com/marvellcareers2": {
   "kind": "workday",
@@ -6487,7 +6490,7 @@
   "last_seen": "2026-10-05",
   "state": "active",
   "label": "Marvell (MarvellCareers2)",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:masco.wd1.myworkdayjobs.com/deltafaucet": {
   "kind": "workday",
@@ -6502,7 +6505,7 @@
   "last_seen": "2026-09-10",
   "label": "Delta Faucet",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:masco.wd1.myworkdayjobs.com/masco": {
@@ -6518,7 +6521,7 @@
   "last_seen": "2026-09-10",
   "label": "Masco",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:maxar.wd1.myworkdayjobs.com/vantor": {
@@ -6544,7 +6547,7 @@
   "last_seen": "2026-11-13",
   "label": "Menasha Corporation",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:michelinhr.wd3.myworkdayjobs.com/michelin": {
@@ -6575,7 +6578,7 @@
   "last_seen": "2026-04-22",
   "state": "active",
   "label": "Microchip Technology",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:micron.wd1.myworkdayjobs.com/external": {
   "kind": "workday",
@@ -6588,7 +6591,7 @@
   "last_seen": "2026-12-15",
   "state": "active",
   "label": "Micron Technology",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:mii.wd5.myworkdayjobs.com/universityrecruiting": {
   "kind": "workday",
@@ -6620,7 +6623,7 @@
   "last_seen": "2026-11-24",
   "label": "Moderna",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:modmed.wd501.myworkdayjobs.com/modmed12": {
@@ -6634,7 +6637,7 @@
   "via": "replacement for greenhouse:modernizingmedicineinc (failing since 2026-11-21)",
   "engineering": true,
   "label": "Modernizing Medicine",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:momentive.wd1.myworkdayjobs.com/mc": {
   "kind": "workday",
@@ -6649,7 +6652,7 @@
   "last_seen": "2026-11-10",
   "label": "Momentive",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:moog.wd5.myworkdayjobs.com/moog_external_career_site": {
@@ -6674,7 +6677,7 @@
   "last_seen": "2026-11-17",
   "state": "active",
   "label": "Motorola",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:multimatic.wd10.myworkdayjobs.com/mmec": {
   "kind": "workday",
@@ -6700,7 +6703,7 @@
   "last_seen": "2026-12-14",
   "label": "7-Eleven",
   "tried": "2026-12-16",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-12-16"
  },
  "workday:ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site": {
@@ -6724,7 +6727,7 @@
   "engineering": true,
   "last_seen": "2026-12-02",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:nvent.wd5.myworkdayjobs.com/nvent": {
   "kind": "workday",
@@ -6737,7 +6740,7 @@
   "last_seen": "2026-11-04",
   "state": "active",
   "label": "nVent",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite": {
   "kind": "workday",
@@ -6750,7 +6753,7 @@
   "last_seen": "2026-11-19",
   "state": "active",
   "label": "NVIDIA",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:nwis.wd12.myworkdayjobs.com/nw": {
   "kind": "workday",
@@ -6792,7 +6795,7 @@
   "last_seen": "2026-11-20",
   "label": "OATEY",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh": {
@@ -6871,7 +6874,7 @@
   "last_seen": "2025-12-31",
   "label": "Plug Power",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:radiancetech.wd12.myworkdayjobs.com/radiance_external": {
@@ -6898,7 +6901,7 @@
   "last_seen": "2026-02-02",
   "label": "Slate Auto",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:regalrexnord.wd1.myworkdayjobs.com/careers": {
@@ -6914,7 +6917,7 @@
   "last_seen": "2026-05-23",
   "label": "Regal Rexnord",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:roche.wd3.myworkdayjobs.com/roche-ext": {
@@ -6930,7 +6933,7 @@
   "last_seen": "2026-11-18",
   "label": "Roche",
   "tried": "2026-11-25",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-25"
  },
  "workday:rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers": {
@@ -6944,7 +6947,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. Test Engineering Intern)",
   "engineering": true,
   "last_seen": "2026-11-30",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-20",
   "label": "Rockwell Automation (External-Rockwell-Automation-Early-Careers)"
  },
@@ -6984,7 +6987,7 @@
   "last_seen": "2026-11-11",
   "label": "Saputo",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:sbdinc.wd1.myworkdayjobs.com/stanley_black_decker_career_site": {
@@ -7000,7 +7003,7 @@
   "last_seen": "2026-11-12",
   "label": "Stanley Black & Decker",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:scj.wd5.myworkdayjobs.com/external_career_site": {
@@ -7016,7 +7019,7 @@
   "last_seen": "2026-05-25",
   "label": "SC Johnson",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:sec.wd3.myworkdayjobs.com/samsung_careers": {
@@ -7044,7 +7047,7 @@
   "engineering": true,
   "last_seen": "2026-11-09",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:sensata.wd1.myworkdayjobs.com/sensata-careers": {
   "kind": "workday",
@@ -7057,7 +7060,7 @@
   "last_seen": "2026-09-16",
   "state": "active",
   "label": "Sensata",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:sierraspace.wd1.myworkdayjobs.com/sierra_space_external_career_site": {
   "kind": "workday",
@@ -7081,7 +7084,7 @@
   "last_seen": "2026-01-26",
   "state": "active",
   "label": "Silicon Laboratories",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:slihrms.wd3.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -7109,7 +7112,7 @@
   "last_seen": "2026-10-21",
   "label": "Smith+Nephew",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:snc.wd1.myworkdayjobs.com/snc_external_career_site": {
@@ -7159,7 +7162,7 @@
   "last_seen": "2026-11-30",
   "label": "STV",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:symbotic.wd504.myworkdayjobs.com/symbotic": {
@@ -7173,7 +7176,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. Hardware Engineer Intern - Hardware Engineering)",
   "engineering": true,
   "last_seen": "2026-09-21",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-20",
   "label": "Symbotic (Symbotic)"
  },
@@ -7190,7 +7193,7 @@
   "last_seen": "2026-03-17",
   "label": "Tandem Diabetes Care",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:thales.wd3.myworkdayjobs.com/careers": {
@@ -7217,7 +7220,7 @@
   "last_seen": "2026-11-12",
   "label": "Thermo Fisher Scientific",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers": {
@@ -7233,7 +7236,7 @@
   "last_seen": "2026-11-05",
   "label": "Tranetechnologies",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:trekbikes.wd1.myworkdayjobs.com/trek": {
@@ -7249,7 +7252,7 @@
   "last_seen": "2026-10-23",
   "label": "TREK",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:trimble.wd1.myworkdayjobs.com/trimblecareers": {
@@ -7265,7 +7268,7 @@
   "last_seen": "2026-12-14",
   "label": "Trimble",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:tsc.wd12.myworkdayjobs.com/tsc-careers": {
@@ -7281,7 +7284,7 @@
   "last_seen": "2026-11-18",
   "label": "TSC",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:ttc.wd1.myworkdayjobs.com/toro_external_careers": {
@@ -7294,7 +7297,7 @@
   "engineering": true,
   "last_seen": "2026-11-12",
   "state": "active",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:tysonfoods.wd5.myworkdayjobs.com/tsn": {
   "kind": "workday",
@@ -7309,7 +7312,7 @@
   "last_seen": "2026-06-02",
   "label": "Tyson Foods",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:valeo.wd3.myworkdayjobs.com/valeo_jobs": {
@@ -7338,7 +7341,7 @@
   "last_seen": "2026-04-13",
   "label": "Veralto",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:verdantas.wd108.myworkdayjobs.com/verdantas": {
@@ -7354,7 +7357,7 @@
   "last_seen": "2026-10-23",
   "label": "Verdantas",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:vermeer.wd5.myworkdayjobs.com/externalcareersite": {
@@ -7370,7 +7373,7 @@
   "last_seen": "2026-08-31",
   "label": "Vermeer",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:viavisolutions.wd1.myworkdayjobs.com/careers": {
@@ -7384,7 +7387,7 @@
   "last_seen": "2026-11-09",
   "state": "active",
   "label": "Viavi Solutions",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:wonder.wd1.myworkdayjobs.com/wg": {
   "kind": "workday",
@@ -7399,7 +7402,7 @@
   "last_seen": "2026-09-04",
   "label": "Wonder",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:woodward.wd5.myworkdayjobs.com/woodward": {
@@ -7423,7 +7426,7 @@
   "via": "1 mechanical/aerospace internship on the lists (e.g. Substation Design Engineering Intern (Fall/Winter))",
   "engineering": true,
   "last_seen": "2026-10-27",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-20"
  },
  "workday:xenergy.wd5.myworkdayjobs.com/x-energyus": {
@@ -7439,7 +7442,7 @@
   "last_seen": "2026-09-17",
   "label": "X-energy",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:zebra.wd501.myworkdayjobs.com/zebra_careers": {
@@ -7453,7 +7456,7 @@
   "last_seen": "2026-11-03",
   "state": "active",
   "label": "Zebra Technologies",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  },
  "workday:zekelman.wd12.myworkdayjobs.com/careers": {
   "kind": "workday",
@@ -7468,7 +7471,7 @@
   "last_seen": "2026-09-21",
   "label": "Zekelman Industries",
   "tried": "2026-11-26",
-  "last_ok": "2026-12-17",
+  "last_ok": "2026-12-19",
   "validated": "2026-11-26"
  },
  "workday:zoll.wd5.myworkdayjobs.com/zollmedicalcorp": {
@@ -7482,6 +7485,6 @@
   "last_seen": "2026-10-29",
   "state": "active",
   "label": "ZOLL Medical Corporation",
-  "last_ok": "2026-12-17"
+  "last_ok": "2026-12-19"
  }
 }
