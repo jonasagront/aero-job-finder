@@ -1,37 +1,135 @@
 {
- "date": "2026-12-19",
- "read": 53213,
- "kept": 1363,
+ "date": "2026-12-20",
+ "read": 45960,
+ "kept": 1325,
  "counts": {
   "title and link checks": {
-   "not an internship": 16731,
-   "not an engineering role": 11291,
-   "not engineering (title or majors listed)": 2432,
-   "not engineering (title)": 1681,
-   "graduate-student role": 754,
-   "full-time, new-grad or trade role (not a student program)": 99
+   "not an internship": 16589,
+   "not an engineering role": 10823,
+   "not engineering (title)": 1706,
+   "not engineering (title or majors listed)": 1549,
+   "graduate-student role": 678,
+   "full-time, new-grad or trade role (not a student program)": 112
   },
   "basic checks": {
-   "posting too old": 4503,
-   "outside the U.S.": 240,
-   "not engineering": 160,
-   "not for students (skillbridge)": 94,
-   "not for students (high school)": 18,
-   "not for students (postdoc*)": 4,
+   "posting too old": 4500,
+   "outside the U.S.": 236,
+   "not engineering": 144,
+   "not for students (skillbridge)": 79,
+   "not for students (high school)": 12,
    "not for students (transitioning service member*)": 3,
+   "not for students (postdoc*)": 3,
    "not for students (post grad student)": 1
   },
   "other": {
-   "lead (no company link) at a company outside aerospace and motorsport": 10227
+   "lead (no company link) at a company outside aerospace and motorsport": 5356
   }
  },
  "examples": {
+  "not engineering (title or majors listed)": [
+   {
+    "company": "Eaton",
+    "title": "Contracts and Commercial Intern",
+    "url": "https://eaton.eightfold.ai/careers/job/687239268764",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "Internship: Commercial Coordinator (4-month) - Burlington, ON",
+    "url": "https://eaton.eightfold.ai/careers/job/687240418714",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "Internship: Customer Success Specialist (4-month) - Burlington, ON",
+    "url": "https://eaton.eightfold.ai/careers/job/687240416061",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "National Account Manager - Bussmann Broker Wholesale & Co-op Accounts",
+    "url": "https://eaton.eightfold.ai/careers/job/687239622185",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "Eng Assistant Co-op",
+    "url": "https://eaton.eightfold.ai/careers/job/687239918783",
+    "source": "Eaton"
+   },
+   {
+    "company": "John Deere",
+    "title": "Part-Time Student - Waterloo, IA",
+    "url": "https://careers.deere.com/careers/job/137483999734",
+    "source": "John Deere"
+   },
+   {
+    "company": "John Deere",
+    "title": "Part-Time Student - Electrification - Morrisville, NC",
+    "url": "https://careers.deere.com/careers/job/137483235535",
+    "source": "John Deere"
+   },
+   {
+    "company": "Whirlpool",
+    "title": "The Possibilities at Home (P@TH) Internship - May 2027",
+    "url": "https://jobs.whirlpool.com/careers/job/34405818618",
+    "source": "Whirlpool"
+   },
+   {
+    "company": "NASSCO",
+    "title": "Internship",
+    "url": "https://jobs.nassco.com/job/Norfolk-Internship-VA-23523/1441104000/",
+    "source": "NASSCO"
+   },
+   {
+    "company": "BWXT",
+    "title": "Intern - Analytical Services (Year Round)",
+    "url": "https://careers.bwxt.com/job/Erwin-Intern-Analytical-Services-%28Year-Round%29-TN/1434278200/",
+    "source": "BWXT"
+   },
+   {
+    "company": "BWXT",
+    "title": "Intern, Safety",
+    "url": "https://careers.bwxt.com/job/Barberton-Intern%2C-Safety-OH/1452133100/",
+    "source": "BWXT"
+   },
+   {
+    "company": "BWXT",
+    "title": "Intern - Applications Development (Year-Round)",
+    "url": "https://careers.bwxt.com/job/Lynchburg-Intern-Applications-Development-%28Year-Round%29-VA-24501/1449049000/",
+    "source": "BWXT"
+   },
+   {
+    "company": "Westinghouse",
+    "title": "Summer Intern - Compliance",
+    "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Compliance-PA-16066/1439182900/",
+    "source": "Westinghouse"
+   },
+   {
+    "company": "Westinghouse",
+    "title": "APX PMO Process & Standards Intern",
+    "url": "https://careers.westinghousenuclear.com/job/Krakow-APX-PMO-Process-&-Standards-Intern-MA-30-701/1387985100/",
+    "source": "Westinghouse"
+   },
+   {
+    "company": "Westinghouse",
+    "title": "2027 Spring - Field Services Student Technician, NDE",
+    "url": "https://careers.westinghousenuclear.com/job/Madison-2027-Spring-Field-Services-Student-Technician%2C-NDE-PA-15663/1429692800/",
+    "source": "Westinghouse"
+   }
+  ],
   "full-time, new-grad or trade role (not a student program)": [
    {
-    "company": "Lockheed Martin",
-    "title": "Missile Mechanic Apprentice",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478309020",
-    "source": "Lockheed Martin"
+    "company": "Eaton",
+    "title": "Apprentice. IT. Development Program",
+    "url": "https://eaton.eightfold.ai/careers/job/687240496341",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "Apprentice. IT. Development Program",
+    "url": "https://eaton.eightfold.ai/careers/job/687240496622",
+    "source": "Eaton"
    },
    {
     "company": "Eaton",
@@ -49,18 +147,6 @@
     "company": "Eaton",
     "title": "Apprentice. IT. Infrastructure Admin Program",
     "url": "https://eaton.eightfold.ai/careers/job/687239705382",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
-    "title": "Apprentice. IT. Development Program",
-    "url": "https://eaton.eightfold.ai/careers/job/687240496341",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
-    "title": "Apprentice. IT. Development Program",
-    "url": "https://eaton.eightfold.ai/careers/job/687240496622",
     "source": "Eaton"
    },
    {
@@ -116,98 +202,12 @@
     "title": "Associate FPGA / ASIC Design Engineer - Summer 2027",
     "url": "https://careers.mitre.org/us/en/job/R117605",
     "source": "MITRE"
-   }
-  ],
-  "not engineering (title or majors listed)": [
-   {
-    "company": "Eaton",
-    "title": "Contracts and Commercial Intern",
-    "url": "https://eaton.eightfold.ai/careers/job/687239268764",
-    "source": "Eaton"
    },
    {
-    "company": "Eaton",
-    "title": "Internship: Commercial Coordinator (4-month) - Burlington, ON",
-    "url": "https://eaton.eightfold.ai/careers/job/687240418714",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
-    "title": "Internship: Customer Success Specialist (4-month) - Burlington, ON",
-    "url": "https://eaton.eightfold.ai/careers/job/687240416061",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
-    "title": "Eng Assistant Co-op",
-    "url": "https://eaton.eightfold.ai/careers/job/687239918783",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
-    "title": "National Account Manager - Bussmann Broker Wholesale & Co-op Accounts",
-    "url": "https://eaton.eightfold.ai/careers/job/687239622185",
-    "source": "Eaton"
-   },
-   {
-    "company": "John Deere",
-    "title": "Part-Time Student - Electrification - Morrisville, NC",
-    "url": "https://careers.deere.com/careers/job/137483235535",
-    "source": "John Deere"
-   },
-   {
-    "company": "John Deere",
-    "title": "Part-Time Student - Waterloo, IA",
-    "url": "https://careers.deere.com/careers/job/137483999734",
-    "source": "John Deere"
-   },
-   {
-    "company": "Whirlpool",
-    "title": "The Possibilities at Home (P@TH) Internship - May 2027",
-    "url": "https://jobs.whirlpool.com/careers/job/34405818618",
-    "source": "Whirlpool"
-   },
-   {
-    "company": "NASSCO",
-    "title": "Internship",
-    "url": "https://jobs.nassco.com/job/Norfolk-Internship-VA-23523/1441104000/",
-    "source": "NASSCO"
-   },
-   {
-    "company": "BWXT",
-    "title": "Intern - Analytical Services (Year Round)",
-    "url": "https://careers.bwxt.com/job/Erwin-Intern-Analytical-Services-%28Year-Round%29-TN/1434278200/",
-    "source": "BWXT"
-   },
-   {
-    "company": "BWXT",
-    "title": "Intern, Safety",
-    "url": "https://careers.bwxt.com/job/Barberton-Intern%2C-Safety-OH/1452133100/",
-    "source": "BWXT"
-   },
-   {
-    "company": "BWXT",
-    "title": "Intern - Applications Development (Year-Round)",
-    "url": "https://careers.bwxt.com/job/Lynchburg-Intern-Applications-Development-%28Year-Round%29-VA-24501/1449049000/",
-    "source": "BWXT"
-   },
-   {
-    "company": "Westinghouse",
-    "title": "Summer Intern - Compliance",
-    "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Compliance-PA-16066/1439182900/",
-    "source": "Westinghouse"
-   },
-   {
-    "company": "Westinghouse",
-    "title": "APX PMO Process & Standards Intern",
-    "url": "https://careers.westinghousenuclear.com/job/Krakow-APX-PMO-Process-&-Standards-Intern-MA-30-701/1387985100/",
-    "source": "Westinghouse"
-   },
-   {
-    "company": "Westinghouse",
-    "title": "2027 Spring - Field Services Student Technician, NDE",
-    "url": "https://careers.westinghousenuclear.com/job/Madison-2027-Spring-Field-Services-Student-Technician%2C-NDE-PA-15663/1429692800/",
-    "source": "Westinghouse"
+    "company": "Trane Technologies",
+    "title": "HVAC Technician Apprentice",
+    "url": "https://careers.tranetechnologies.com/global/en/job/JR-21414",
+    "source": "Trane Technologies"
    }
   ],
   "not engineering (title)": [
@@ -502,13 +502,13 @@
    {
     "company": "SpaceX",
     "title": "Accountant, Revenue",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8991908002?gh_jid=8991908002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8988950002?gh_jid=8988950002",
     "source": "SpaceX"
    },
    {
     "company": "SpaceX",
     "title": "Accountant, Revenue",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8988950002?gh_jid=8988950002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8991908002?gh_jid=8991908002",
     "source": "SpaceX"
    },
    {
@@ -520,7 +520,7 @@
    {
     "company": "SpaceX",
     "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934409002?gh_jid=8934409002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934411002?gh_jid=8934411002",
     "source": "SpaceX"
    },
    {
@@ -532,7 +532,7 @@
    {
     "company": "SpaceX",
     "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934411002?gh_jid=8934411002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934409002?gh_jid=8934409002",
     "source": "SpaceX"
    },
    {
@@ -580,115 +580,97 @@
   ],
   "lead (no company link) at a company outside aerospace and motorsport": [
    {
+    "company": "IPG",
+    "title": "Engineering Co-Op",
+    "url": "https://www.google.com/search?q=IPG+%22Engineering+Co-Op%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Viega LLC",
+    "title": "Engineering Services Intern",
+    "url": "https://www.google.com/search?q=Viega+LLC+%22Engineering+Services+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Thomas & Hutton",
+    "title": "Civil Design Intern",
+    "url": "https://www.google.com/search?q=Thomas+%26+Hutton+%22Civil+Design+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Pinnacle",
+    "title": "Engineering Intern",
+    "url": "https://www.google.com/search?q=Pinnacle+%22Engineering+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Energy Transfer",
+    "title": "Intern - Eng Processing Proj Mgmt",
+    "url": "https://www.google.com/search?q=Energy+Transfer+%22Intern+-+Eng+Processing+Proj+Mgmt%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Energy Transfer",
+    "title": "Intern - Midcon Asset  Eng",
+    "url": "https://www.google.com/search?q=Energy+Transfer+%22Intern+-+Midcon+Asset++Eng%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Energy Transfer",
+    "title": "Intern - E&C Projects Midland",
+    "url": "https://www.google.com/search?q=Energy+Transfer+%22Intern+-+E%26C+Projects+Midland%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Energy Transfer",
+    "title": "Intern - Engineering U/G Storage",
+    "url": "https://www.google.com/search?q=Energy+Transfer+%22Intern+-+Engineering+U%2FG+Storage%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Energy Transfer",
+    "title": "Intern - Engineering WTX Midland",
+    "url": "https://www.google.com/search?q=Energy+Transfer+%22Intern+-+Engineering+WTX+Midland%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Energy Transfer",
+    "title": "Intern – Electrical Engineering / I&E",
+    "url": "https://www.google.com/search?q=Energy+Transfer+%22Intern+%E2%80%93+Electrical+Engineering+%2F+I%26E%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Energy Transfer",
+    "title": "Intern E&C Pipeline - Interstate Project",
+    "url": "https://www.google.com/search?q=Energy+Transfer+%22Intern+E%26C+Pipeline+-+Interstate+Project%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Energy Transfer",
+    "title": "Intern - PL Integrity",
+    "url": "https://www.google.com/search?q=Energy+Transfer+%22Intern+-+PL+Integrity%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "AE2S (Advanced Engineering and Environmental Services, LLC)",
+    "title": "Process Engineering Technician Internship",
+    "url": "https://www.google.com/search?q=AE2S+%28Advanced+Engineering+and+Environmental+Services%2C+LLC%29+%22Process+Engineering+Technician+Internship%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Wildlife Conservation Society",
+    "title": "Project TRUE Field Research Assistant Intern",
+    "url": "https://www.google.com/search?q=Wildlife+Conservation+Society+%22Project+TRUE+Field+Research+Assistant+Intern%22",
+    "source": "intern-list.com"
+   },
+   {
     "company": "TAIRC",
     "title": "Edge/Systems Engineer",
     "url": "https://www.google.com/search?q=TAIRC+%22Edge%2FSystems+Engineer%22",
     "source": "intern-list.com"
-   },
-   {
-    "company": "Enervexa PowerLabs",
-    "title": "2027 Summer Electrical Engineering Intern (R20817)",
-    "url": "https://www.google.com/search?q=Enervexa+PowerLabs+%222027+Summer+Electrical+Engineering+Intern+%28R20817%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Aeravox Dynamics",
-    "title": "Remote Support Engineer Intern",
-    "url": "https://www.google.com/search?q=Aeravox+Dynamics+%22Remote+Support+Engineer+Intern%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "BioHorizons",
-    "title": "Mechanical or BioMedical Engineering Co-op",
-    "url": "https://www.google.com/search?q=BioHorizons+%22Mechanical+or+BioMedical+Engineering+Co-op%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "TerraPower",
-    "title": "Project Engineering Intern",
-    "url": "https://www.google.com/search?q=TerraPower+%22Project+Engineering+Intern%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "TerraPower",
-    "title": "Reactor Computational Fluid Dynamics Intern",
-    "url": "https://www.google.com/search?q=TerraPower+%22Reactor+Computational+Fluid+Dynamics+Intern%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "TerraPower",
-    "title": "R&D Radiochemistry Intern - TPI",
-    "url": "https://www.google.com/search?q=TerraPower+%22R%26D+Radiochemistry+Intern+-+TPI%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "TerraPower",
-    "title": "Probabilistic Risk Assessment (PRA) Engineer Intern",
-    "url": "https://www.google.com/search?q=TerraPower+%22Probabilistic+Risk+Assessment+%28PRA%29+Engineer+Intern%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "TerraPower",
-    "title": "Fuel Performance Model Validation Intern",
-    "url": "https://www.google.com/search?q=TerraPower+%22Fuel+Performance+Model+Validation+Intern%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "AeroMatrix 12",
-    "title": "Engineering Internship",
-    "url": "https://www.google.com/search?q=AeroMatrix+12+%22Engineering+Internship%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Tepa Companies",
-    "title": "Construction Intern - Summer 2026",
-    "url": "https://www.google.com/search?q=Tepa+Companies+%22Construction+Intern+-+Summer+2026%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Reyco Granning Suspensions",
-    "title": "Engineering and Maintenance Intern - Spring or Summer 2027",
-    "url": "https://www.google.com/search?q=Reyco+Granning+Suspensions+%22Engineering+and+Maintenance+Intern+-+Spring+or+Summer+2027%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Sanofi",
-    "title": "2027 Summer Co-op Drug Product Development and Biopharmaceutics, Framingham, MA",
-    "url": "https://www.google.com/search?q=Sanofi+%222027+Summer+Co-op+Drug+Product+Development+and+Biopharmaceutics%2C+Framingham%2C+MA%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Sanofi",
-    "title": "2027 Summer Internship Opportunities, Framingham, MA",
-    "url": "https://www.google.com/search?q=Sanofi+%222027+Summer+Internship+Opportunities%2C+Framingham%2C+MA%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "WSP in the U.S.",
-    "title": "Electrical Engineering Intern (Substation) - Summer 2027",
-    "url": "https://www.google.com/search?q=WSP+in+the+U.S.+%22Electrical+Engineering+Intern+%28Substation%29+-+Summer+2027%22",
-    "source": "intern-list.com"
    }
   ],
   "not engineering": [
-   {
-    "company": "NASA Jet Propulsion Laboratory",
-    "title": "Task Order Management Intern",
-    "url": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Task-Order-Management-Intern_R6159",
-    "source": "NASA Jet Propulsion Laboratory"
-   },
-   {
-    "company": "Sierra Nevada Corporation",
-    "title": "Project Management Intern",
-    "url": "https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Project-Management-Intern_R0031102",
-    "source": "Sierra Nevada Corporation"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Multifunctional IS Analyst - Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
-    "source": "Lockheed Martin"
-   },
    {
     "company": "Lockheed Martin",
     "title": "Contracts Mgmt Asc - Intern",
@@ -699,30 +681,6 @@
     "company": "Lockheed Martin",
     "title": "AI Intern",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996477615737",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Aviation Management Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Non-Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477803350",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Detail Asmb Trainee",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478126442",
     "source": "Lockheed Martin"
    },
    {
@@ -738,6 +696,18 @@
     "source": "Lockheed Martin"
    },
    {
+    "company": "Lockheed Martin",
+    "title": "College Student - Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Non-Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477803350",
+    "source": "Lockheed Martin"
+   },
+   {
     "company": "L3Harris",
     "title": "Order Management Intern",
     "url": "https://jobs.l3harris.com/job/Rochester-Order-Management-Intern-NY-14609/1428446400/",
@@ -750,41 +720,73 @@
     "source": "L3Harris"
    },
    {
-    "company": "United Launch Alliance",
-    "title": "Video Editing Internship Summer 2027",
-    "url": "https://jobs.ulalaunch.com/job/Centennial-Video-Editing-Internship-Summer-2027-CO-80112/1427399000/",
-    "source": "United Launch Alliance"
-   },
-   {
     "company": "Safran Defense & Space",
     "title": "DSI Internship Program - Future Opportunities",
     "url": "https://careers.safran-dsi.com/job/DSI-Internship-Program-Future-Opportunities/1429700800/",
     "source": "Safran Defense & Space"
+   },
+   {
+    "company": "Safran Defense & Space",
+    "title": "IT Internship",
+    "url": "https://careers.safran-dsi.com/job/Bedford-IT-Internship-NH-03110/1431032100/",
+    "source": "Safran Defense & Space"
+   },
+   {
+    "company": "MIT Lincoln Laboratory",
+    "title": "Contracting and Logistics Department Co-Op (Jan - June 2027) - Group 16-01",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Contracting-and-Logistics-Department-Co-Op-%28Jan-June-2027%29-Group-16-01-MA-02420/1431441500/",
+    "source": "MIT Lincoln Laboratory"
+   },
+   {
+    "company": "MIT Lincoln Laboratory",
+    "title": "IT CO-OP, Advanced Sensors and Techniques (January - June 2027) - Group 09-92",
+    "url": "https://careers.ll.mit.edu/job/Lexington-IT-CO-OP%2C-Advanced-Sensors-and-Techniques-%28January-June-2027%29-Group-09-92-MA-02420/1450677600/",
+    "source": "MIT Lincoln Laboratory"
+   },
+   {
+    "company": "Rolls-Royce Motorcars",
+    "title": "IT Innovation & Research Intern (Summer 2027)",
+    "url": "https://jobs.bmwgroup.com/job/IT-Innovation-&-Research-Intern-%28Summer-2027%29/200113-en_US",
+    "source": "Rolls-Royce Motorcars"
+   },
+   {
+    "company": "Seagate Technology",
+    "title": "Research & Development Intern (Maths & Physics)",
+    "url": "https://seagatecareers.com/job/Research-&-Development-Intern-%28Maths-&-Physics%29/15601-en_US",
+    "source": "Seagate Technology"
+   },
+   {
+    "company": "Honeywell",
+    "title": "Intern - Strategic Sourcing Specialist (Bachelors)",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161887",
+    "source": "Honeywell"
+   }
+  ],
+  "not for students (post grad student)": [
+   {
+    "company": "Lockheed Martin",
+    "title": "Post Grad Student - Technical - N5",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478383599",
+    "source": "Lockheed Martin"
    }
   ],
   "posting too old": [
    {
-    "company": "Lockheed Martin",
-    "title": "System Engineering Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477017501",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Detail Asmb Trainee",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478145603",
-    "source": "Lockheed Martin"
-   },
-   {
     "company": "Eaton",
-    "title": "Intern, Field Service Representative (8 Months) - Kitchener, Ontario",
-    "url": "https://eaton.eightfold.ai/careers/job/687240227064",
+    "title": "Continuous Improvement - Intern / Co-op",
+    "url": "https://eaton.eightfold.ai/careers/job/687238593289",
     "source": "Eaton"
    },
    {
     "company": "Eaton",
-    "title": "Quality Engineer Intern",
-    "url": "https://eaton.eightfold.ai/careers/job/687240042962",
+    "title": "Manufacturing Engineer Intern - Mechanical",
+    "url": "https://eaton.eightfold.ai/careers/job/687240043647",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "Manufacturing Engineer Intern - Nitrogen",
+    "url": "https://eaton.eightfold.ai/careers/job/687240043977",
     "source": "Eaton"
    },
    {
@@ -813,26 +815,20 @@
    },
    {
     "company": "Eaton",
-    "title": "Continuous Improvement - Intern / Co-op",
-    "url": "https://eaton.eightfold.ai/careers/job/687238593289",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
-    "title": "Manufacturing Engineer Intern - Mechanical",
-    "url": "https://eaton.eightfold.ai/careers/job/687240043647",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
-    "title": "Manufacturing Engineer Intern - Nitrogen",
-    "url": "https://eaton.eightfold.ai/careers/job/687240043977",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
     "title": "Engineering Intern",
     "url": "https://eaton.eightfold.ai/careers/job/687239382911",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "Intern, Field Service Representative (8 Months) - Kitchener, Ontario",
+    "url": "https://eaton.eightfold.ai/careers/job/687240227064",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "Quality Engineer Intern",
+    "url": "https://eaton.eightfold.ai/careers/job/687240042962",
     "source": "Eaton"
    },
    {
@@ -849,17 +845,21 @@
    },
    {
     "company": "Eaton",
+    "title": "Internship Program: Applications Engineering",
+    "url": "https://eaton.eightfold.ai/careers/job/687238079282",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
     "title": "Mechanical Engineer Internship / Co-op",
     "url": "https://eaton.eightfold.ai/careers/job/687238597768",
     "source": "Eaton"
-   }
-  ],
-  "not for students (post grad student)": [
+   },
    {
-    "company": "Lockheed Martin",
-    "title": "Post Grad Student - Technical - N5",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478383599",
-    "source": "Lockheed Martin"
+    "company": "Eaton",
+    "title": "Product Development Engineering Co-op - Fall 2027",
+    "url": "https://eaton.eightfold.ai/careers/job/687239184751",
+    "source": "Eaton"
    }
   ],
   "outside the U.S.": [
@@ -871,14 +871,14 @@
    },
    {
     "company": "L3Harris",
-    "title": "Logistics Co-op",
-    "url": "https://jobs.l3harris.com/job/Waterdown-Logistics-Co-op-ON-L9H-0C5/1428471300/",
+    "title": "Materials - Receiving Co-op (Waterdown, CAN)",
+    "url": "https://jobs.l3harris.com/job/Waterdown-Materials-Receiving-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1441484600/",
     "source": "L3Harris"
    },
    {
     "company": "L3Harris",
-    "title": "Materials - Receiving Co-op (Waterdown, CAN)",
-    "url": "https://jobs.l3harris.com/job/Waterdown-Materials-Receiving-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1441484600/",
+    "title": "Logistics Co-op",
+    "url": "https://jobs.l3harris.com/job/Waterdown-Logistics-Co-op-ON-L9H-0C5/1428471300/",
     "source": "L3Harris"
    },
    {
@@ -1114,28 +1114,10 @@
     "source": "intern-list.com"
    },
    {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (KS) – Manufacturing (US Persons)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28KS%29+%E2%80%93+Manufacturing+%28US+Persons%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (FL) - Engineering (US Citizens)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28FL%29+-+Engineering+%28US+Citizens%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (KS) - Engineering (US Persons)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28KS%29+-+Engineering+%28US+Persons%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (Glendale, AZ) - Engineering (US Citizens)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28Glendale%2C+AZ%29+-+Engineering+%28US+Citizens%29%22",
-    "source": "intern-list.com"
+    "company": "Caterpillar",
+    "title": "High School Trainee - Technical Manufacturing",
+    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471",
+    "source": "Caterpillar"
    }
   ],
   "not for students (transitioning service member*)": [
@@ -1175,12 +1157,6 @@
     "company": "Los Alamos National Laboratory",
     "title": "Postdoctoral Research Associate in in-situ/operando X-ray Absorption Spectroscopy",
     "url": "https://www.google.com/search?q=Los+Alamos+National+Laboratory+%22Postdoctoral+Research+Associate+in+in-situ%2Foperando+X-ray+Absorption+Spectroscopy%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "NASA Jet Propulsion Laboratory",
-    "title": "JPL Postdoc: Remote Sensing of WildFires",
-    "url": "https://www.google.com/search?q=NASA+Jet+Propulsion+Laboratory+%22JPL+Postdoc%3A+Remote+Sensing+of+WildFires%22",
     "source": "intern-list.com"
    }
   ]
