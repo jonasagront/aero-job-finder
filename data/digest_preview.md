@@ -1,15 +1,17 @@
-# 6 new internships, 1 deadline soon, 158 sources failing (Dec 20)
+# 8 new internships, 1 deadline soon, 169 sources failing (Dec 20)
 
 ## New since the last digest (best fits first)
 
-- **41** Instana: [AI & Automation Consultant Intern / Stagiaire conseiller en IA et automatisation](https://careers.ibm.com/careers/JobDetail?jobId=148799) ·  · listed 2026-12-20 on Accel portfolio board · All engineering _(uncertain: Full description not loaded)_
-- **41** Instana: [Intern SAP AI and Process Automation Specialist](https://careers.ibm.com/careers/JobDetail?jobId=146962) · California, USA; bedford, uk · listed 2026-12-20 on Accel portfolio board · All engineering _(uncertain: Full description not loaded)_
+- **49** Space Kinetic Corp.: [Summer 2027 Astrodynamics Engineering Development Program (3 Months - Path to Hire)](https://www.google.com/search?q=Space+Kinetic+Corp.+%22Summer+2027+Astrodynamics+Engineering+Development+Program+%283+Months+-+Path+to+Hire%29%22) · El Segundo, CA, United States · listed 2026-12-11 on intern-list.com · Summer 2027
+- **47** Joby Aviation: [Powertrain Mechanical Engineer, Battery (Intern Summer 2027)](https://www.google.com/search?q=Joby+Aviation+%22Powertrain+Mechanical+Engineer%2C+Battery+%28Intern+Summer+2027%29%22) · San Carlos, CA, United States · listed 2026-12-11 on intern-list.com · All engineering
+- **43** McLaren Racing: [Register Your Interest - Engineering Internships](https://www.google.com/search?q=McLaren+Racing+%22Register+Your+Interest+-+Engineering+Internships%22) · Indianapolis, IN, United States · listed 2026-12-20 on intern-list.com · Motorsports
 - **40** Microsoft: [Research Intern - OneDrive - SharePoint](https://apply.careers.microsoft.com/careers/job/1970393557136624) · Redmond, WA · listed 2026-12-11 on Simplify Summer 2027 list · All engineering _(uncertain: Field taken from the majors the description lists)_
+- **39** X-Bow Systems: [X-Bow Systems Internship Application](https://xbowsystems.applicantpro.com/jobs/4255192) · Luling, TX, USA · posted 2026-12-14 · All engineering _(uncertain: Full description not loaded)_
 - **38** Invesco: [Early Career Engineering Intern](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1) · Atlanta, GA · listed 2026-12-18 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
 - **38** Invesco: [Early Career Intern - Engineering](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341) · Atlanta, GA · listed 2026-12-18 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
 - **30** BAE Systems: [Technical Intern 3 – RF/Microwave Engineer, Summer 2027](https://www.google.com/search?q=BAE+Systems+%22Technical+Intern+3+%E2%80%93+RF%2FMicrowave+Engineer%2C+Summer+2027%22) · Westminster, CO, United States · listed 2026-12-19 on intern-list.com · All engineering
 
-All 12 newly found (6 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
+All 14 newly found (6 only in All opportunities): https://jonasagront.github.io/aero-job-finder/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -17,7 +19,7 @@ All 12 newly found (6 only in All opportunities): https://jonasagront.github.io/
 
 ## Collection problems
 
-- Airbus: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
+- Airbus: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
 - Rolls-Royce: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate
 - Thales: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://thales.wd3.myworkdayjobs.com/Careers
 - CAE: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-18) — check by hand: https://cae.wd3.myworkdayjobs.com/career
@@ -37,8 +39,6 @@ All 12 newly found (6 only in All opportunities): https://jonasagront.github.io/
 - Cadence Design Systems (University_Talent_Intern): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://cadence.wd1.myworkdayjobs.com/University_Talent_Intern
 - Charter Manufacturing: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers
 - Ciena: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-19) — check by hand: https://ciena.wd5.myworkdayjobs.com/Careers
-- Boston Dynamics: dropped from about 7 postings to 0
-- intern-list.com: dropped from about 16324 postings to 340
 - 17 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/

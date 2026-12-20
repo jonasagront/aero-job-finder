@@ -35,7 +35,7 @@
   "Bio-Techne": "2026-11-23",
   "AirCapture": "2026-11-24",
   "Airbus": "2026-11-24",
-  "Caterpillar Inc.": "2026-12-16",
+  "Caterpillar Inc.": "2026-12-20",
   "Albedo": "2026-11-24",
   "Allegion": "2026-11-24",
   "Johnson Controls": "2026-11-24",
@@ -138,41 +138,11 @@
   "Beta Technologies (summer2027)": "2026-12-18",
   "Caterpillar": "2026-12-18",
   "Charter Manufacturing": "2026-12-20",
-  "Cigarette Racing": "2026-12-20"
+  "Cigarette Racing": "2026-12-20",
+  "Ciena": "2026-12-20",
+  "Cirrus Aircraft": "2026-12-20"
  },
  "runs": [
-  {
-   "date": "2026-11-25",
-   "boards": [
-    {
-     "source": "Alloy Enterprises",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 5
-    },
-    {
-     "source": "Ambarella",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 48
-    },
-    {
-     "source": "Saputo",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 361
-    }
-   ]
-  },
   {
    "date": "2026-11-26",
    "boards": [
@@ -1642,6 +1612,35 @@
   {
    "date": "2026-12-20",
    "boards": []
+  },
+  {
+   "date": "2026-12-20",
+   "boards": [
+    {
+     "source": "Ciena",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Cirrus Aircraft",
+     "kind": "icims",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "source": "Caterpillar Inc.",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    }
+   ]
   }
  ]
 }
