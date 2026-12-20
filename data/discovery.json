@@ -511,13 +511,19 @@
  },
  "report": {
   "date": "2026-12-20",
-  "added": [],
+  "added": [
+   {
+    "name": "Defense Unicorns",
+    "kind": "ashby",
+    "via": "replacement for greenhouse:defenseunicorns (failing since 2026-12-20)"
+   }
+  ],
   "states": {
-   "active": 519,
+   "active": 521,
    "candidate": 8,
    "covered": 6,
-   "repair": 43,
-   "moved": 1
+   "repair": 41,
+   "moved": 2
   },
   "repair": [
    {
@@ -525,7 +531,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/dawnaerospace",
-    "fails": 60,
+    "fails": 61,
     "error": "HTTP 404",
     "next_try": "2027-01-03",
     "last_ok": "2026-11-25",
@@ -537,7 +543,7 @@
     "kind": "greenhouse",
     "via": "list link",
     "link": "https://job-boards.greenhouse.io/jetzero",
-    "fails": 37,
+    "fails": 38,
     "error": "HTTP 404",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-06",
@@ -549,7 +555,7 @@
     "kind": "ashby",
     "via": "list link",
     "link": "https://jobs.ashbyhq.com/firstordereffects",
-    "fails": 21,
+    "fails": 22,
     "error": "HTTP 404",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-14",
@@ -561,7 +567,7 @@
     "kind": "icims",
     "via": "list link (2026-10-19)",
     "link": "https://careers-cirrusaircraft.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -573,7 +579,7 @@
     "kind": "icims",
     "via": "list link (2026-09-16)",
     "link": "https://careers-gd-ots.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -585,7 +591,7 @@
     "kind": "icims",
     "via": "list link (2026-09-28)",
     "link": "https://careers-gdbiw.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -597,7 +603,7 @@
     "kind": "icims",
     "via": "list link (2026-10-26)",
     "link": "https://careers-gdms.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -609,7 +615,7 @@
     "kind": "icims",
     "via": "list link (2026-09-30)",
     "link": "https://careers-iridium.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -621,7 +627,7 @@
     "kind": "icims",
     "via": "list link (2026-10-17)",
     "link": "https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -633,7 +639,7 @@
     "kind": "icims",
     "via": "list link (2026-08-24)",
     "link": "https://careers-magaero.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -645,7 +651,7 @@
     "kind": "icims",
     "via": "list link (2026-06-01)",
     "link": "https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -657,7 +663,7 @@
     "kind": "icims",
     "via": "list link (2026-11-24)",
     "link": "https://careers-qinetiqus.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -669,7 +675,7 @@
     "kind": "icims",
     "via": "list link (2026-03-24)",
     "link": "https://careers-stellantsystems.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -681,7 +687,7 @@
     "kind": "icims",
     "via": "list link (2026-09-14)",
     "link": "https://jobs-sierralobo.icims.com/jobs/search?ss=1&searchKeyword=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error [Errno -2] Name or service not known>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -693,7 +699,7 @@
     "kind": "jibe",
     "via": "list link",
     "link": "https://careers.arcfield.com/jobs?keywords=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error timed out>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -705,7 +711,7 @@
     "kind": "jibe",
     "via": "list link",
     "link": "https://careers.garmin.com/jobs?keywords=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "Expecting value: line 1 column 1 (char 0)",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -717,7 +723,7 @@
     "kind": "jibe",
     "via": "list link",
     "link": "https://careers.gov2x.com/jobs?keywords=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error timed out>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -729,7 +735,7 @@
     "kind": "jibe",
     "via": "list link",
     "link": "https://careers.jhuapl.edu/jobs?keywords=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error timed out>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -741,7 +747,7 @@
     "kind": "jibe",
     "via": "list link",
     "link": "https://careers.rivian.com/jobs?keywords=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error timed out>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -753,7 +759,7 @@
     "kind": "jibe",
     "via": "list link",
     "link": "https://careers.spiritaero.com/jobs?keywords=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error timed out>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -765,7 +771,7 @@
     "kind": "jibe",
     "via": "list link",
     "link": "https://spa.jibeapply.com/jobs?keywords=intern",
-    "fails": 15,
+    "fails": 16,
     "error": "<urlopen error timed out>",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -777,7 +783,7 @@
     "kind": "ashby",
     "via": "list link",
     "link": "https://jobs.ashbyhq.com/oligo",
-    "fails": 14,
+    "fails": 15,
     "error": "HTTP 404",
     "next_try": "2027-01-03",
     "last_ok": "2026-12-17",
@@ -1011,30 +1017,6 @@
     "last_ok": "2026-12-17",
     "since": "2026-12-17",
     "moved_to": ""
-   },
-   {
-    "name": "Defense Unicorns",
-    "kind": "greenhouse",
-    "via": "list link",
-    "link": "https://job-boards.greenhouse.io/defenseunicorns",
-    "fails": 3,
-    "error": "HTTP 404",
-    "next_try": "2026-12-21",
-    "last_ok": "2026-12-19",
-    "since": "2026-12-20",
-    "moved_to": ""
-   },
-   {
-    "name": "Airbus",
-    "kind": "workday",
-    "via": "list link",
-    "link": "https://ag.wd3.myworkdayjobs.com/Airbus",
-    "fails": 1,
-    "error": "Workday shows its maintenance page for this site: an outage, or the company moved to another hiring system",
-    "next_try": "2026-12-19",
-    "last_ok": "2026-12-19",
-    "since": "2026-12-19",
-    "moved_to": ""
    }
   ],
   "moved": [
@@ -1061,6 +1043,18 @@
     "last_ok": "",
     "since": "2026-11-20",
     "moved_to": ""
+   },
+   {
+    "name": "Defense Unicorns",
+    "kind": "greenhouse",
+    "via": "list link",
+    "link": "https://job-boards.greenhouse.io/defenseunicorns",
+    "fails": 4,
+    "error": "HTTP 404",
+    "next_try": "2026-12-22",
+    "last_ok": "2026-12-19",
+    "since": "2026-12-20",
+    "moved_to": "ashby:defenseunicorns"
    },
    {
     "name": "Modernizing Medicine",
@@ -1258,19 +1252,51 @@
     ]
    },
    {
+    "host": "careers.rdw.com",
+    "count": 2,
+    "companies": [
+     "Redwire",
+     "Redwire Space"
+    ]
+   },
+   {
+    "host": "careers.viasat.com",
+    "count": 2,
+    "companies": [
+     "RigNet",
+     "Viasat"
+    ]
+   },
+   {
+    "host": "recruiting.ultipro.ca",
+    "count": 2,
+    "companies": [
+     "MDA",
+     "SatixFy"
+    ]
+   },
+   {
+    "host": "careers.eutelsat.com",
+    "count": 2,
+    "companies": [
+     "Eutelsat",
+     "OneWeb"
+    ]
+   },
+   {
+    "host": "recruitingbypaycor.com",
+    "count": 2,
+    "companies": [
+     "Ilmor",
+     "York Space Systems"
+    ]
+   },
+   {
     "host": "apply.careers.microsoft.com",
     "count": 2,
     "companies": [
      "Microsoft",
      "Swiftkey"
-    ]
-   },
-   {
-    "host": "apply.workable.com",
-    "count": 2,
-    "companies": [
-     "RAVE Aerospace",
-     "Rise Robotics"
     ]
    },
    {
@@ -1282,19 +1308,19 @@
     ]
    },
    {
+    "host": "apply.workable.com",
+    "count": 2,
+    "companies": [
+     "RAVE Aerospace",
+     "Rise Robotics"
+    ]
+   },
+   {
     "host": "careers.jhuapl.edu",
     "count": 2,
     "companies": [
      "Johns Hopkins APL",
      "Johns Hopkins Applied Physics Laboratory"
-    ]
-   },
-   {
-    "host": "careers.viasat.com",
-    "count": 2,
-    "companies": [
-     "RigNet",
-     "Viasat"
     ]
    },
    {
@@ -1351,34 +1377,6 @@
     "count": 1,
     "companies": [
      "Peak Energy"
-    ]
-   },
-   {
-    "host": "amazon.jobs",
-    "count": 1,
-    "companies": [
-     "Amazon"
-    ]
-   },
-   {
-    "host": "google.com",
-    "count": 1,
-    "companies": [
-     "Google"
-    ]
-   },
-   {
-    "host": "twosigma.avature.net",
-    "count": 1,
-    "companies": [
-     "Two Sigma"
-    ]
-   },
-   {
-    "host": "jobs.eu.lever.co",
-    "count": 1,
-    "companies": [
-     "Cirrus Logic"
     ]
    }
   ],

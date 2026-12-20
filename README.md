@@ -89,7 +89,7 @@ history fills more of that in.
 ## Today's top matches
 
 <!-- JOBS:START -->
-**213 Summer 2027 aerospace matches** (0 in Motorsports, 18 Fall 2027 co-ops near home, 912 in All engineering, 149 leads without a direct link) as of Dec 20, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
+**211 Summer 2027 aerospace matches** (0 in Motorsports, 19 Fall 2027 co-ops near home, 892 in All engineering, 148 leads without a direct link) as of Dec 20, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/aero-job-finder/)**
 
 | Fit | Company | Role | Preferred quals | Required quals | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -97,14 +97,13 @@ history fills more of that in.
 | 92 | LiquidPiston | Mechanical Engineering Internship - Skunkworks / LiquidPiston | 6 of 7 | 4 of 4 | Suffield, CT | 2026-12-09 | [Apply](https://liquidpiston.applytojob.com/apply/U1CuskI2Oa/Mechanical-Engineering-Internship-Skunkworks-LiquidPiston) |
 | 91 | Lockheed Martin | Flight Control Hardware - Intern | 2 of 2 | 1 of 1 | Fort Worth, TX | 2026-12-07 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478359868) |
 | 90 | Firefly Aerospace | Internship - Propulsion Manufacturing - Summer 2027 | 1.5 of 2 | 5 of 5 | Briggs, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500) |
-| 87 | Firefly Aerospace | Internship - Propulsion Engineering - Summer 2027 | – | 3 of 3 | Briggs, TX; Cedar Park, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Engineering---Summer-2027_JR100488) |
 | 87 | Firefly Aerospace | Internship - Structures Manufacturing (Composites) - Summer 2027 | 2 of 3 | 3 of 3 | Briggs, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499) |
 | 87 | Firefly Aerospace | Internship - Mechanical Engineering - Summer 2027 | 2 of 3 | 2 of 2 | Cedar Park, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507) |
+| 87 | Firefly Aerospace | Internship - Propulsion Engineering - Summer 2027 | – | 3 of 3 | Briggs, TX; Cedar Park, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Engineering---Summer-2027_JR100488) |
 | 87 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Fabrication Engineering Integration (Group 07-72) | 5 of 7 | 4 of 4 | Lexington, MA, US | 2026-12-05 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Fabrication-Engineering-Integration-%28Group-07-72%29-MA-02420/1448734700/) |
 | 85 | MIT Lincoln Laboratory | Summer Research Program Intern 2027, Advanced Sensor Systems and Test Beds (Group 03-33) | 1 of 1 | 4 of 4 | Lexington, MA, US | 2026-12-16 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Advanced-Sensor-Systems-and-Test-Beds-%28Group-03-33%29-MA-02420/1441287700/) |
 | 85 | Firefly Aerospace | Internship - Manufacturing - (Machine Shop) - Summer 2027 | 3 of 4 | 2 of 2 | Briggs, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498) |
 | 84 | Amentum | Propulsion Structures Summer Intern | 1 of 1 | 1 of 1 | US-AL-Huntsville | 2026-12-17 | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-AL-Huntsville/Propulsion-Structures-Summer-Intern_R0178777) |
-| 83 | Redwire Space | Mechanical Engineering Intern - Summer 2027 | 3 of 5 | – | Albuquerque, NM, USA | 2026-12-05 | [Apply](https://careers.rdw.com/jobs/mechanical-engineering-intern-summer-2027-albuquerque-new-mexico-united-states) |
 | 83 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Vehicle Design and Technologies | – | – | Laurel, Maryland | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/60909) |
 | 82 | Lockheed Martin | College Student - Technical - N3 | 2.5 of 3 | 3 of 3 | Orlando, FL | 2026-12-17 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478430354) |
 | 82 | Firefly Aerospace | Internship - Manufacturing (Tooling Design) - Summer 2027 | 4 of 6 | 5.5 of 6 | Briggs, TX | 2026-12-07 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497) |
@@ -118,6 +117,7 @@ history fills more of that in.
 | 79 | AeroVironment | Mechanical Engineering Intern | 2.5 of 3 | 2.5 of 3 | Albuquerque, NM | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Mechanical-Engineering-Intern_9587) |
 | 79 | Safran Defense & Space | Mechanical Engineering Internship | – | 3 of 3 | Bedford, NH, US, 03110 | 2026-12-13 | [Apply](https://careers.safran-dsi.com/job/Bedford-Mechanical-Engineering-Internship-NH-03110/1431029700/) |
 | 79 | General Dynamics OTS | Intern, Technical Support (Engineering Intern) | – | 1 of 1 | US-AL-Huntsville | 2026-12-07 | [Apply](https://careers-gd-ots.icims.com/jobs/38163/intern%2c-technical-support-%28engineering-intern%29/job) |
+| 79 | Rolls-Royce | Engineering, Technology & Safety Intern | 2.5 of 3 | – | Seletar (SG-SE); Tukang | 2026-12-19 | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Engineering--Technology---Safety-Intern_JR6165265) |
 <!-- JOBS:END -->
 
 ## Expected soon
