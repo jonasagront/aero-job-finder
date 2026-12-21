@@ -144,37 +144,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-26",
-   "boards": [
-    {
-     "source": "Amentum",
-     "kind": "workday",
-     "in_scope": 2,
-     "found": 2,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 2802
-    },
-    {
-     "source": "Anduril",
-     "kind": "greenhouse",
-     "in_scope": 4,
-     "found": 4,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 2600
-    },
-    {
-     "source": "Plexus",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 422"
-    }
-   ]
-  },
-  {
    "date": "2026-11-27",
    "boards": [
     {
@@ -1613,6 +1582,10 @@
   },
   {
    "date": "2026-12-20",
+   "boards": []
+  },
+  {
+   "date": "2026-12-21",
    "boards": []
   }
  ]
