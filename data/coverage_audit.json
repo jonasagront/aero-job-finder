@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-12-17",
+  "10x Genomics": "2026-12-21",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2026-12-18",
   "AMCA": "2026-11-21",
@@ -140,41 +140,11 @@
   "Charter Manufacturing": "2026-12-20",
   "Cigarette Racing": "2026-12-20",
   "Ciena": "2026-12-20",
-  "Cirrus Aircraft": "2026-12-20"
+  "Cirrus Aircraft": "2026-12-20",
+  "Cisco": "2026-12-21",
+  "Clean Harbors": "2026-12-21"
  },
  "runs": [
-  {
-   "date": "2026-11-27",
-   "boards": [
-    {
-     "source": "Analog Devices",
-     "kind": "workday",
-     "in_scope": 11,
-     "found": 11,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 762
-    },
-    {
-     "source": "Antares",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 84
-    },
-    {
-     "source": "Archer",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 79
-    }
-   ]
-  },
   {
    "date": "2026-11-27",
    "boards": [
@@ -1587,6 +1557,36 @@
   {
    "date": "2026-12-21",
    "boards": []
+  },
+  {
+   "date": "2026-12-21",
+   "boards": [
+    {
+     "source": "Cisco",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Clean Harbors",
+     "kind": "oracle",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 34
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
   }
  ]
 }
