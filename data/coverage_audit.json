@@ -23,7 +23,7 @@
   "Pivotal Software": "2026-11-22",
   "Advanced Space": "2026-11-22",
   "AeroVironment": "2026-11-22",
-  "AnySignal": "2026-12-17",
+  "AnySignal": "2026-12-21",
   "ADT": "2026-11-23",
   "Aerotech": "2026-11-23",
   "Continental": "2026-11-23",
@@ -142,40 +142,11 @@
   "Ciena": "2026-12-20",
   "Cirrus Aircraft": "2026-12-20",
   "Cisco": "2026-12-21",
-  "Clean Harbors": "2026-12-21"
+  "Clean Harbors": "2026-12-21",
+  "Cobot": "2026-12-21",
+  "Coherent": "2026-12-21"
  },
  "runs": [
-  {
-   "date": "2026-11-27",
-   "boards": [
-    {
-     "source": "Analytical Mechanics Associates",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 21
-    },
-    {
-     "source": "Apex Space",
-     "kind": "ashby",
-     "in_scope": 2,
-     "found": 2,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 141
-    },
-    {
-     "source": "Atomic Semi",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-11-27",
    "boards": [
@@ -1581,6 +1552,37 @@
     {
      "source": "10x Genomics",
      "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "boards": [
+    {
+     "source": "Cobot",
+     "kind": "ashby",
+     "in_scope": 7,
+     "found": 7,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 21
+    },
+    {
+     "source": "Coherent",
+     "kind": "oracle",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 2
+    },
+    {
+     "source": "AnySignal",
+     "kind": "lever",
      "in_scope": 0,
      "found": 0,
      "misses": [],
