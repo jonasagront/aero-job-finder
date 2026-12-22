@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-12-21",
+  "10x Genomics": "2026-12-22",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2026-12-22",
   "AMCA": "2026-11-21",
@@ -150,40 +150,11 @@
   "Commonwealth Fusion Systems": "2026-12-22",
   "Constellation Space": "2026-12-22",
   "Carnegie Mellon University": "2026-12-22",
-  "Contoro": "2026-12-22"
+  "Contoro": "2026-12-22",
+  "Corbion": "2026-12-22",
+  "Cornerstone Research Group": "2026-12-22"
  },
  "runs": [
-  {
-   "date": "2026-11-29",
-   "boards": [
-    {
-     "source": "Array Labs",
-     "kind": "lever",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 28
-    },
-    {
-     "source": "Astera Labs",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 0
-    },
-    {
-     "source": "Mii",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 401"
-    }
-   ]
-  },
   {
    "date": "2026-11-29",
    "boards": [
@@ -1557,6 +1528,37 @@
      "found": 0,
      "misses": [],
      "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "boards": [
+    {
+     "source": "Corbion",
+     "kind": "successfactors",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 2
+    },
+    {
+     "source": "Cornerstone Research Group",
+     "kind": "workable",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 5
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
     }
    ]
   }

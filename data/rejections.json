@@ -1,29 +1,30 @@
 {
  "date": "2026-12-22",
- "read": 54362,
- "kept": 1348,
+ "read": 40711,
+ "kept": 1276,
  "counts": {
   "title and link checks": {
-   "not an internship": 16792,
-   "not an engineering role": 12195,
-   "not engineering (title or majors listed)": 2441,
-   "not engineering (title)": 1729,
-   "graduate-student role": 915,
-   "full-time, new-grad or trade role (not a student program)": 93,
+   "not an internship": 16797,
+   "not an engineering role": 11343,
+   "not engineering (title)": 1726,
+   "not engineering (title or majors listed)": 742,
+   "graduate-student role": 676,
+   "full-time, new-grad or trade role (not a student program)": 110,
    "full-time role (student-sounding title)": 1
   },
   "basic checks": {
-   "posting too old": 4484,
-   "outside the U.S.": 258,
-   "not engineering": 165,
-   "not for students (skillbridge)": 95,
-   "not for students (high school)": 19,
-   "not for students (postdoc*)": 4,
+   "posting too old": 4318,
+   "outside the U.S.": 297,
+   "not engineering": 156,
+   "not for students (skillbridge)": 60,
+   "not for students (high school)": 11,
+   "not for students (postdoc*)": 3,
    "not for students (transitioning service member*)": 2,
    "not for students (post grad student)": 1
   },
   "other": {
-   "lead (no company link) at a company outside aerospace and motorsport": 10167
+   "lead (no company link) at a company outside aerospace and motorsport": 1352,
+   "closed on the company's own site (still on a list)": 1
   }
  },
  "examples": {
@@ -36,20 +37,8 @@
    },
    {
     "company": "Lockheed Martin",
-    "title": "Software Engineer (Cyber/Information Systems) - Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226301",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Finance Summer Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478356121",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "IT Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360365",
+    "title": "Data Engineer- Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360115",
     "source": "Lockheed Martin"
    },
    {
@@ -60,26 +49,38 @@
    },
    {
     "company": "Lockheed Martin",
-    "title": "Software Engineer (Math/Physics) - Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478147457",
+    "title": "Cyber Security Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478009368",
     "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
-    "title": "Global Supply Chain - Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364281",
+    "title": "Software Engineer (OOP) - Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226120",
     "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
-    "title": "Finance Summer Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478041163",
+    "title": "Software Engineer (OOP) - Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226317",
     "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
-    "title": "Software Engineering Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257928",
+    "title": "Software Engineer- Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477912245",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Software Engineer (Cyber/Information Systems) - Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226301",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Cyber Software Engineer Intern - Summer 2027",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
     "source": "Lockheed Martin"
    },
    {
@@ -90,32 +91,32 @@
    },
    {
     "company": "Lockheed Martin",
-    "title": "Classified Cyber Security Intern- Grand Prairie, TX",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364978",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
     "title": "Supply Chain Management Intern",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497686",
     "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
-    "title": "Software Engineer Intern - Summer 2027",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477783255",
+    "title": "Classified Cyber Security Intern- Grand Prairie, TX",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364978",
     "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
-    "title": "Finance Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477576167",
+    "title": "Software Engineer (Math/Physics) - Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478147457",
     "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
-    "title": "Subcontract Administrator - Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477700774",
+    "title": "Finance Summer Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478356121",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Finance Summer Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478041163",
     "source": "Lockheed Martin"
    }
   ],
@@ -220,12 +221,6 @@
    },
    {
     "company": "Eaton",
-    "title": "Apprentice. IT. Development Program",
-    "url": "https://eaton.eightfold.ai/careers/job/687240496622",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
     "title": "Tool and Die Apprentice",
     "url": "https://eaton.eightfold.ai/careers/job/687238341373",
     "source": "Eaton"
@@ -240,6 +235,12 @@
     "company": "Eaton",
     "title": "Leadership Development Program - Factory Operations Leadership Management Trainee",
     "url": "https://eaton.eightfold.ai/careers/job/687240406144",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
+    "title": "Apprentice. IT. Development Program",
+    "url": "https://eaton.eightfold.ai/careers/job/687240496622",
     "source": "Eaton"
    },
    {
@@ -503,13 +504,13 @@
    {
     "company": "SpaceX",
     "title": "Accountant, Revenue",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8988950002?gh_jid=8988950002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8991908002?gh_jid=8991908002",
     "source": "SpaceX"
    },
    {
     "company": "SpaceX",
     "title": "Accountant, Revenue",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8991908002?gh_jid=8991908002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8988950002?gh_jid=8988950002",
     "source": "SpaceX"
    },
    {
@@ -521,13 +522,13 @@
    {
     "company": "SpaceX",
     "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934419002?gh_jid=8934419002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934409002?gh_jid=8934409002",
     "source": "SpaceX"
    },
    {
     "company": "SpaceX",
     "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934409002?gh_jid=8934409002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934419002?gh_jid=8934419002",
     "source": "SpaceX"
    },
    {
@@ -581,102 +582,286 @@
   ],
   "full-time role (student-sounding title)": [
    {
-    "company": "7-Eleven",
-    "title": "Area Leader (Manager) Trainee",
-    "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/Remote-AR/Area-Leader--Manager--Trainee_R26_6989",
-    "source": "7-Eleven"
+    "company": "Hitachi Energy",
+    "title": "Management Trainee - UAE National",
+    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Abu-Dhabi-Abu-Dhabi-United-Arab-Emirates/Management-Trainee---UAE-National_R0152479",
+    "source": "Hitachi Energy"
    }
   ],
   "lead (no company link) at a company outside aerospace and motorsport": [
    {
-    "company": "CONVERGIX Automation Solutions",
-    "title": "Controls Engineering Intern",
-    "url": "https://www.google.com/search?q=CONVERGIX+Automation+Solutions+%22Controls+Engineering+Intern%22",
+    "company": "MechSpire",
+    "title": "Application Engineering Intern",
+    "url": "https://www.google.com/search?q=MechSpire+%22Application+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Kittle Property Group",
-    "title": "Construction Intern  - Fort Worth, Texas (Summer 2027)",
-    "url": "https://www.google.com/search?q=Kittle+Property+Group+%22Construction+Intern++-+Fort+Worth%2C+Texas+%28Summer+2027%29%22",
+    "company": "Langan Engineering & Environmental Services",
+    "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
+    "url": "https://www.google.com/search?q=Langan+Engineering+%26+Environmental+Services+%22Intern%2FCo-op+%E2%80%93+Site%2FCivil+Engineering+%28Summer+2027%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "WENDEL Companies",
-    "title": "Electrical Engineering Internship",
-    "url": "https://www.google.com/search?q=WENDEL+Companies+%22Electrical+Engineering+Internship%22",
+    "company": "Tech World Networking",
+    "title": "Manufacturing Engineering Intern",
+    "url": "https://www.google.com/search?q=Tech+World+Networking+%22Manufacturing+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Flexco",
-    "title": "FX - Manufacturing Intern",
-    "url": "https://www.google.com/search?q=Flexco+%22FX+-+Manufacturing+Intern%22",
+    "company": "CoreKinect",
+    "title": "Validation Intern",
+    "url": "https://www.google.com/search?q=CoreKinect+%22Validation+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Big-D Construction",
-    "title": "Engineer Intern",
-    "url": "https://www.google.com/search?q=Big-D+Construction+%22Engineer+Intern%22",
+    "company": "Louisiana Economic Development",
+    "title": "ICS Intern @ Techneaux Technology Services",
+    "url": "https://www.google.com/search?q=Louisiana+Economic+Development+%22ICS+Intern+%40+Techneaux+Technology+Services%22",
     "source": "intern-list.com"
    },
    {
-    "company": "LaBella Associates",
-    "title": "Electrical Engineering Intern",
-    "url": "https://www.google.com/search?q=LaBella+Associates+%22Electrical+Engineering+Intern%22",
+    "company": "Terracon",
+    "title": "Geotechnical Internship - Summer 2027",
+    "url": "https://www.google.com/search?q=Terracon+%22Geotechnical+Internship+-+Summer+2027%22",
     "source": "intern-list.com"
    },
    {
-    "company": "North Carolina Department of Agriculture and Consumer Services",
-    "title": "Intern- Environmental Lab",
-    "url": "https://www.google.com/search?q=North+Carolina+Department+of+Agriculture+and+Consumer+Services+%22Intern-+Environmental+Lab%22",
+    "company": "Jackson EMC",
+    "title": "Engineering Intern (College)",
+    "url": "https://www.google.com/search?q=Jackson+EMC+%22Engineering+Intern+%28College%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Ergon Inc.",
-    "title": "Russell Standard - Project Engineering Summer Internship",
-    "url": "https://www.google.com/search?q=Ergon+Inc.+%22Russell+Standard+-+Project+Engineering+Summer+Internship%22",
+    "company": "Tremco CPG Inc.",
+    "title": "Construction Internship Program",
+    "url": "https://www.google.com/search?q=Tremco+CPG+Inc.+%22Construction+Internship+Program%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Horizon Lane",
-    "title": "Automation Engineering Intern",
-    "url": "https://www.google.com/search?q=Horizon+Lane+%22Automation+Engineering+Intern%22",
+    "company": "Tesla",
+    "title": "Internship, Materials Engineer, Cell Engineering (Summer 2027)",
+    "url": "https://www.google.com/search?q=Tesla+%22Internship%2C+Materials+Engineer%2C+Cell+Engineering+%28Summer+2027%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Snorkel AI",
-    "title": "Research Internship — Open Benchmarks Red Team",
-    "url": "https://www.google.com/search?q=Snorkel+AI+%22Research+Internship+%E2%80%94+Open+Benchmarks+Red+Team%22",
+    "company": "SMF (An Etnyre International Company)",
+    "title": "Manufacturing Engineering Intern",
+    "url": "https://www.google.com/search?q=SMF+%28An+Etnyre+International+Company%29+%22Manufacturing+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Greenheck Group",
-    "title": "Product Development Engineer Co-Op",
-    "url": "https://www.google.com/search?q=Greenheck+Group+%22Product+Development+Engineer+Co-Op%22",
+    "company": "Tesla",
+    "title": "Internship, Engineer, Cell Manufacturing (Summer 2027)",
+    "url": "https://www.google.com/search?q=Tesla+%22Internship%2C+Engineer%2C+Cell+Manufacturing+%28Summer+2027%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "STERIS",
-    "title": "Manufacturing Engineering Intern - Summer 2027",
-    "url": "https://www.google.com/search?q=STERIS+%22Manufacturing+Engineering+Intern+-+Summer+2027%22",
+    "company": "Tesla",
+    "title": "Internship, Mechanical Engineer, Cell Engineering (Summer 2027)",
+    "url": "https://www.google.com/search?q=Tesla+%22Internship%2C+Mechanical+Engineer%2C+Cell+Engineering+%28Summer+2027%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Dematic",
-    "title": "Controls Engineering Intern - Summer 2027",
-    "url": "https://www.google.com/search?q=Dematic+%22Controls+Engineering+Intern+-+Summer+2027%22",
+    "company": "E.D. Etnyre & Co.",
+    "title": "Manufacturing Engineering Intern",
+    "url": "https://www.google.com/search?q=E.D.+Etnyre+%26+Co.+%22Manufacturing+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Big-D Construction",
-    "title": "Field Engineer Internship - Summer 2027",
-    "url": "https://www.google.com/search?q=Big-D+Construction+%22Field+Engineer+Internship+-+Summer+2027%22",
+    "company": "Tesla",
+    "title": "Internship, BIM Engineering, Cell Engineering (Summer 2027)",
+    "url": "https://www.google.com/search?q=Tesla+%22Internship%2C+BIM+Engineering%2C+Cell+Engineering+%28Summer+2027%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "William Charles Construction Company, LLC,  a MasTec Company",
-    "title": "Field Engineer Internship -Summer 2027",
-    "url": "https://www.google.com/search?q=William+Charles+Construction+Company%2C+LLC%2C++a+MasTec+Company+%22Field+Engineer+Internship+-Summer+2027%22",
+    "company": "Idaho National Laboratory",
+    "title": "Molten Salt Spectroscopy & Sensor Development Internship - Spring 2027",
+    "url": "https://www.google.com/search?q=Idaho+National+Laboratory+%22Molten+Salt+Spectroscopy+%26+Sensor+Development+Internship+-+Spring+2027%22",
     "source": "intern-list.com"
+   }
+  ],
+  "outside the U.S.": [
+   {
+    "company": "Boeing (intern site)",
+    "title": "Materials Process and Physics Engineer Intern",
+    "url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/IND---Bangalore-India/Materials-Process-and-Physics-Engineer-Intern_JR2026530948",
+    "source": "Boeing (intern site)"
+   },
+   {
+    "company": "Boeing (intern site)",
+    "title": "Materials Process and Physics Engineer Intern",
+    "url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/IND---Bangalore-India/Materials-Process-and-Physics-Engineer-Intern_JR2026530947",
+    "source": "Boeing (intern site)"
+   },
+   {
+    "company": "L3Harris",
+    "title": "Materials - Receiving Co-op (Waterdown, CAN)",
+    "url": "https://jobs.l3harris.com/job/Waterdown-Materials-Receiving-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1441484600/",
+    "source": "L3Harris"
+   },
+   {
+    "company": "L3Harris",
+    "title": "Manufacturing Engineering Intern - Service Co-op",
+    "url": "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Intern-Service-Co-op-ON-L9H-0C5/1430126700/",
+    "source": "L3Harris"
+   },
+   {
+    "company": "L3Harris",
+    "title": "Manufacturing Engineering - Mechanical Co-Op",
+    "url": "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Mechanical-Co-Op-ON-L9H-0C5/1430873000/",
+    "source": "L3Harris"
+   },
+   {
+    "company": "Westinghouse",
+    "title": "GNFE Poland Intern",
+    "url": "https://careers.westinghousenuclear.com/job/Krakow-GNFE-Poland-Intern-MA-30-701/1456414300/",
+    "source": "Westinghouse"
+   },
+   {
+    "company": "Leggett & Platt",
+    "title": "Quality Intern (China)",
+    "url": "https://careers.leggett.com/job/Guangzhou-Quality-Intern-%28China%29-Othe/1385124100/",
+    "source": "Leggett & Platt"
+   },
+   {
+    "company": "Leggett & Platt",
+    "title": "CPD Intern (Canada)",
+    "url": "https://careers.leggett.com/job/Lakeshore-CPD-Intern-%28Canada%29-ON/1385169000/",
+    "source": "Leggett & Platt"
+   },
+   {
+    "company": "Leggett & Platt",
+    "title": "Intern (Customer Service) (CHINA)",
+    "url": "https://careers.leggett.com/job/Guangzhou-Intern-%28Customer-Service%29-%28CHINA%29-Othe/1385143400/",
+    "source": "Leggett & Platt"
+   },
+   {
+    "company": "Leggett & Platt",
+    "title": "Quality Intern (China)",
+    "url": "https://careers.leggett.com/job/Guangzhou-Quality-Intern-%28China%29-Othe/1385120100/",
+    "source": "Leggett & Platt"
+   },
+   {
+    "company": "Leggett & Platt",
+    "title": "Engineering Intern (China)",
+    "url": "https://careers.leggett.com/job/Shanghai-Engineering-Intern-%28China%29-Othe/1421706900/",
+    "source": "Leggett & Platt"
+   },
+   {
+    "company": "Leggett & Platt",
+    "title": "Engineering Intern (China)",
+    "url": "https://careers.leggett.com/job/Guangzhou-Engineering-Intern-%28China%29-Othe/1412589000/",
+    "source": "Leggett & Platt"
+   },
+   {
+    "company": "Skyworks",
+    "title": "Intern - Test Development Engineer",
+    "url": "https://careers.skyworksinc.com/job/Intern-Test-Development-Engineer/78705-en_US",
+    "source": "Skyworks"
+   },
+   {
+    "company": "Skyworks",
+    "title": "Intern - Test Development Engineer",
+    "url": "https://careers.skyworksinc.com/job/Intern-Test-Development-Engineer/78706-en_US",
+    "source": "Skyworks"
+   },
+   {
+    "company": "Skyworks",
+    "title": "RF Application Engineering Co-Op",
+    "url": "https://careers.skyworksinc.com/job/RF-Application-Engineering-Co-Op/79265-en_US",
+    "source": "Skyworks"
+   }
+  ],
+  "not engineering": [
+   {
+    "company": "Lockheed Martin",
+    "title": "AI Factory Apps Team-Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Contracts Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478384815",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "AI Factory Apps team-Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478549532",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Aviation Management Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Multifunctional IS Analyst - Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Contracts Mgmt Asc - Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "AI Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477615737",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Non-Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477803350",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Detail Asmb Trainee",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478126442",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Non-Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478461701",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Non-Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478167598",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477724899",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478409473",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "L3Harris",
+    "title": "Total Rewards Intern (Melbourne, FL)",
+    "url": "https://jobs.l3harris.com/job/Melbourne-Total-Rewards-Intern-%28Melbourne%2C-FL%29-FL-32919/1459266900/",
+    "source": "L3Harris"
    }
   ],
   "posting too old": [
@@ -771,196 +956,12 @@
     "source": "Eaton"
    }
   ],
-  "not engineering": [
-   {
-    "company": "Lockheed Martin",
-    "title": "Contracts Mgmt Asc - Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Multifunctional IS Analyst - Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "AI Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477615737",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Aviation Management Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "AI Factory Apps Team-Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Contracts Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478384815",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "AI Factory Apps team-Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478549532",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Non-Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477803350",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Detail Asmb Trainee",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478126442",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Non-Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478461701",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477724899",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Non-Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478167598",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478409473",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "L3Harris",
-    "title": "Total Rewards Intern (Melbourne, FL)",
-    "url": "https://jobs.l3harris.com/job/Melbourne-Total-Rewards-Intern-%28Melbourne%2C-FL%29-FL-32919/1459266900/",
-    "source": "L3Harris"
-   }
-  ],
   "not for students (post grad student)": [
    {
     "company": "Lockheed Martin",
     "title": "Post Grad Student - Technical - N5",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478383599",
     "source": "Lockheed Martin"
-   }
-  ],
-  "outside the U.S.": [
-   {
-    "company": "L3Harris",
-    "title": "Materials - Receiving Co-op (Waterdown, CAN)",
-    "url": "https://jobs.l3harris.com/job/Waterdown-Materials-Receiving-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1441484600/",
-    "source": "L3Harris"
-   },
-   {
-    "company": "L3Harris",
-    "title": "Manufacturing Engineering Intern - Service Co-op",
-    "url": "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Intern-Service-Co-op-ON-L9H-0C5/1430126700/",
-    "source": "L3Harris"
-   },
-   {
-    "company": "L3Harris",
-    "title": "Manufacturing Engineering - Mechanical Co-Op",
-    "url": "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Mechanical-Co-Op-ON-L9H-0C5/1430873000/",
-    "source": "L3Harris"
-   },
-   {
-    "company": "Westinghouse",
-    "title": "GNFE Poland Intern",
-    "url": "https://careers.westinghousenuclear.com/job/Krakow-GNFE-Poland-Intern-MA-30-701/1456414300/",
-    "source": "Westinghouse"
-   },
-   {
-    "company": "Leggett & Platt",
-    "title": "Quality Intern (China)",
-    "url": "https://careers.leggett.com/job/Guangzhou-Quality-Intern-%28China%29-Othe/1385124100/",
-    "source": "Leggett & Platt"
-   },
-   {
-    "company": "Leggett & Platt",
-    "title": "CPD Intern (Canada)",
-    "url": "https://careers.leggett.com/job/Lakeshore-CPD-Intern-%28Canada%29-ON/1385169000/",
-    "source": "Leggett & Platt"
-   },
-   {
-    "company": "Leggett & Platt",
-    "title": "Intern (Customer Service) (CHINA)",
-    "url": "https://careers.leggett.com/job/Guangzhou-Intern-%28Customer-Service%29-%28CHINA%29-Othe/1385143400/",
-    "source": "Leggett & Platt"
-   },
-   {
-    "company": "Leggett & Platt",
-    "title": "Quality Intern (China)",
-    "url": "https://careers.leggett.com/job/Guangzhou-Quality-Intern-%28China%29-Othe/1385120100/",
-    "source": "Leggett & Platt"
-   },
-   {
-    "company": "Leggett & Platt",
-    "title": "Engineering Intern (China)",
-    "url": "https://careers.leggett.com/job/Shanghai-Engineering-Intern-%28China%29-Othe/1421706900/",
-    "source": "Leggett & Platt"
-   },
-   {
-    "company": "Leggett & Platt",
-    "title": "Engineering Intern (China)",
-    "url": "https://careers.leggett.com/job/Guangzhou-Engineering-Intern-%28China%29-Othe/1412589000/",
-    "source": "Leggett & Platt"
-   },
-   {
-    "company": "Skyworks",
-    "title": "Intern - Test Development Engineer",
-    "url": "https://careers.skyworksinc.com/job/Intern-Test-Development-Engineer/78705-en_US",
-    "source": "Skyworks"
-   },
-   {
-    "company": "Skyworks",
-    "title": "Intern - Test Development Engineer",
-    "url": "https://careers.skyworksinc.com/job/Intern-Test-Development-Engineer/78706-en_US",
-    "source": "Skyworks"
-   },
-   {
-    "company": "Skyworks",
-    "title": "RF Application Engineering Co-Op",
-    "url": "https://careers.skyworksinc.com/job/RF-Application-Engineering-Co-Op/79265-en_US",
-    "source": "Skyworks"
-   },
-   {
-    "company": "Corbion",
-    "title": "Intern QC",
-    "url": "https://jobs.corbion.com/job/Gorinchem-Intern-QC/1449666733/",
-    "source": "Corbion"
-   },
-   {
-    "company": "Honeywell",
-    "title": "Intern (Bachelor's)",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163545",
-    "source": "Honeywell"
    }
   ],
   "not for students (skillbridge)": [
@@ -1117,34 +1118,10 @@
     "source": "intern-list.com"
    },
    {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (AZ) - Engineering (US Persons)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28AZ%29+-+Engineering+%28US+Persons%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (AZ) - Assembly & Test Technician (US Persons)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28AZ%29+-+Assembly+%26+Test+Technician+%28US+Persons%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (KS) – Manufacturing (US Persons)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28KS%29+%E2%80%93+Manufacturing+%28US+Persons%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (FL) - Engineering (US Citizens)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28FL%29+-+Engineering+%28US+Citizens%29%22",
-    "source": "intern-list.com"
-   },
-   {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (KS) - Engineering (US Persons)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28KS%29+-+Engineering+%28US+Persons%29%22",
-    "source": "intern-list.com"
+    "company": "Caterpillar",
+    "title": "High School Trainee - Technical Manufacturing",
+    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471",
+    "source": "Caterpillar"
    }
   ],
   "not for students (transitioning service member*)": [
@@ -1179,12 +1156,14 @@
     "title": "Postdoctoral Research Associate in Experimental and Computational Geomechanics, Subsurface Fluid Flow, and Superhot Geothermal Well Integrity",
     "url": "https://www.google.com/search?q=Los+Alamos+National+Laboratory+%22Postdoctoral+Research+Associate+in+Experimental+and+Computational+Geomechanics%2C+Subsurface+Fluid+Flow%2C+and+Superhot+Geothermal+Well+Integrity%22",
     "source": "intern-list.com"
-   },
+   }
+  ],
+  "closed on the company's own site (still on a list)": [
    {
-    "company": "NASA Jet Propulsion Laboratory",
-    "title": "JPL Postdoc: Remote Sensing of WildFires",
-    "url": "https://www.google.com/search?q=NASA+Jet+Propulsion+Laboratory+%22JPL+Postdoc%3A+Remote+Sensing+of+WildFires%22",
-    "source": "intern-list.com"
+    "company": "Intuitive Surgical",
+    "title": "Computer Vision Engineer Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
+    "source": "Simplify Summer 2027 list"
    }
   ]
  }
