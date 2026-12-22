@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Student Job Finder</title>
+<meta name="description" content="Where the jobs come from, how often they update, and how to get alerts for your major.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="24" height="24">Student Job Finder</a>
+  <nav class="nav" aria-label="Main"><a href="jobs.html">Find jobs</a><a href="my-jobs.html">My jobs<span class="n" id="mine"></span></a><a href="about.html" aria-current="page">About</a></nav>
+</div></header>
+<main class="wrap page" id="main">
+  <h1>About this site</h1>
+  <div class="prose">
+    <p>Student Job Finder is a free search for internships, co-ops and entry-level jobs in the United States, for students in any major. <span id="tally"></span></p>
+    <h2>Where the jobs come from</h2>
+    <p>Several times a day, a program reads the public career pages of hundreds of employers, plus a few public internship lists. Jobs that an employer takes down disappear after the next successful check of that employer’s site. Postings that only link to another job board are left out, so Apply always goes to the employer or its hiring system.</p>
+    <p>Some listings come from the <a href="https://github.com/coawp-com/US-Internships-2027">Coawp U.S. internship list</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, filtered and matched to majors here) and from the <a href="https://github.com/SimplifyJobs">Simplify</a> internship and new grad lists. Thanks to the people who keep them up to date.</p>
+    <h2>How jobs are matched to majors</h2>
+    <p>A job is listed under a major when its title fits that field, or when the description says it accepts that degree. The matching is based on keywords, so it will miss some jobs and misplace others. If your major shows few results, try a search by job title.</p>
+    <h2>What to double-check</h2>
+    <ul>
+      <li>Pay, term and work authorization are read from the text of each posting. The employer’s page is the final word.</li>
+      <li>Not every employer can be read. Before you decide a company has no openings, look at its own career page.</li>
+      <li>A real employer won’t ask you to pay for an interview, equipment or training. Don’t share bank details before you have a signed offer.</li>
+    </ul>
+    <h2>Your privacy</h2>
+    <p>There are no accounts, ads or trackers here. The jobs you save, your notes and your last chosen major stay in your browser. Clearing your browser’s data erases them, so use Back up on the <a href="my-jobs.html">My jobs</a> page if they matter to you.</p>
+    <h2 id="alerts">Job alerts</h2>
+    <p>Each major has an RSS feed of its newest jobs. Paste a link into any feed reader app to be told about new ones. Services such as IFTTT can turn a feed into emails. <a href="feeds/all.xml">All majors</a>, or:</p>
+  </div>
+  <ul class="feeds" id="feeds"></ul>
+  <div class="prose">
+    <h2>Problems and suggestions</h2>
+    <p>Tell us about a wrong listing, a missing employer or an idea on the <a href="https://github.com/jonasagront/aero-job-finder/issues">project’s issue page</a>. The code is public there too.</p>
+  </div>
+</main>
+<footer class="foot"><div class="wrap"><p>Job details come from each employer’s posting and can change. Not affiliated with the employers listed.</p><a href="jobs.html">Find jobs</a><a href="https://github.com/jonasagront/aero-job-finder/issues">Report a problem</a></div></footer>
+<script type="module">
+import {$, esc, loadJobs, plural, updatedText} from './assets/core.js';
+loadJobs().then(d => {
+  $('tally').textContent = `Right now it lists ${plural(d.jobs.length, 'open job')} and reads ${plural(d.sources, 'source')}. ${updatedText(d.updated)}.`;
+  $('feeds').innerHTML = d.majors.map(m => `<li><a href="feeds/${m.id}.xml">${esc(m.name)}</a></li>`).join('');
+});
+</script>
+</body>
+</html>

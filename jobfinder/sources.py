@@ -134,6 +134,7 @@ def board_url(kind: str, c: dict) -> str:
         "applicantpro": lambda: f"https://{c['host']}/jobs/",
         "list": lambda: (c.get("page") or (c.get("urls") or [""])[0]),
         "csvlist": lambda: c.get("page") or c.get("url", ""),
+        "openlist": lambda: c.get("page") or c.get("url", ""),
         "getro": lambda: c.get("page", ""),
         "jobboard": lambda: c.get("page") or re.sub(r"/jobs/search\.rss.*$", "/jobs", c.get("search", "")),
         "internlist": lambda: c.get("page", "https://www.intern-list.com/"),
@@ -244,6 +245,32 @@ def fetch_csv_list(src: dict) -> list[dict]:
     if not jobs:
         raise FetchError("list has no rows (its columns may have changed)")
     return jobs
+
+
+def fetch_open_list(src: dict) -> list[dict]:
+    """Internship lists in the Coawp format (github.com/coawp-com, CC BY 4.0): one JSON file of
+    postings from every field, each with the employer's own link, its terms and its majors."""
+    out = []
+    for j in get_json(src["url"], timeout=60):
+        url = strip_tracking(j.get("apply_url") or "")
+        title = re.sub(r"\s*,\s*(Intern|Co-?op)$", r" \1", (j.get("title") or "").strip())
+        if not url.startswith("http") or not title:
+            continue
+        out.append({
+            "company": (j.get("company") or "").strip(),
+            "title": title,
+            "location": "; ".join((j.get("locations") or []) + (["Remote"] if j.get("work_mode") == "remote" else [])),
+            "url": url,
+            "source": src["name"],
+            "posted": _date_from_iso(j.get("posted")),
+            "description": "",
+            "season_hint": ", ".join(j.get("terms") or []),
+            "emp_type": "Co-op" if "co" in (j.get("type") or "").lower()[:3] else "Internship",
+            "majors_hint": [m.replace("_", " ") for m in j.get("majors") or []],
+        })
+    if not out:
+        raise FetchError("list has no postings (its format may have changed)")
+    return out
 
 
 def fetch_getro(src: dict) -> list[dict]:
@@ -582,6 +609,19 @@ def fetch_workday(host: str, site: str, company: str, max_pages: int = WD_MAX_PA
               and keep(p.get("title", ""), p.get("locationsText") or "")
               and (_wd_age(p.get("postedOn", "")) or 0) <= limit]
 
+    opened = {p.get("externalPath") for p in wanted}
+    listed = [{
+        "company": company,
+        "title": (p.get("title") or "").strip(),
+        "location": "" if re.fullmatch(r"\d+ Locations", (p.get("locationsText") or "").strip()) else p.get("locationsText") or "",
+        "url": f"{page_root}{p.get('externalPath', '')}",
+        "source": f"{company} careers",
+        "posted": _workday_posted_on(p.get("postedOn", "")),
+        "description": "",
+        "season_hint": "",
+    } for p in postings.values() if p.get("externalPath") and p["externalPath"] not in opened
+        and _INTERNISH.search(p.get("title", "")) and (_wd_age(p.get("postedOn", "")) or 0) <= limit]
+
     def detail(p):
         path = p.get("externalPath", "")
         try:
@@ -602,7 +642,7 @@ def fetch_workday(host: str, site: str, company: str, max_pages: int = WD_MAX_PA
             "season_hint": "",
         }
 
-    return _open_each(wanted, detail)
+    return _open_each(wanted, detail) + listed
 
 
 def _workday_posted_on(text: str) -> str:
@@ -1966,6 +2006,8 @@ def source_tasks(cfg: dict, keep=_keep_all) -> list[tuple[str, str, str, dict, o
         tasks.append((src["name"], "Internship list", lambda s=src: fetch_simplify_list(s)))
     for src in cfg.get("csvlist", []):
         tasks.append((src["name"], "Internship list", lambda s=src: fetch_csv_list(s)))
+    for src in cfg.get("openlist", []):
+        tasks.append((src["name"], "Internship list", lambda s=src: fetch_open_list(s)))
     for src in cfg.get("getro", []):
         tasks.append((src["name"], "Job board", lambda s=src: fetch_getro(s)))
     for c in cfg.get("greenhouse", []):
@@ -2038,7 +2080,7 @@ def source_tasks(cfg: dict, keep=_keep_all) -> list[tuple[str, str, str, dict, o
         tasks.append(("USAJOBS", "Federal", lambda: fetch_usajobs(cfg["usajobs"])))
     # Which sources.toml section and entry each came from, for its career-site link
     entries = {}
-    for kind in (*BOARD_KINDS, "list", "csvlist", "getro", "jobboard", "internlist"):
+    for kind in (*BOARD_KINDS, "list", "csvlist", "openlist", "getro", "jobboard", "internlist"):
         for c in cfg.get(kind, []):
             entries.setdefault(c["name"], (kind, c))
     entries.setdefault("USAJOBS", ("usajobs", {"careers": "https://www.usajobs.gov/Search/Results?hp=student"}))

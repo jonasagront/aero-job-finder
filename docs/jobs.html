@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find jobs | Student Job Finder</title>
+<meta name="description" content="Search internships, co-ops and entry-level jobs by major, city, term, pay and date posted.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#list">Skip to results</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="24" height="24">Student Job Finder</a>
+  <nav class="nav" aria-label="Main"><a href="jobs.html" aria-current="page">Find jobs</a><a href="my-jobs.html">My jobs<span class="n" id="mine"></span></a><a href="about.html">About</a></nav>
+</div></header>
+<div class="bar" id="bar"><div class="wrap">
+  <button class="field edit" id="edit" type="button"><span id="summary"></span><span>Edit search</span></button>
+  <form class="search" id="form" role="search">
+    <label><span>Job title, company or skill</span><input class="field" id="q" type="search" autocomplete="off" placeholder="Any"></label>
+    <label><span>Major</span><select class="field" id="majorSel"><option value="">All majors</option></select></label>
+    <label><span>City or state</span><input class="field" id="where" list="places" autocomplete="off" placeholder="Anywhere in the U.S."></label>
+    <button class="btn primary">Search</button>
+    <datalist id="places"></datalist>
+  </form>
+  <div class="filters" id="filters" role="group" aria-label="Filters"></div>
+</div></div>
+<main class="wrap results">
+  <div class="head"><h1 id="count" aria-live="polite">Loading jobs…</h1>
+    <label class="small muted">Sort by <select id="sort"><option value="relevance">Best match</option><option value="new">Newest</option><option value="pay">Highest pay</option></select></label></div>
+  <div><ul class="list" id="list" hidden></ul><nav class="pages" id="pages" aria-label="Pages"></nav></div>
+  <aside class="detail" id="detail" aria-label="Job details" hidden></aside>
+</main>
+<footer class="foot"><div class="wrap"><p>Job details come from each employer’s posting and can change. Check the employer’s site before you apply. Not affiliated with the employers listed.</p><a href="about.html">How it works</a><a href="about.html#alerts">Job alerts</a><a href="https://github.com/jonasagront/aero-job-finder/issues">Report a problem</a></div></footer>
+<script type="module" src="assets/jobs.js"></script>
+<noscript><p class="wrap">This site needs JavaScript to search jobs.</p></noscript>
+</body>
+</html>

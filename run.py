@@ -4,7 +4,8 @@ engineering internship found (All opportunities).
 Run locally with:   python run.py
 Home PC fallback:   python run.py --workday-only   (reads only the Workday sources and writes
                     data/workday_local.json, which the GitHub scan uses when Workday blocks it)
-GitHub Actions runs this about every 3 hours and publishes docs/index.html.
+GitHub Actions runs this about every 3 hours. It publishes the public site's data for every major
+(docs/data and docs/feeds, see jobfinder/board.py) and the resume-scored page (docs/classic).
 """
 from __future__ import annotations
 
@@ -21,13 +22,13 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlparse
 
-from jobfinder import audit, digest, discover, health, history, pipeline, popular, predict, programs
+from jobfinder import audit, board, digest, discover, health, history, pipeline, popular, predict, programs
 from jobfinder import sources as sources_mod
 from jobfinder.ai import review_jobs
 from jobfinder.geo import place_info
 from jobfinder.match import Matcher
 from jobfinder.quals import QualChecker
-from jobfinder.render import build_page, track_info, update_readme
+from jobfinder.render import build_page, track_info
 from jobfinder.sources import (LIST_ITEMS, fetch_all, fetch_description, fetch_posted_date, posting_closed,
                                source_tasks)
 from jobfinder import util
@@ -53,7 +54,9 @@ AUDIT_FILE = DATA / "coverage_audit.json"
 NOTIFY_LOG = DATA / "notify_log.json"
 DIGEST_FILE = DATA / "digest_preview.md"
 WORKDAY_LOCAL_FILE = DATA / "workday_local.json"
-PAGE_URL = "https://jonasagront.github.io/aero-job-finder/"
+SITE_URL = "https://jonasagront.github.io/aero-job-finder/"  # the public site, for every major (jobfinder/board.py)
+SITE_NAME = "Student Job Finder"
+PAGE_URL = SITE_URL + "classic/"  # the page scored against profile.toml
 
 MAX_NEW_LOOKUPS = 500   # full-description lookups per run for list-only postings
 MAX_DATE_LOOKUPS = 300  # posting pages opened per run to find a missing posted date
@@ -126,6 +129,12 @@ def main(workday_only: bool = False, only: list[str] | None = None) -> int:
             return True
         return bool(location) and matcher.resume_title(title) and matcher.near_home(location)
 
+    def keep_public(title: str, location: str | None = None) -> bool:
+        """The public site lists every major, so its collectors open every student title. Workday
+        (the only one that passes a location) is rate-limited: there only the titles above are
+        opened, and the rest are listed from the search results page."""
+        return keep_fetch(title, location) if location is not None else True
+
     def wanted_co(company: str) -> bool:
         """Aerospace and motorsport companies get their whole career site scanned once a list
         links to it, and their leads kept (see below)."""
@@ -165,6 +174,16 @@ def main(workday_only: bool = False, only: list[str] | None = None) -> int:
     extra, waiting = discover.as_sources(found, sources_cfg, today)
     scan_cfg = {**sources_cfg, **{k: sources_cfg.get(k, []) + v for k, v in extra.items()}}
     found_names = {c["name"] for v in extra.values() for c in v}
+    # Sources only the public site uses (board_sources.toml)
+    try:
+        public_cfg = tomllib.loads((ROOT / "board_sources.toml").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        public_cfg = {}
+    employer_names = public_cfg.get("employer_names", {})
+    mine_too = {c["name"] for v in scan_cfg.values() if isinstance(v, list) for c in v if isinstance(c, dict) and "name" in c}
+    public_cfg = {k: [c for c in v if c["name"] not in mine_too] for k, v in public_cfg.items() if isinstance(v, list)}
+    public_only = {c["name"] for v in public_cfg.values() for c in v}
+    scan_cfg = {**scan_cfg, **{k: scan_cfg.get(k, []) + v for k, v in public_cfg.items()}}
     print(f"   discovery: {len(probe_added)} boards found by name, {sum(map(len, extra.values()))} found boards "
           f"to scan, {len(waiting)} waiting to be retried")
 
@@ -174,7 +193,7 @@ def main(workday_only: bool = False, only: list[str] | None = None) -> int:
     sources_mod.DEADLINE = time.monotonic() - (time.time() - t0) + COLLECT_MINUTES * 60
     util.NO_WAIT_AFTER = sources_mod.DEADLINE  # past it, rate-limited requests aren't waited out
     sources_mod.MAX_AGE_DAYS = max_age  # Workday sites are read newest first down to this age
-    raw, status = fetch_all(scan_cfg, keep=keep_fetch, is_target=is_target, found=found_names)
+    raw, status = fetch_all(scan_cfg, keep=keep_public, is_target=is_target, found=found_names | public_only)
     for s in status:
         if s["name"] in found_names:
             s["kind"] += " (found automatically)"
@@ -189,6 +208,20 @@ def main(workday_only: bool = False, only: list[str] | None = None) -> int:
     if from_home:
         print(f"   {len(from_home)} Workday sources read at home are used instead of the runner's failed read")
     print(f"   sources read in {minutes():.1f} min")
+    # The public site first, from everything that was read. A problem here must not stop the rest.
+    try:
+        intern_list_kinds = ("list", "csvlist", "openlist", "getro", "jobboard", "internlist")
+        print("   public site: " + board.build(
+            raw, status, ROOT, now, lists={s["name"] for k in intern_list_kinds for s in scan_cfg.get(k, [])},
+            entry_sources={s["name"] for s in scan_cfg.get("list", []) if s.get("entry_level")},
+            blocked=tuple(sources_cfg.get("blocked_link_domains", [])), site_url=SITE_URL, site_name=SITE_NAME,
+            is_aero=matcher.is_aero_company, names=employer_names))
+    except Exception:  # noqa: BLE001 - keep the rest of the scan going, and show why
+        import traceback
+        traceback.print_exc()
+        print("::error::The public site was not updated (see the traceback above)")
+    raw = [j for j in raw if j.get("source_id") not in public_only]
+    status = [s for s in status if s["name"] not in public_only]
     n_thr = sum(1 for s in status if s.get("throttled"))
     for fam, times in util.breaker_report().items():
         print(f"   {fam} rate-limited this run's server ({times}x): {n_thr} sources skipped, their last postings kept")
@@ -562,10 +595,10 @@ def main(workday_only: bool = False, only: list[str] | None = None) -> int:
         "digest": {"enabled": bool(profile.get("notify", {}).get("enabled")), "status": why,
                    "channels": digest.channels()},
     }
-    (ROOT / "docs").mkdir(exist_ok=True)
-    (ROOT / "docs" / "index.html").write_text(build_page(final, status, profile, now, big, preds, pred_info, extras),
-                                              encoding="utf-8")
-    update_readme(ROOT / "README.md", final, PAGE_URL, now, preds=preds)
+    classic = ROOT / "docs" / "classic"
+    classic.mkdir(parents=True, exist_ok=True)
+    (classic / "index.html").write_text(build_page(final, status, profile, now, big, preds, pred_info, extras,
+                                                   data_dir=classic / "data"), encoding="utf-8")
     new_today = sum(1 for j in final if j["first_seen"] == today)
     per = ", ".join(f"{sum(1 for j in final if t in j['tracks'])} {t}" for t in [*matcher.tracks, "all"])
     print(f"Done in {minutes():.1f} min: {len(final)} postings on the page ({per}), {new_today} found today.")
@@ -578,8 +611,12 @@ def run_workday_only(sources_cfg: dict, is_target, keep_fetch, max_age: int, onl
     and write data/workday_local.json. Touches no other file: no page, history, seen or digest."""
     found: dict = load_json(FOUND_FILE, {})
     extra, _ = discover.as_sources(found, sources_cfg, now.date().isoformat())  # found is not saved
-    wd = sources_cfg.get("workday", []) + extra.get("workday", [])
-    found_names = {c["name"] for c in extra.get("workday", [])}
+    try:
+        public = tomllib.loads((ROOT / "board_sources.toml").read_text(encoding="utf-8")).get("workday", [])
+    except FileNotFoundError:
+        public = []
+    wd = sources_cfg.get("workday", []) + extra.get("workday", []) + public
+    found_names = {c["name"] for c in extra.get("workday", []) + public}
     if only:
         wd = [c for c in wd if any(o.lower() in c["name"].lower() for o in only)]
     sources_mod.DEADLINE = time.monotonic() + COLLECT_MINUTES * 60

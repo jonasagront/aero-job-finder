@@ -50,7 +50,7 @@ class AlertRule(unittest.TestCase):
         a = digest.build_alert(new)
         self.assertEqual(a["title"], "2 new co-ops near home")
         self.assertEqual(a["priority"], "high")
-        self.assertTrue(a["click"].endswith("/aero-job-finder/#fall-co-ops"))
+        self.assertTrue(a["click"].endswith("/aero-job-finder/classic/#fall-co-ops"))
         self.assertIn("Lockheed Martin — Reliability Engineer Intern · Orlando · ~21 min", a["body"])
 
     def test_overflow_line(self):

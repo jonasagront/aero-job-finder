@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My jobs | Student Job Finder</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="24" height="24">Student Job Finder</a>
+  <nav class="nav" aria-label="Main"><a href="jobs.html">Find jobs</a><a href="my-jobs.html" aria-current="page">My jobs<span class="n" id="mine"></span></a><a href="about.html">About</a></nav>
+</div></header>
+<main class="wrap page" id="main">
+  <h1>My jobs</h1>
+  <p class="muted">Jobs you saved or applied to. This list is kept only in this browser, so nobody else can see it.</p>
+  <div class="tabs" id="tabs" role="group" aria-label="Show"></div>
+  <div id="rows"></div>
+  <div class="tools"><button class="btn slim" id="csv" type="button">Download as spreadsheet (CSV)</button><button class="btn slim" id="backup" type="button">Back up</button><button class="btn slim" id="restore" type="button">Restore a backup</button><input id="file" type="file" accept=".json,application/json" hidden></div>
+  <p class="small muted">To move your list to another device, back it up here and restore the file there.</p>
+</main>
+<footer class="foot"><div class="wrap"><p>Job details come from each employer’s posting and can change. Not affiliated with the employers listed.</p><a href="about.html">How it works</a><a href="about.html#alerts">Job alerts</a><a href="https://github.com/jonasagront/aero-job-finder/issues">Report a problem</a></div></footer>
+<script type="module" src="assets/my-jobs.js"></script>
+</body>
+</html>

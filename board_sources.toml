@@ -1,0 +1,233 @@
+# Job sources for non-engineering majors (same format as sources.toml). Every board was checked with a live request.
+
+greenhouse = [
+  # Business, finance, accounting, economics (also math and statistics for the trading firms)
+  { name = "Schonfeld", board = "schonfeld", aero = false },
+  { name = "DRW", board = "drweng", aero = false },
+  { name = "DV Trading", board = "dvtrading", aero = false },
+  { name = "Robinhood", board = "robinhood", aero = false },
+  { name = "iCapital", board = "icapitalnetwork", aero = false },
+  { name = "Affirm", board = "affirm", aero = false },
+  { name = "Jane Street", board = "janestreet", aero = false },
+  { name = "Point72", board = "point72", aero = false },
+  { name = "Five Rings", board = "fiveringsllc", aero = false },
+  { name = "Jump Trading", board = "jumptrading", aero = false },
+  { name = "Tower Research Capital", board = "towerresearchcapital", aero = false },
+  { name = "TransMarket Group", board = "transmarketgroup", aero = false },
+  { name = "Qube Research & Technologies", board = "quberesearchandtechnologies", aero = false },
+  { name = "StepStone Group", board = "stepstone", aero = false },
+  { name = "Coinbase", board = "coinbase", aero = false },
+  { name = "Compeer Financial", board = "compeerfinancial", aero = false },
+  { name = "National Life", board = "nationallifeinsurancecompany", aero = false },
+  { name = "Enova International", board = "enova", aero = false },
+  { name = "Upstart", board = "upstart", aero = false },
+  { name = "Carta", board = "carta", aero = false },
+  # Consulting, economics, public policy research
+  { name = "Charles River Associates", board = "charlesriverassociates", aero = false },
+  { name = "The Brattle Group", board = "thebrattlegroup", aero = false },
+  { name = "AlixPartners", board = "alixpartners", aero = false },
+  { name = "Integra FEC", board = "integra", aero = false },
+  { name = "AlphaSights", board = "alphasights", aero = false },
+  { name = "Guidepoint", board = "guidepoint", aero = false },
+  { name = "Third Bridge", board = "thirdbridge", aero = false },
+  { name = "Celonis", board = "celonis", aero = false },
+  # Marketing, communications, journalism, media
+  { name = "The New York Times", board = "thenewyorktimes", aero = false },
+  { name = "Hearst", board = "hearst", aero = false },
+  { name = "WPP Media", board = "wppmedia", aero = false },
+  { name = "FGS Global", board = "fgsglobal", aero = false },
+  { name = "Brunswick Group", board = "brunswickgroup", aero = false },
+  { name = "Braze", board = "braze", aero = false },
+  # Design, UX, game art, fashion, retail
+  { name = "Figma", board = "figma", aero = false },
+  { name = "Pinterest", board = "pinterest", aero = false },
+  { name = "Riot Games", board = "riotgames", aero = false },
+  { name = "Epic Games", board = "epicgames", aero = false },
+  { name = "Roblox", board = "roblox", aero = false },
+  { name = "SeatGeek", board = "seatgeek", aero = false },
+  { name = "Alo Yoga", board = "aloyoga", aero = false },
+  { name = "Carvana", board = "carvana", aero = false },
+  # Hospitality, sports, events, food and consumer goods
+  { name = "Fanatics Collectibles", board = "fanaticscollectibles", aero = false },
+  { name = "FanDuel", board = "fanduel", aero = false },
+  { name = "Airbnb", board = "airbnb", aero = false },
+  { name = "HelloFresh", board = "hellofresh", aero = false },
+  # Computer science, data, cybersecurity
+  { name = "Cloudflare", board = "cloudflare", aero = false },
+  { name = "Datadog", board = "datadog", aero = false },
+  { name = "MongoDB", board = "mongodb", aero = false },
+  { name = "Rubrik", board = "rubrik", aero = false },
+  { name = "Appian", board = "appian", aero = false },
+  { name = "KnowBe4", board = "knowbe4", aero = false },
+  { name = "Bandwidth", board = "bandwidth", aero = false },
+  { name = "Addepar", board = "addepar1", aero = false },
+  { name = "Smartsheet", board = "smartsheetjobads", aero = false },
+  { name = "RF-SMART", board = "rfsmart", aero = false },
+  { name = "OpenSesame", board = "opensesame", aero = false },
+  { name = "Esri", board = "studentprogram", aero = false },
+  { name = "Scale AI", board = "scaleai", aero = false },
+  { name = "Lyft", board = "lyft", aero = false },
+  { name = "Twitch", board = "twitch", aero = false },
+  { name = "ID.me", board = "idmeuniversityrecruiting", aero = false },
+  # Biology, chemistry, pharma, biotech, physics
+  { name = "Revolution Medicines", board = "revolutionmedicines", aero = false },
+  { name = "Ginkgo Bioworks", board = "ginkgobioworks", aero = false },
+  { name = "Recursion", board = "recursionpharmaceuticals", aero = false },
+  { name = "BillionToOne", board = "billiontoone", aero = false },
+  { name = "QuEra Computing", board = "queracomputinginc", aero = false },
+  { name = "Allen Institute for AI", board = "thealleninstitute", aero = false },
+  # Nursing, public health, healthcare administration, psychology, social work
+  { name = "One Medical", board = "onemedical", aero = false },
+  { name = "Oscar Health", board = "oscar", aero = false },
+  { name = "Tactile Medical", board = "tactilemedical", aero = false },
+  { name = "Charlie Health", board = "charliehealth", aero = false },
+  { name = "Mantra Health", board = "mantrahealth", aero = false },
+  # Education and ed-tech
+  { name = "Duolingo", board = "duolingo", aero = false },
+  { name = "IXL Learning", board = "ixllearning", aero = false },
+  # Law, public policy, government
+  { name = "CivicPlus", board = "civicplus", aero = false },
+  # Environmental science, agriculture, energy
+  { name = "ISO New England", board = "studentinternships", aero = false },
+  { name = "TerraPower", board = "terrapowerllc", aero = false },
+  { name = "The Nuclear Company", board = "thenuclearcompany", aero = false },
+  # Supply chain, logistics, operations, HR
+  { name = "Flexport", board = "flexport", aero = false },
+  { name = "DMC", board = "dmcengineering_campus", aero = false },
+]
+
+lever = [
+  # Marketing, communications, journalism, media
+  { name = "Hinge", board = "matchgroup", aero = false },
+  { name = "Dynamic Catholic", board = "dynamiccatholic", aero = false },
+  { name = "Duetti", board = "duetti", aero = false },
+  # Biology, chemistry, pharma, biotech, physics
+  { name = "Veeva Systems", board = "veeva", aero = false },
+  # Environmental science, agriculture, energy
+  { name = "Eastern Research Group", board = "erg", aero = false },
+  { name = "Exowatt", board = "exowatt", aero = false },
+  # Supply chain, logistics, operations, HR
+  { name = "Allegiant", board = "allegiantair", aero = false },
+  { name = "Pattern", board = "pattern", aero = false },
+]
+
+ashby = [
+  # Business, finance, accounting, economics (also math and statistics for the trading firms)
+  { name = "Ramp", board = "ramp", aero = false },
+  { name = "Old Mission", board = "old-mission-capital", aero = false },
+  { name = "Voleon", board = "voleon", aero = false },
+  # Design, UX, game art, fashion, retail
+  { name = "Notion", board = "notion", aero = false },
+  # Computer science, data, cybersecurity
+  { name = "Snowflake", board = "snowflake", aero = false },
+  { name = "Ibotta", board = "ibotta", aero = false },
+  { name = "Perplexity", board = "perplexity", aero = false },
+  { name = "Mercor", board = "mercor", aero = false },
+  { name = "Quora", board = "quora", aero = false },
+  # Biology, chemistry, pharma, biotech, physics
+  { name = "Benchling", board = "benchling", aero = false },
+  { name = "Chai Discovery", board = "chaidiscovery", aero = false },
+  # Education and ed-tech
+  { name = "Handshake", board = "handshake", aero = false },
+  # Environmental science, agriculture, energy
+  { name = "Crusoe", board = "crusoe", aero = false },
+]
+
+smartrecruiters = [
+  # Consulting, economics, public policy research
+  { name = "CapTech", board = "CapTechConsulting", aero = false },
+  { name = "Resultant", board = "Resultant", aero = false },
+  { name = "NielsenIQ", board = "NielsenIQ", aero = false },
+  # Marketing, communications, journalism, media
+  { name = "NBCUniversal", board = "NBCUniversal3", aero = false },
+  { name = "LinkedIn", board = "LinkedIn3", aero = false },
+  { name = "RR Donnelley", board = "RRDonnelley", aero = false },
+  # Design, UX, game art, fashion, retail
+  { name = "Fortune Brands", board = "FortuneBrands", aero = false },
+  # Hospitality, sports, events, food and consumer goods
+  { name = "Red Bull", board = "RedBull", aero = false },
+  { name = "Equinox", board = "Equinox", aero = false },
+  { name = "Pilot Company", board = "PilotCompany", aero = false },
+  # Biology, chemistry, pharma, biotech, physics
+  { name = "Eurofins", board = "Eurofins", aero = false },
+  # Nursing, public health, healthcare administration, psychology, social work
+  { name = "Northwestern Medicine", board = "NorthwesternMedicine", aero = false },
+  { name = "Henry Ford Health", board = "HenryFordHealth1", aero = false },
+  { name = "Wellmark", board = "WellmarkInc", aero = false },
+  # Law, public policy, government
+  { name = "City of New York", board = "CityOfNewYork", aero = false },
+  { name = "City of Philadelphia", board = "CityofPhiladelphia", aero = false },
+  # Environmental science, agriculture, energy
+  { name = "The Wonderful Company", board = "TheWonderfulCompany", aero = false },
+  { name = "Carlisle", board = "Carlisle", aero = false },
+]
+
+workday = [
+  # Accounting, consulting, banking, investments, insurance
+  { name = "RSM", host = "rsm.wd1.myworkdayjobs.com", site = "RSMCareers", aero = false },
+  { name = "Crowe", host = "crowe.wd12.myworkdayjobs.com", site = "external_careers", aero = false },
+  { name = "Capital One", host = "capitalone.wd12.myworkdayjobs.com", site = "Capital_One", aero = false },
+  { name = "Citi", host = "citi.wd5.myworkdayjobs.com", site = "2", aero = false },
+  { name = "Fidelity Investments", host = "fmr.wd1.myworkdayjobs.com", site = "targeted", aero = false },
+  { name = "PNC", host = "pnc.wd5.myworkdayjobs.com", site = "External", aero = false },
+  { name = "Vanguard", host = "vanguard.wd5.myworkdayjobs.com", site = "vanguard_external", aero = false },
+  { name = "State Street", host = "statestreet.wd1.myworkdayjobs.com", site = "Global", aero = false },
+  { name = "Nationwide", host = "nationwide.wd1.myworkdayjobs.com", site = "Nationwide_Career", aero = false },
+  { name = "Mastercard", host = "mastercard.wd1.myworkdayjobs.com", site = "Campus", aero = false },
+  # Retail, consumer goods, marketing, supply chain, HR
+  { name = "Walmart", host = "walmart.wd504.myworkdayjobs.com", site = "WalmartExternal", aero = false },
+  { name = "The Home Depot", host = "homedepot.wd5.myworkdayjobs.com", site = "CareerDepot", aero = false },
+  { name = "Procter & Gamble", host = "pg.wd5.myworkdayjobs.com", site = "1000", aero = false },
+  # Nursing, public health, healthcare, pharma and biotech
+  { name = "Mass General Brigham", host = "massgeneralbrigham.wd1.myworkdayjobs.com", site = "MGBExternal", aero = false },
+  { name = "CVS Health", host = "cvshealth.wd1.myworkdayjobs.com", site = "CVS_Health_Careers", aero = false },
+  { name = "Cincinnati Children's", host = "cincinnatichildrens.wd5.myworkdayjobs.com", site = "careersatcincinnatichildrens", aero = false },
+  { name = "Centene", host = "centene.wd5.myworkdayjobs.com", site = "Centene_External", aero = false },
+  { name = "Pfizer", host = "pfizer.wd1.myworkdayjobs.com", site = "PfizerCareers", aero = false },
+  { name = "Merck", host = "msd.wd5.myworkdayjobs.com", site = "SearchJobs", aero = false },
+  { name = "Amgen", host = "amgen.wd1.myworkdayjobs.com", site = "Careers", aero = false },
+  # Computer science, data, journalism and business news
+  { name = "Salesforce", host = "salesforce.wd12.myworkdayjobs.com", site = "External_Career_Site", aero = false },
+  { name = "Dow Jones", host = "dowjones.wd1.myworkdayjobs.com", site = "Dow_Jones_Career", aero = false },
+]
+
+# All majors: new grad roles (the Summer internship list is already in sources.toml)
+[[list]]
+name = "Simplify new grad list"
+page = "https://github.com/SimplifyJobs/New-Grad-Positions"
+urls = [
+  "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
+  "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/main/.github/scripts/listings.json",
+]
+# Every posting on this list is an entry-level job, whether or not its title says so
+entry_level = true
+
+# Coawp's U.S. internship list: about 6,800 postings in every field, refreshed daily, with direct
+# employer links. Licensed CC BY 4.0, so the About page credits it: keep that line if you keep this.
+[[openlist]]
+name = "Coawp U.S. internship list"
+page = "https://github.com/coawp-com/US-Internships-2027"
+url = "https://raw.githubusercontent.com/coawp-com/US-Internships-2027/main/listings.json"
+
+# Boards the scan found on its own are sometimes labelled with a subsidiary's name.
+# Left: the label. Right: the name visitors should see.
+[employer_names]
+"Rolls-Royce Motorcars" = "BMW Group"
+"Instana" = "IBM"
+"Swiftkey" = "Microsoft"
+"Nimble Storage" = "Hewlett Packard Enterprise"
+"Hpe Simplivity" = "Hewlett Packard Enterprise"
+"HPE" = "Hewlett Packard Enterprise"
+"Hewlett Packard" = "HP"
+"Enterprise Mobility Canada" = "Enterprise Mobility"
+"Nestlé Canada" = "Nestlé"
+"CN" = "Canadian National Railway"
+"Plex Systems, Inc." = "Rockwell Automation"
+"Pivotal Software" = "Pivotal"
+"Formlabsinternships" = "Formlabs"
+"Flextronics International" = "Flex"
+"OATEY" = "Oatey"
+"REGENT" = "Regent"
+"Beta Technologies" = "BETA Technologies"
+"Global Infrastructure" = "TYLin"
+"Celestial AI" = "Marvell"

@@ -232,7 +232,7 @@ def prune(log: dict, today: str) -> None:
 # daily digest: its own state file, data/alerted.json, and it only needs NTFY_TOPIC.
 
 ALERT_KEEP_DAYS = 60
-SITE = "https://jonasagront.github.io/aero-job-finder/"
+SITE = "https://jonasagront.github.io/aero-job-finder/classic/"
 
 
 def alert_matches(jobs: list[dict], min_score: int = 70) -> list[dict]:
@@ -347,7 +347,7 @@ def main() -> int:
     except (FileNotFoundError, ValueError):
         status = []
     d = build(jobs, status, [], load_log(root / "data" / "notify_log.json"), dt.datetime.now(dt.timezone.utc),
-              "https://jonasagront.github.io/aero-job-finder/", {})
+              "https://jonasagront.github.io/aero-job-finder/classic/", {})
     sys.stdout.reconfigure(encoding="utf-8")
     print(d["text"])
     print(f"\n[preview only: channels configured here: {', '.join(channels()) or 'none'}]")

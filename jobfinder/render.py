@@ -28,6 +28,7 @@ TEMPLATE = r"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aero Job Finder</title>
 <meta name="description" content="Engineering internships scored against a resume, refreshed every few hours.">
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%236945F5'/%3E%3Cpath d='M8 24 16 7l8 17-8-4z' fill='%23FFFFFF'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#6945F5">
 <script>try{var t=localStorage.getItem('ajf-theme');document.documentElement.setAttribute('data-theme',t==='dark'||t==='auto'?t:'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
@@ -4108,7 +4109,7 @@ if __name__ == "__main__":
     # last scan's data; --recheck also applies the current eligibility, term and duplicate rules to it
     root = Path(__file__).resolve().parent.parent
     args = [a for a in sys.argv[1:] if a != "--recheck"]
-    src = Path(args[0]) if args else root / "docs" / "index.html"
+    src = Path(args[0]) if args else root / "docs" / "classic" / "index.html"
     dst = Path(args[1]) if len(args) > 1 else root / "preview" / "index.html"
     prof, mt = None, None
     try:

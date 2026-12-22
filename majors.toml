@@ -1,0 +1,336 @@
+# =====================================================================
+#  The majors on the public job site
+#
+#  title  = words in a job title that mean the job is for this major
+#  degree = names employers use for the degree in a description
+#           ("pursuing a degree in Mechanical, Aerospace or ..."). Only
+#           counted near words like degree, major, pursuing or enrolled.
+#  not = phrases to ignore in a title ("systems architecture" isn't a building)
+#  fallback = title words that count only when no other engineering or
+#           computing major matched
+#  A trailing * means "starts with". A job can match several majors.
+#  To add a major, copy a block. The site picks it up on the next scan.
+# =====================================================================
+
+# ---------------------------------------------------------- Engineering
+[[major]]
+id = "aerospace-engineering"
+name = "Aerospace Engineering"
+group = "Engineering"
+title = ["aerospace", "aeronautic*", "astronautic*", "propulsion", "aerodynamic*", "aerostructure*", "aero", "flight", "rocket*", "spacecraft", "airframe", "gnc", "guidance", "satellite*", "aircraft", "rotorcraft", "uas", "missile*", "hypersonic*", "avionics", "launch vehicle*", "launch operations", "space systems", "space vehicle*", "cfd"]
+degree = ["aerospace", "aeronautical", "astronautical", "aeronautics"]
+
+[[major]]
+id = "mechanical-engineering"
+name = "Mechanical Engineering"
+group = "Engineering"
+title = ["mechanical", "mechatronic*", "thermal", "fluids", "fluid systems", "hvac", "structures", "stress", "design engineer*", "engineering design", "product development engineer*", "tooling", "composite*", "additive manufacturing", "powertrain", "robotic*", "turbine*", "packaging engineer*", "cfd", "combustion", "chassis", "suspension", "propulsion", "vehicle engineer*", "vehicle dynamics", "test engineer*", "hardware engineer*", "cad", "automotive engineer*", "marine engineer*", "naval architect*"]
+degree = ["mechanical", "mechatronics", "engineering mechanics"]
+
+[[major]]
+id = "electrical-engineering"
+name = "Electrical Engineering"
+group = "Engineering"
+title = ["electrical", "electronics", "electronic", "power systems", "power electronics", "controls", "control systems", "embedded", "firmware", "rf", "circuit*", "pcb", "asic", "fpga", "semiconductor*", "photonics", "optical", "instrumentation", "analog", "mixed signal", "signal processing", "antenna*", "substation*", "vlsi", "silicon", "hardware engineer*", "avionics", "wireless", "protection and control*", "transmission engineer*"]
+degree = ["electrical", "electronics", "ece", "eecs"]
+
+[[major]]
+id = "computer-engineering"
+name = "Computer Engineering"
+group = "Engineering"
+title = ["computer engineer*", "embedded", "firmware", "fpga", "asic", "hardware engineer*", "design verification", "rtl", "vlsi", "silicon", "soc", "processor*", "computer architecture", "gpu", "robotics software"]
+degree = ["computer engineering", "ece", "eecs", "electrical and computer", "electrical & computer"]
+
+[[major]]
+id = "civil-engineering"
+name = "Civil & Structural Engineering"
+group = "Engineering"
+title = ["civil", "structural", "geotechnical", "transportation engineer*", "transportation planning", "roadway", "bridge*", "highway", "traffic", "water resources", "wastewater", "water/wastewater", "stormwater", "land development", "surveying", "survey", "hydraulic*", "site design", "rail", "infrastructure engineer*"]
+degree = ["civil", "structural", "geotechnical"]
+
+[[major]]
+id = "construction-management"
+name = "Construction Management"
+group = "Engineering"
+title = ["construction", "estimating", "estimator", "preconstruction", "facilities", "field engineer*", "project engineer*", "superintendent", "bim", "vdc"]
+degree = ["construction management", "construction science", "construction engineering", "building construction", "building science"]
+
+[[major]]
+id = "chemical-engineering"
+name = "Chemical Engineering"
+group = "Engineering"
+title = ["chemical engineer*", "process engineer*", "process engineering", "process development", "bioprocess*", "refinery", "chemical process*", "formulation*", "battery cell", "electrochem*", "process safety"]
+degree = ["chemical", "chemical engineering"]
+
+[[major]]
+id = "biomedical-engineering"
+name = "Biomedical Engineering"
+group = "Engineering"
+title = ["biomedical", "medical device*", "bioengineer*", "biomechanic*", "clinical engineer*", "prosthetic*", "biomaterial*"]
+degree = ["biomedical", "bioengineering"]
+
+[[major]]
+id = "industrial-engineering"
+name = "Industrial & Manufacturing Engineering"
+group = "Engineering"
+title = ["industrial engineer*", "industrial engineering", "manufacturing", "production engineer*", "production intern", "quality intern", "quality engineer*", "quality assurance engineer*", "quality control", "supplier quality", "reliability engineer*", "operations engineer*", "continuous improvement", "lean", "automation engineer*", "plant engineer*", "maintenance engineer*", "process improvement", "operational excellence", "ergonomics", "assembly"]
+degree = ["industrial", "manufacturing", "industrial and systems", "operations research"]
+
+[[major]]
+id = "materials-engineering"
+name = "Materials Science & Engineering"
+group = "Engineering"
+title = ["materials engineer*", "materials science", "materials scientist", "materials and process*", "materials & process*", "materials research", "metallurg*", "polymer*", "ceramic*", "welding", "corrosion", "composite*", "coatings"]
+degree = ["materials", "materials science", "metallurgical", "metallurgy", "polymer"]
+
+[[major]]
+id = "energy-nuclear-engineering"
+name = "Energy, Nuclear & Petroleum Engineering"
+group = "Engineering"
+title = ["nuclear", "fusion", "reactor*", "battery", "batteries", "solar", "wind energy", "renewable*", "grid", "energy engineer*", "energy storage", "petroleum", "reservoir", "drilling", "oil and gas", "utility engineer*", "mining engineer*"]
+degree = ["nuclear", "petroleum", "energy engineering", "mining"]
+
+[[major]]
+id = "systems-engineering"
+name = "Systems & General Engineering"
+group = "Engineering"
+title = ["systems engineer*", "systems engineering", "system engineer*", "integration engineer*", "systems integration", "verification and validation", "model based systems", "mbse", "mission systems", "sales engineer*", "applications engineer*", "field service engineer*"]
+# Counted only when the title names no other engineering or computing field
+fallback = ["engineering", "engineer", "engineers"]
+degree = ["systems engineering", "engineering field", "engineering discipline", "engineering or related", "engineering or a related", "any engineering"]
+
+# ---------------------------------------------------- Computing & data
+[[major]]
+id = "computer-science"
+name = "Computer Science & Software"
+group = "Computing & Data"
+title = ["software", "swe", "sde", "developer", "full stack", "full-stack", "fullstack", "frontend", "front end", "front-end", "backend", "back end", "back-end", "web development", "mobile engineer*", "ios", "android", "devops", "site reliability", "sre", "platform engineer*", "cloud engineer*", "cloud", "game engineer*", "gameplay", "programmer", "programming", "computer science", "computer vision", "machine learning", "ai engineer*", "ml", "infrastructure engineer*", "forward deployed", "qa engineer*", "test automation", "compiler*", "robotics software", "applied scientist"]
+degree = ["computer science", "software engineering", "computing", "informatics", "eecs"]
+
+[[major]]
+id = "data-science"
+name = "Data Science & AI"
+group = "Computing & Data"
+title = ["data scien*", "data analy*", "data engineer*", "machine learning", "ml", "ai", "a.i.", "artificial intelligence", "analytics", "business intelligence", "deep learning", "nlp", "llm*", "computer vision", "applied scientist", "data", "data visualization", "decision science", "bi"]
+degree = ["data science", "data analytics", "analytics", "machine learning", "artificial intelligence"]
+
+[[major]]
+id = "cybersecurity"
+name = "Cybersecurity"
+group = "Computing & Data"
+title = ["cyber*", "information security", "infosec", "security engineer*", "security analyst", "security operations", "penetration test*", "threat", "soc analyst", "application security", "product security", "network security", "cryptograph*", "vulnerability", "identity and access", "grc"]
+degree = ["cybersecurity", "cyber security", "information security", "information assurance", "computer security"]
+
+[[major]]
+id = "information-technology"
+name = "Information Technology & Systems"
+group = "Computing & Data"
+title = ["information technology", "it intern", "it internship", "it co-op", "it support", "help desk", "service desk", "network engineer*", "network admin*", "network operations", "systems administrat*", "system administrat*", "information systems", "it analyst", "business systems", "erp", "sap", "salesforce", "servicenow", "it project", "technology intern", "technology analyst", "technology internship", "desktop support", "it audit", "database", "technology consult*", "systems analyst", "it"]
+degree = ["information technology", "information systems", "management information systems", "mis"]
+
+# ----------------------------------------------------- Math & science
+[[major]]
+id = "mathematics-statistics"
+name = "Mathematics & Statistics"
+group = "Math & Science"
+title = ["mathematic*", "statistic*", "biostatistic*", "actuar*", "quant", "quantitative", "operations research", "algorithm*", "econometric*", "trading"]
+degree = ["mathematics", "math", "statistics", "applied math", "applied mathematics", "biostatistics", "actuarial science", "operations research", "quantitative"]
+
+[[major]]
+id = "physics"
+name = "Physics & Astronomy"
+group = "Math & Science"
+title = ["physics", "physicist", "optics", "optical", "quantum", "laser*", "photonics", "plasma", "accelerator", "astronom*", "astrophysic*", "radiation", "space science", "health physics"]
+degree = ["physics", "applied physics", "astronomy", "astrophysics", "optics"]
+
+[[major]]
+id = "chemistry"
+name = "Chemistry"
+group = "Math & Science"
+title = ["chemist", "chemists", "chemistry", "analytical development", "synthesis", "formulation*", "organic chem*", "analytical lab*", "chemical lab*", "electrochem*", "coatings"]
+degree = ["chemistry", "biochemistry"]
+
+[[major]]
+id = "biology"
+name = "Biology & Biotechnology"
+group = "Math & Science"
+title = ["biolog*", "biotech*", "genom*", "genetic*", "molecular", "cell culture", "cell therapy", "gene therapy", "immunolog*", "microbiolog*", "neuroscience", "bioinformatic*", "computational biology", "life science*", "laboratory", "lab assistant", "lab technician", "research and development associate", "in vivo", "in vitro", "protein", "oncology", "translational", "toxicolog*", "discovery research", "zoo", "wildlife", "veterinary", "marine biolog*", "biochem*", "scientific", "drug discovery"]
+degree = ["biology", "biological sciences", "biological science", "life sciences", "life science", "biotechnology", "molecular biology", "microbiology", "genetics", "neuroscience", "biochemistry", "bioinformatics"]
+
+[[major]]
+id = "environmental-science"
+name = "Environmental & Earth Science"
+group = "Math & Science"
+title = ["environmental", "sustainability", "climate", "geolog*", "geoscien*", "geophysic*", "hydrolog*", "gis", "geospatial", "ecolog*", "conservation", "forestry", "ehs", "eh&s", "environment, health*", "health and safety", "health & safety", "safety intern", "safety", "air quality", "remediation", "meteorolog*", "atmospheric", "ocean*", "natural resource*", "park", "esg"]
+degree = ["environmental science", "environmental engineering", "environmental studies", "environmental", "geology", "earth science", "geoscience", "geography", "gis", "sustainability", "ecology", "occupational safety", "safety management", "meteorology", "atmospheric science", "forestry"]
+
+[[major]]
+id = "agriculture-food"
+name = "Agriculture & Food Science"
+group = "Math & Science"
+title = ["agricultur*", "agronom*", "crop*", "food science", "food safety", "food technolog*", "culinary", "animal science", "livestock", "plant science", "seed*", "horticultur*", "farm*", "ag", "grain", "nutrition*", "dairy", "swine", "poultry", "feed", "golf course", "turf*"]
+degree = ["agriculture", "agricultural", "agronomy", "food science", "animal science", "plant science", "horticulture", "agribusiness", "nutrition"]
+
+# --------------------------------------------------- Business
+[[major]]
+id = "finance"
+name = "Finance & Banking"
+group = "Business"
+title = ["finance", "financial", "investment*", "investing", "banking", "bank", "summer analyst", "private equity", "wealth", "asset management", "equity research", "capital markets", "credit", "treasury", "fp&a", "portfolio", "venture capital", "underwriting", "underwriter", "risk", "corporate development", "m&a", "fund", "trading", "insurance", "sales & trading", "markets", "lending", "loan*", "mortgage*", "claims", "valuation"]
+degree = ["finance", "risk management", "insurance"]
+
+[[major]]
+id = "accounting"
+name = "Accounting"
+group = "Business"
+title = ["accounting", "accountant", "audit", "auditor", "auditing", "tax", "assurance", "accounts payable", "accounts receivable", "payroll", "controller*", "bookkeep*", "cost analyst", "billing", "purchase to pay", "procure to pay"]
+degree = ["accounting", "accountancy", "taxation"]
+
+[[major]]
+id = "economics"
+name = "Economics"
+group = "Business"
+title = ["economic*", "economist", "econometric*", "pricing", "market research", "transfer pricing", "economic consulting", "research analyst", "policy research"]
+degree = ["economics"]
+
+[[major]]
+id = "business-management"
+name = "Business & Management"
+group = "Business"
+title = ["business", "management trainee", "management intern", "management internship", "consulting", "consultant", "strategy", "strategic", "operations intern", "operations internship", "operations analyst", "operations management", "operations", "project management", "project manager", "project coordinator", "program management", "program manager", "program coordinator", "product manag*", "product management", "product owner", "product analyst", "product intern", "customer success", "customer experience", "customer service", "account management", "account manager", "account executive", "sales", "administrative", "entrepreneur*", "chief of staff", "commercial", "store management", "real estate", "property management", "leasing", "franchise", "partnerships", "corporate intern", "corporate internship", "office", "transformation", "innovation", "executive intern", "store executive", "leadership", "revenue"]
+degree = ["business", "business administration", "management", "business management", "mba", "entrepreneurship", "real estate"]
+
+[[major]]
+id = "marketing"
+name = "Marketing & Advertising"
+group = "Business"
+title = ["marketing", "marketeer*", "brand", "advertising", "seo", "growth", "social media", "digital media", "campaign*", "ecommerce", "e-commerce", "merchandis*", "media planning", "media buying", "go-to-market", "consumer insight*", "market research", "content", "influencer", "crm", "demand generation", "sponsorship*"]
+degree = ["marketing", "advertising"]
+
+[[major]]
+id = "supply-chain"
+name = "Supply Chain & Logistics"
+group = "Business"
+title = ["supply chain", "logistics", "procurement", "purchasing", "buyer", "sourcing", "warehouse", "distribution", "inventory", "materials management", "material control", "materials planning", "transportation", "fulfillment", "demand planning", "planner", "planning intern", "production planning", "category management", "subcontract*", "import*", "shipping"]
+degree = ["supply chain", "logistics", "supply chain management", "operations management"]
+
+[[major]]
+id = "human-resources"
+name = "Human Resources"
+group = "Business"
+title = ["human resource*", "hr", "recruit*", "talent", "people operations", "people team", "people intern", "people & culture", "people and culture", "people", "compensation", "benefits", "learning and development", "learning & development", "organizational development", "training", "dei", "employee experience", "total rewards", "workforce"]
+degree = ["human resources", "human resource management", "organizational development", "industrial-organizational", "organizational psychology"]
+
+[[major]]
+id = "hospitality-sports"
+name = "Hospitality, Tourism & Sports"
+group = "Business"
+not = ["networking event", "hiring event", "recruiting event", "electromagnetic", "event driven", "event-driven", "events platform"]
+title = ["hospitality", "hotel", "tourism", "event", "events", "event planning", "guest", "restaurant", "resort", "food & beverage", "food and beverage", "culinary", "sport", "sports", "athletic*", "recreation", "game day", "ticket*", "stadium", "arena", "camp", "club", "front office", "motorsport*", "nascar", "ballpark", "baseball", "basketball", "football", "hockey", "soccer", "golf", "fitness", "travel"]
+degree = ["hospitality", "tourism", "hotel management", "sport management", "sports management", "recreation", "event management", "culinary arts"]
+
+# --------------------------------------------------- Health
+[[major]]
+id = "nursing-clinical"
+name = "Nursing & Clinical Care"
+group = "Health"
+title = ["nurse", "nursing", "clinical", "patient", "medical assistant", "physician", "surgical", "therapy", "therapist", "physical therap*", "occupational therap*", "speech language", "radiolog*", "respiratory", "emergency", "sonograph*", "dental", "athletic train*", "dietetic*", "medical laboratory", "phlebotom*", "caregiver", "cna", "hospital"]
+degree = ["nursing", "bsn", "kinesiology", "exercise science", "physical therapy", "occupational therapy", "pre-med", "health sciences"]
+
+[[major]]
+id = "public-health"
+name = "Public Health & Health Administration"
+group = "Health"
+title = ["public health", "health*", "epidemiolog*", "population health", "medical affairs", "health policy", "global health", "community health", "wellness", "medicaid", "medicare", "heor", "health economics"]
+degree = ["public health", "healthcare administration", "health administration", "healthcare management", "health policy", "epidemiology", "health informatics", "health services"]
+
+[[major]]
+id = "pharmacy-pharma"
+name = "Pharmacy & Pharmaceutical"
+group = "Health"
+title = ["pharmac*", "pharma", "drug*", "clinical trial*", "clinical research", "clinical operations", "clinical development", "clinical data", "regulatory affairs", "pharmacovigilance", "gmp", "biopharma*", "vaccine*", "medical writing", "cmc", "drug safety", "medical affairs"]
+degree = ["pharmacy", "pharmaceutical sciences", "pharmacology", "pharmd", "regulatory affairs"]
+
+# --------------------------------------- Arts, media & design
+[[major]]
+id = "communications-pr"
+name = "Communications & Public Relations"
+group = "Arts, Media & Design"
+title = ["communication", "communications", "public relations", "pr intern", "pr internship", "pr", "social media", "media relations", "content", "copywrit*", "public affairs", "external affairs", "corporate affairs", "speechwrit*", "community engagement", "community manager", "community intern", "community management", "outreach", "digital communications"]
+degree = ["communications", "communication", "public relations", "media studies"]
+
+[[major]]
+id = "journalism-media"
+name = "Journalism, Film & Media"
+group = "Arts, Media & Design"
+title = ["journalis*", "newsroom", "news", "reporter", "reporting intern", "editorial", "editor", "editing", "broadcast*", "video", "film", "photo*", "podcast*", "audio", "studio", "television", "tv", "production assistant", "entertainment", "streaming", "post production", "post-production", "publishing", "writer", "animation", "animator", "documentary", "music", "radio", "media"]
+degree = ["journalism", "film", "broadcasting", "broadcast journalism", "media production", "film studies", "english", "music"]
+
+[[major]]
+id = "design-ux"
+name = "Graphic, Product & UX Design"
+group = "Arts, Media & Design"
+title = ["ux", "ui", "ui/ux", "user experience", "user research*", "product design*", "graphic", "graphics design*", "visual design*", "interaction design*", "industrial design*", "designer", "creative", "motion design*", "art", "artist", "illustrat*", "web design*", "design intern", "design internship", "brand design*", "game design*", "design researcher", "exhibit*", "3d artist"]
+degree = ["graphic design", "industrial design", "interaction design", "visual communication", "hci", "human-computer interaction", "product design", "fine arts", "design", "illustration", "studio art"]
+
+[[major]]
+id = "architecture"
+name = "Architecture & Interior Design"
+group = "Arts, Media & Design"
+not = ["software architecture", "computer architecture", "systems architecture", "system architecture", "data architecture", "datapath architecture", "switch architecture", "mission architecture", "solution architecture", "solutions architecture", "cloud architecture", "enterprise architecture", "it architecture", "security architecture", "gpu architecture", "cpu architecture", "soc architecture", "hardware architecture", "network architecture", "vehicle architecture", "memory architecture", "ai architecture", "chip architecture", "technical architecture", "performance architecture", "asic architecture", "architecture lab", "automotive interior design", "architecture & sales", "electrical architecture", "platform architecture", "product architecture"]
+title = ["architectural", "architecture", "interior design*", "interiors", "landscape architect*", "landscape", "urban design", "urban planning", "urban planner", "planner intern", "historic preservation", "space planning"]
+degree = ["architecture", "interior design", "landscape architecture", "urban planning", "urban design", "architectural engineering", "city planning"]
+
+[[major]]
+id = "fashion-retail"
+name = "Fashion & Retail"
+group = "Arts, Media & Design"
+title = ["fashion", "apparel", "textile*", "footwear", "merchandis*", "retail", "buying", "allocation*", "store", "jewelry", "beauty", "cosmetic*", "fragrance", "showroom", "garment", "assistant buyer", "stylist", "styling"]
+degree = ["fashion", "fashion design", "fashion merchandising", "apparel", "textiles", "merchandising", "retail management"]
+
+# ------------------------------- Social science, law & education
+[[major]]
+id = "psychology-social-work"
+name = "Psychology & Social Work"
+group = "Social Science, Law & Education"
+not = ["youth apprentice*", "behavioral analytics", "crisis management"]
+title = ["psycholog*", "social work*", "counseling", "counselor", "behavioral", "mental health", "psychotherap*", "case management", "case manager", "human services", "youth", "family services", "child life", "crisis", "residential", "social services", "human factors", "autism", "user research*", "msw"]
+degree = ["psychology", "social work", "sociology", "human services", "counseling", "human development", "cognitive science", "behavioral science", "anthropology", "social science", "social sciences"]
+
+[[major]]
+id = "political-science-policy"
+name = "Political Science & Public Policy"
+group = "Social Science, Law & Education"
+title = ["policy", "government", "legislative", "political", "public administration", "advocacy", "international affairs", "international relations", "foreign policy", "foreign service", "diplomacy", "intelligence analyst", "national security", "nonprofit", "congressional", "city manager", "fundraising", "history", "historian", "historical", "grants", "philanthropy", "humanitarian", "geopolitical", "civic", "public service", "public sector", "government affairs", "government relations"]
+degree = ["political science", "public policy", "public administration", "international relations", "international affairs", "international studies", "government", "global studies", "homeland security", "history"]
+
+[[major]]
+id = "law-criminal-justice"
+name = "Law & Criminal Justice"
+group = "Social Science, Law & Education"
+title = ["legal", "law", "law clerk", "paralegal", "counsel", "compliance", "attorney", "litigation", "contracts", "contract administrat*", "intellectual property", "patent*", "criminal", "criminal justice", "police", "forensic*", "investigation*", "investigator", "judicial", "ethics", "corrections", "loss prevention", "asset protection", "trust & safety", "trust and safety", "fraud", "aml"]
+degree = ["law", "legal studies", "criminal justice", "criminology", "pre-law", "juris doctor", "jd", "paralegal", "forensic science"]
+
+[[major]]
+id = "education"
+name = "Education"
+group = "Social Science, Law & Education"
+title = ["teacher", "teaching", "education*", "instructor", "tutor*", "curriculum", "early childhood", "classroom", "academic", "instructional", "museum", "library", "librarian", "camp counselor", "school", "paraprofessional", "student affairs", "after school", "literacy", "stem educator"]
+degree = ["education", "early childhood education", "elementary education", "secondary education", "instructional design", "library science", "museum studies"]
+
+# ------------------------------------------- Aviation & technical
+[[major]]
+id = "aviation"
+name = "Aviation & Flight"
+group = "Aviation & Technical"
+not = ["pilot program*", "pilot plant", "pilot project*", "autonomous pilot", "pilot support", "pilot line", "pilot production"]
+title = ["pilot", "aviation", "airport", "airline", "flight operations", "airfield", "flight dispatch*", "aircraft maintenance", "air traffic", "airside", "first officer", "flight test", "a&p", "drone*", "uas", "airspace", "aircraft mechanic"]
+degree = ["aviation", "aviation management", "professional flight", "aeronautical science", "airport management", "air traffic management"]
+
+[[major]]
+id = "technician-trades"
+name = "Engineering Technology & Trades"
+group = "Aviation & Technical"
+title = ["technician*", "machine shop", "machinist", "electrician", "welder", "mechanic", "maintenance", "apprentice*", "cnc", "drafter", "drafting", "cad technician", "technologist", "trades", "fabricat*", "machining", "installer", "tradesperson", "toolmaker"]
+degree = ["engineering technology", "industrial technology", "electrical technology", "mechanical technology", "automotive technology", "welding technology", "drafting"]
+
