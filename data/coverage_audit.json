@@ -8,7 +8,7 @@
   "Niantic Spatial": "2026-11-20",
   "10x Genomics": "2026-12-21",
   "ALSO": "2026-11-20",
-  "Atomic Semi": "2026-12-18",
+  "Atomic Semi": "2026-12-22",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
   "Archer": "2026-12-20",
@@ -144,50 +144,11 @@
   "Cisco": "2026-12-21",
   "Clean Harbors": "2026-12-21",
   "Cobot": "2026-12-21",
-  "Coherent": "2026-12-21"
+  "Coherent": "2026-12-21",
+  "Collier Aerospace": "2026-12-22",
+  "Collins Aerospace": "2026-12-22"
  },
  "runs": [
-  {
-   "date": "2026-11-27",
-   "boards": [
-    {
-     "source": "Applied Materials",
-     "kind": "workday",
-     "in_scope": 1,
-     "found": 0,
-     "misses": [
-      {
-       "category": "collection",
-       "why": "the board's searches didn't return it to the scan (a copy from another source was dropped: lead (no company link) at a company outside aerospace and motorsport)",
-       "title": "2027 Spring Process Engineer Co-op - Doctorate (Gloucester, MA)",
-       "url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Process-Engineer-Co-op---Doctorate--Gloucester--MA-_R2633258",
-       "key": "wd:amat:r2633258",
-       "posted": "2026-11-14",
-       "location": "Gloucester,MA"
-      }
-     ],
-     "read": "full list of every opening",
-     "openings": 2000
-    },
-    {
-     "source": "Applied Research Associates",
-     "kind": "ukg",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 3
-    },
-    {
-     "source": "10x Genomics",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-11-28",
    "boards": [
@@ -1583,6 +1544,37 @@
     {
      "source": "AnySignal",
      "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "boards": [
+    {
+     "source": "Collier Aerospace",
+     "kind": "rippling",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "Collins Aerospace",
+     "kind": "workable",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "Atomic Semi",
+     "kind": "ashby",
      "in_scope": 0,
      "found": 0,
      "misses": [],
