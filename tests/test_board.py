@@ -127,6 +127,24 @@ class Site(unittest.TestCase):
         doc, _ = self.build(two[:1], later, Acme="failed")
         self.assertEqual(len(doc["jobs"]), 2)
 
+    def test_only_the_past_week_and_only_with_a_date(self):
+        raw = [post(), post(url="https://example.com/8", title="Sales Intern", posted="2026-12-14"),
+               post(url="https://example.com/7", title="Audit Intern", posted="2026-12-15"),
+               post(url="https://example.com/0", title="Legal Intern", posted="")]
+        self.assertEqual({j["t"] for j in self.build(raw)[0]["jobs"]}, {"Marketing Intern", "Audit Intern"})
+
+    def test_the_older_of_two_dates_counts(self):
+        raw = [post(), post(source_id="List", posted="2026-12-01")]
+        self.assertEqual(self.build(raw)[0]["jobs"], [])
+
+    def test_links_that_do_not_open_are_left_out(self):
+        self.assertEqual(self.build([post(url="https://recruitingbypaycor.com/career/JobIntroduction.action?id=1")])[0]["jobs"], [])
+
+    def test_closed_list_jobs_are_found(self):
+        jobs = [{"k": "a", "s": "List", "u": "https://x.test/a"}, {"k": "b", "s": "List", "u": "https://x.test/b"},
+                {"k": "c", "s": "Acme", "u": "https://x.test/a"}]
+        self.assertEqual(board.closed_keys(jobs, {"List"}, lambda u: u.endswith("a")), ({"a"}, 2))
+
     def test_details_are_where_the_page_looks(self):
         text = "About the role\nAs an intern you will plan campaigns with the marketing team and report on how each one performed over the summer.\n" \
                "Requirements\n- Pursuing a degree in Marketing\n- Strong writing skills"

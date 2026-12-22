@@ -14,7 +14,7 @@ loadJobs().then(d => {
   $('majorSel').innerHTML = majorOptions(d, chosen);
   $('places').innerHTML = placeOptions(d);
   const employers = new Set(d.jobs.map(j => j.c.toLowerCase())).size;
-  $('tally').textContent = `${plural(d.jobs.length, 'open job')} from ${plural(employers, 'employer')}. ${updatedText(d.updated)}.`;
+  $('tally').textContent = `${plural(d.jobs.length, 'job')} posted in the past week by ${plural(employers, 'employer')}. ${updatedText(d.updated)}.`;
 
   const n = d.majors.map(() => 0), states = new Map();
   for(const j of d.jobs){

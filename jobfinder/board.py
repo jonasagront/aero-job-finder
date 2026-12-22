@@ -7,8 +7,8 @@ build() takes the scan's raw postings and writes, under docs/:
                         when a visitor opens a job
   feeds/<major>.xml     an RSS feed of the newest jobs for each major (and all.xml)
 
-A job leaves the site when a complete scan of its source no longer lists it, or when it passes
-the age limit. Jobs whose source failed this time stay, exactly as they were.
+A job leaves the site when a complete scan of its source no longer lists it, or MAX_AGE days after
+it was posted. Jobs with no posting date are left out: there is no telling how old they are. Jobs whose source failed this time stay, exactly as they were.
 """
 from __future__ import annotations
 
@@ -19,6 +19,7 @@ import re
 import tomllib
 import zlib
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as PoolTimeout, as_completed
 from pathlib import Path
 
 from .geo import CITIES, PLACES, STATES
@@ -29,8 +30,11 @@ from .quals import extract
 from .util import job_key
 
 DETAIL_FILES = 32
-MAX_AGE_LIST = 60    # days a job from a list or job board stays
-MAX_AGE_BOARD = 120  # days for one still open on the employer's own career site
+MAX_AGE = 7          # days after its posting date that a job leaves the site
+CHECK_SECONDS = 120  # time a scan may spend opening links from lists to see whether the job is closed
+# Hiring systems whose direct links don't open: Paycor shows "The page you are looking for no longer
+# exists" for open jobs unless the page sits inside the employer's own site
+DEAD_LINK_HOSTS = ("recruitingbypaycor.com",)
 OVERVIEW_CHARS = 700
 FEED_ITEMS = 40
 
@@ -511,10 +515,12 @@ def collect(raw: list[dict], states: dict[str, str], majors: list[dict], old: di
     why = Counter()
     jobs: dict[str, dict] = {}
     details: dict[str, dict] = {}
-    blocked_rx = re.compile(r"(?i)^https?://(?:[^/]+\.)?(?:" + "|".join(map(re.escape, blocked)) + r")(?:[/:?]|$)") if blocked else None
+    dates: dict[str, str] = {}
+    blocked = (*blocked, *DEAD_LINK_HOSTS)
+    blocked_rx = re.compile(r"(?i)^https?://(?:[^/]+\.)?(?:" + "|".join(map(re.escape, blocked)) + r")(?:[/:?]|$)")
     for j in raw:
-        if blocked_rx and blocked_rx.search(j.get("url") or ""):
-            why["links to an aggregator"] += 1
+        if blocked_rx.search(j.get("url") or ""):
+            why["links to an aggregator or a page that will not open"] += 1
             continue
         src = j.get("source_id") or j.get("source") or ""
         rec, det, no = to_record(j, majors, today, src in entry_sources, is_aero, names)
@@ -523,14 +529,14 @@ def collect(raw: list[dict], states: dict[str, str], majors: list[dict], old: di
             continue
         rec["s"] = src
         rec["f"] = min(filter(None, [old.get(rec["k"], {}).get("f"), today.isoformat()]))
-        limit = MAX_AGE_LIST if src in lists else MAX_AGE_BOARD
-        if _days(today, rec["p"] or rec["f"]) > limit:
-            why["posted too long ago"] += 1
+        if not rec["p"]:
+            why["no posting date"] += 1
             continue
+        dates[rec["k"]] = min(rec["p"], dates.get(rec["k"], rec["p"]))  # two sources, two dates: the older one
         prev = jobs.get(rec["k"])
         if prev:  # the employer's own copy (it has the text) wins; either one's date and term fill gaps
             keep, other = (rec, prev) if det and not details.get(rec["k"]) else (prev, rec)
-            for f in ("p", "tm", "l", "pay", "ns", "sp", "cz"):
+            for f in ("tm", "l", "pay", "ns", "sp", "cz"):
                 if other.get(f) and not keep.get(f):
                     keep[f] = other[f]
             keep["a"] = list(dict.fromkeys([*keep.get("a", []), *(i for i in other["m"] + other.get("a", []) if i not in keep["m"])]))
@@ -542,6 +548,11 @@ def collect(raw: list[dict], states: dict[str, str], majors: list[dict], old: di
             continue
         jobs[rec["k"]] = rec
         details[rec["k"]] = det
+    for k in list(jobs):
+        jobs[k]["p"] = dates[k]
+        if _days(today, dates[k]) > MAX_AGE:
+            del jobs[k]
+            why["posted too long ago"] += 1
     # Lists give no text; keep what an earlier scan knew about the same job
     for k, rec in jobs.items():
         if not details[k] and old_det.get(k):
@@ -552,8 +563,7 @@ def collect(raw: list[dict], states: dict[str, str], majors: list[dict], old: di
     # Jobs whose source couldn't be read (fully) this time stay until they age out
     for k, rec in old.items():
         if k not in jobs and states.get(rec.get("s"), "gone") in ("failed", "partial", "skipped"):
-            limit = MAX_AGE_LIST if rec.get("s") in lists else MAX_AGE_BOARD
-            if _days(today, rec.get("p") or rec.get("f") or "") <= limit:
+            if rec.get("p") and _days(today, rec["p"]) <= MAX_AGE and not blocked_rx.search(rec["u"]):
                 jobs[k], details[k] = rec, old_det.get(k, {})
                 why["kept from an earlier scan"] += 1
     # One opening under two links: keep the copy with text, then the one posted first
@@ -564,9 +574,31 @@ def collect(raw: list[dict], states: dict[str, str], majors: list[dict], old: di
         rank = lambda r: (not details[r["k"]], r["s"] in lists, r["p"] or "9", r["k"])  # noqa: E731
         if cur is None or rank(rec) < rank(cur):
             best[ident] = rec
+    for rec in jobs.values():
+        kept = best[_loose(rec)]
+        kept["p"] = min(kept["p"], rec["p"])
     why["duplicate listing"] = len(jobs) - len(best)
     out = sorted(best.values(), key=lambda r: (r["p"] or r["f"], r["f"], r["k"]), reverse=True)
     return out, {r["k"]: details[r["k"]] for r in out}, why
+
+
+def closed_keys(jobs: list[dict], lists: set[str], is_closed, seconds: float = CHECK_SECONDS) -> tuple[set[str], int]:
+    """(keys of jobs whose own page says they're gone, how many were checked). Only jobs from lists and
+    job boards: an employer's own career site was just read, so its jobs are open. Workday goes last,
+    since it rate-limits. Whatever isn't reached in time stays."""
+    todo = sorted((r for r in jobs if r["s"] in lists), key=lambda r: "myworkday" in r["u"])
+    gone, n = set(), 0
+    pool = ThreadPoolExecutor(max_workers=16)
+    futs = {pool.submit(is_closed, r["u"]): r["k"] for r in todo}
+    try:
+        for f in as_completed(futs, timeout=seconds):
+            n += 1
+            if not f.exception() and f.result():
+                gone.add(futs[f])
+    except PoolTimeout:
+        pass
+    pool.shutdown(wait=False, cancel_futures=True)
+    return gone, n
 
 
 def write(jobs: list[dict], details: dict[str, dict], majors: list[dict], now: dt.datetime, docs: Path,
@@ -581,7 +613,7 @@ def write(jobs: list[dict], details: dict[str, dict], majors: list[dict], now: d
             r["a"] = [pos[i] for i in r["a"] if i in pos]
         rows.append({k: v for k, v in r.items() if v not in ("", [], None) or k == "m"})
     used = {p for r in jobs for p in r["l"]}
-    doc = {"updated": now.isoformat(timespec="seconds"), "sources": sources_read, "files": DETAIL_FILES,
+    doc = {"updated": now.isoformat(timespec="seconds"), "sources": sources_read, "days": MAX_AGE, "files": DETAIL_FILES,
            "majors": [{"id": m["id"], "name": m["name"], "group": m["group"]} for m in majors],
            "places": {p: COORDS[p] for p in sorted(used) if p in COORDS}, "jobs": rows}
     # One job per line keeps each scan's commit small
@@ -625,7 +657,8 @@ def write_feeds(jobs: list[dict], majors: list[dict], now: dt.datetime, folder: 
 
 
 def build(raw: list[dict], status: list[dict], root: Path, now: dt.datetime, lists: set[str], entry_sources: set[str],
-          blocked: tuple[str, ...], site_url: str, site_name: str, is_aero=None, names: dict[str, str] | None = None) -> str:
+          blocked: tuple[str, ...], site_url: str, site_name: str, is_aero=None, names: dict[str, str] | None = None,
+          is_closed=None) -> str:
     """Everything above, in order. Returns a line for the scan's log."""
     majors = load_majors(root / "majors.toml")
     docs = root / "docs"
@@ -634,9 +667,15 @@ def build(raw: list[dict], status: list[dict], root: Path, now: dt.datetime, lis
                           else "partial" if not s.get("complete", True) else "ok") for s in status}
     jobs, details, why = collect(raw, states, majors, old, old_det, now.date(), lists, entry_sources, blocked, is_aero,
                                  {k.lower(): v for k, v in (names or {}).items()})
-    if old and len(jobs) < len(old) * 0.4:
+    if is_closed:
+        gone, n = closed_keys(jobs, lists, is_closed)
+        jobs = [r for r in jobs if r["k"] not in gone]
+        details = {r["k"]: details[r["k"]] for r in jobs}
+        why[f"closed on the employer's site ({n} links checked)"] = len(gone)
+    still = sum(1 for r in old.values() if r.get("p") and _days(now.date(), r["p"]) <= MAX_AGE)
+    if len(jobs) < still * 0.4:
         # Never replace a full site with a nearly empty one after a bad run
-        return f"NOT updated: only {len(jobs)} jobs found, {len(old)} are published"
+        return f"NOT updated: only {len(jobs)} jobs found, {still} recent ones are published"
     write(jobs, details, majors, now, docs, site_url, site_name, sum(1 for s in status if s["ok"]))
     kinds = Counter(r["y"] for r in jobs)
     return (f"{len(jobs)} jobs ({kinds['intern']} internships, {kinds['coop']} co-ops, {kinds['entry']} entry level); left out: "

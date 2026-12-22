@@ -5,6 +5,7 @@ A free search for internships, co-ops and entry-level jobs in the U.S., for ever
 **Open the site: https://jonasagront.github.io/aero-job-finder/**
 
 - Search by title, company, major, city and distance, term, pay, date posted and work setting
+- Only jobs posted in the past 7 days, so listings stay fresh (`MAX_AGE` in `jobfinder/board.py`)
 - Every Apply button goes to the employer or its hiring system
 - Save jobs and track applications in your own browser, with no account
 - An RSS feed for each major, for job alerts

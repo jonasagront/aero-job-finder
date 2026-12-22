@@ -215,7 +215,7 @@ def main(workday_only: bool = False, only: list[str] | None = None) -> int:
             raw, status, ROOT, now, lists={s["name"] for k in intern_list_kinds for s in scan_cfg.get(k, [])},
             entry_sources={s["name"] for s in scan_cfg.get("list", []) if s.get("entry_level")},
             blocked=tuple(sources_cfg.get("blocked_link_domains", [])), site_url=SITE_URL, site_name=SITE_NAME,
-            is_aero=matcher.is_aero_company, names=employer_names))
+            is_aero=matcher.is_aero_company, names=employer_names, is_closed=posting_closed))
     except Exception:  # noqa: BLE001 - keep the rest of the scan going, and show why
         import traceback
         traceback.print_exc()

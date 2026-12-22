@@ -18,6 +18,8 @@ export function loadJobs(){
     if(!r.ok) throw new Error(`The job list answered ${r.status}`);
     return r.json();
   }).then(d => {
+    // The scan already does this; repeated here so a late scan never leaves old jobs up
+    d.jobs = d.jobs.filter(j => j.p && daysAgo(j.p) <= d.days);
     d.byId = new Map(d.majors.map((m, i) => [m.id, i]));
     d.byKey = new Map(d.jobs.map(j => [j.k, j]));
     return d;

@@ -16,7 +16,7 @@ function readState(){
   for(const k of LISTS) s[k] = (p.get(k) || '').split(',').filter(Boolean);
   for(const k of ['q', 'where', 'co', 'sort', 'job']) s[k] = (p.get(k) || '').trim();
   s.mi = p.has('mi') ? +p.get('mi') || 0 : 25;
-  s.days = +p.get('days') || 0;
+  s.days = [1, 3].includes(+p.get('days')) ? +p.get('days') : 0;
   s.page = Math.max(1, +p.get('page') || 1);
   for(const k of ['pay', 'nocit', 'spon']) s[k] = p.get(k) === '1';
   return s;
@@ -148,7 +148,7 @@ const MENUS = {
     const n = tally('term', j => j.tm || ['none']), rank = t => +t.slice(-4) * 10 + ['Spring', 'Summer', 'Fall', 'Winter'].indexOf(t.split(' ')[0]);
     return [...n.keys()].filter(t => t !== 'none').sort((a, b) => rank(a) - rank(b)).map(t => box('term', t.replace(' ', '-').toLowerCase(), t, n.get(t))).join('') + box('term', 'none', 'Term not stated', n.get('none'));
   },
-  days: () => [[0, 'Any time'], [1, 'Today'], [3, 'Past 3 days'], [7, 'Past week'], [30, 'Past month']].map(([v, t]) => pick('days', v, t)).join(''),
+  days: () => [[0, 'Past week (all jobs)'], [1, 'Today'], [3, 'Past 3 days']].map(([v, t]) => pick('days', v, t)).join(''),
   mi(){
     const t = placeTest(state.where, state.mi);
     if(t?.kind !== 'city') return '<p>Enter a city in “Where” to search by distance.</p>';
@@ -167,7 +167,7 @@ function drawFilters(){
   const t = placeTest(state.where, state.mi);
   const more = state.level.length + state.pay + state.nocit + state.spon;
   const F = [['major', state.major.length ? 'Add a major' : 'Majors', state.major.length > 1 && label('major', state), 1], ['type', 'Job type', state.type.length && label('type', state)],
-    ['term', 'Term', state.term.length && label('term', state)], ['days', 'Date posted', state.days && {1: 'Today', 3: 'Past 3 days', 7: 'Past week', 30: 'Past month'}[state.days]],
+    ['term', 'Term', state.term.length && label('term', state)], ['days', 'Date posted', state.days && {1: 'Today', 3: 'Past 3 days'}[state.days]],
     ['mi', 'Distance', t?.kind === 'city' && (state.mi ? `Within ${state.mi} miles` : 'This city only')], ['work', 'Work setting', state.work.length && label('work', state)],
     ['more', 'More filters', more && `More filters (${more})`, 1]];
   const open = document.querySelector('.drop[open]')?.dataset.k, top = document.querySelector('.drop[open] .menu')?.scrollTop;
@@ -224,7 +224,7 @@ function render(){
   $('sort').value = state.sort || (state.q || state.major.length ? 'relevance' : 'new');
   $('list').innerHTML = page.length ? page.map(row).join('') : `<li class="empty"><b>No jobs match this search.</b><ul>
     <li>Remove a filter or widen the distance.</li><li>Try a shorter search, like “design” instead of “mechanical design engineer”.</li>
-    <li>Many summer jobs are posted from August to February, and fall co-ops from January to April.</li></ul></li>`;
+    <li>Only jobs posted in the past week are listed, so check back in a few days.</li></ul></li>`;
   $('list').hidden = false;
   $('pages').innerHTML = pager(shown.length);
   document.body.classList.toggle('open', !!state.job && !wide.matches);
