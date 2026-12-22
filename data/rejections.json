@@ -1,19 +1,19 @@
 {
  "date": "2026-12-22",
  "read": 54316,
- "kept": 1343,
+ "kept": 1341,
  "counts": {
   "title and link checks": {
-   "not an internship": 16801,
-   "not an engineering role": 12010,
-   "not engineering (title or majors listed)": 2505,
+   "not an internship": 16800,
+   "not an engineering role": 12012,
+   "not engineering (title or majors listed)": 2506,
    "not engineering (title)": 1713,
    "graduate-student role": 879,
-   "full-time, new-grad or trade role (not a student program)": 104,
+   "full-time, new-grad or trade role (not a student program)": 105,
    "full-time role (student-sounding title)": 2
   },
   "basic checks": {
-   "posting too old": 4537,
+   "posting too old": 4533,
    "outside the U.S.": 265,
    "not engineering": 159,
    "not for students (skillbridge)": 95,
@@ -23,11 +23,23 @@
    "not for students (post grad student)": 1
   },
   "other": {
-   "lead (no company link) at a company outside aerospace and motorsport": 10155
+   "lead (no company link) at a company outside aerospace and motorsport": 10159
   }
  },
  "examples": {
   "not an engineering role": [
+   {
+    "company": "Draper",
+    "title": "Software Engineering Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
+    "source": "Draper"
+   },
+   {
+    "company": "Draper",
+    "title": "Cyber Effects Engineering Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+    "source": "Draper"
+   },
    {
     "company": "Lockheed Martin",
     "title": "Software Engineer (Cyber/Information Systems) - Intern",
@@ -104,18 +116,6 @@
     "company": "Lockheed Martin",
     "title": "Software Engineer Intern - Summer 2027",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996477783255",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Software Engineer Intern - Summer 2027",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477783263",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Subcontract Administrator - Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477700774",
     "source": "Lockheed Martin"
    }
   ],
@@ -285,21 +285,21 @@
     "source": "WSP"
    },
    {
+    "company": "MITRE",
+    "title": "Associate FPGA / ASIC Design Engineer - Summer 2027",
+    "url": "https://careers.mitre.org/us/en/job/R117605",
+    "source": "MITRE"
+   },
+   {
+    "company": "Trane Technologies",
+    "title": "Maintenance Apprentice",
+    "url": "https://careers.tranetechnologies.com/global/en/job/JR-21372",
+    "source": "Trane Technologies"
+   },
+   {
     "company": "Trane Technologies",
     "title": "HVAC Technician Apprentice",
-    "url": "https://careers.tranetechnologies.com/global/en/job/JR-21414",
-    "source": "Trane Technologies"
-   },
-   {
-    "company": "Trane Technologies",
-    "title": "HVAC Field Service Technician Apprentice",
-    "url": "https://careers.tranetechnologies.com/global/en/job/JR-20557",
-    "source": "Trane Technologies"
-   },
-   {
-    "company": "Trane Technologies",
-    "title": "Apprentice-Technician",
-    "url": "https://careers.tranetechnologies.com/global/en/job/JR-21642",
+    "url": "https://careers.tranetechnologies.com/global/en/job/JR-18511",
     "source": "Trane Technologies"
    }
   ],
@@ -699,6 +699,18 @@
     "source": "Airbus"
    },
    {
+    "company": "Draper",
+    "title": "Contracts Closeout Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contracts-Closeout-Intern--Summer-2027-_JR003269",
+    "source": "Draper"
+   },
+   {
+    "company": "Draper",
+    "title": "Contracts Intern (Summer 2027)",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contracts-Intern--Summer-2027-_JR003270",
+    "source": "Draper"
+   },
+   {
     "company": "Lockheed Martin",
     "title": "Aviation Management Intern",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
@@ -762,18 +774,6 @@
     "company": "Lockheed Martin",
     "title": "College Student - Non-Technical - N3",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478167598",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477724899",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478409473",
     "source": "Lockheed Martin"
    }
   ],
@@ -908,12 +908,6 @@
    },
    {
     "company": "Eaton",
-    "title": "Continuous Improvement - Intern / Co-op",
-    "url": "https://eaton.eightfold.ai/careers/job/687238593289",
-    "source": "Eaton"
-   },
-   {
-    "company": "Eaton",
     "title": "Intern, Field Service Representative (4 to 12-month) - Dartmouth, NS",
     "url": "https://eaton.eightfold.ai/careers/job/687239381346",
     "source": "Eaton"
@@ -938,6 +932,12 @@
    },
    {
     "company": "Eaton",
+    "title": "Continuous Improvement - Intern / Co-op",
+    "url": "https://eaton.eightfold.ai/careers/job/687238593289",
+    "source": "Eaton"
+   },
+   {
+    "company": "Eaton",
     "title": "Internship Program: Field Service Engineer",
     "url": "https://eaton.eightfold.ai/careers/job/687238083412",
     "source": "Eaton"
@@ -950,14 +950,14 @@
    },
    {
     "company": "Eaton",
-    "title": "Internship Program: Applications Engineering",
-    "url": "https://eaton.eightfold.ai/careers/job/687238079282",
+    "title": "Mechanical Engineer Internship / Co-op",
+    "url": "https://eaton.eightfold.ai/careers/job/687238597768",
     "source": "Eaton"
    },
    {
     "company": "Eaton",
-    "title": "Mechanical Engineer Internship / Co-op",
-    "url": "https://eaton.eightfold.ai/careers/job/687238597768",
+    "title": "Internship Program: Applications Engineering",
+    "url": "https://eaton.eightfold.ai/careers/job/687238079282",
     "source": "Eaton"
    }
   ],

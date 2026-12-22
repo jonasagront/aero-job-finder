@@ -1,4 +1,4 @@
-# 68 new internships, 2 deadlines soon, 107 sources failing (Dec 22)
+# 68 new internships, 2 deadlines soon, 108 sources failing (Dec 22)
 
 ## New since the last digest (best fits first)
 
@@ -48,7 +48,6 @@ All 85 newly found (17 only in All opportunities): https://jonasagront.github.io
 - Microchip Technology: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-21) — check by hand: https://wd5.myworkdaysite.com/recruiting/microchiphr/External
 - Micron Technology: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-21) — check by hand: https://micron.wd1.myworkdayjobs.com/External
 - Mii: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://mii.wd5.myworkdayjobs.com/universityrecruiting
-- Jacobs: dropped from about 42 postings to 0
 - 59 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/
