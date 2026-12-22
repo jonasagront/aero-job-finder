@@ -153,6 +153,11 @@ class Site(unittest.TestCase):
                 {"k": "c", "s": "Acme", "u": "https://x.test/a"}]
         self.assertEqual(board.check_links(jobs, {"List"}, lambda u: u.endswith("a"), lambda u: "", {}), ({"a"}, 2))
 
+    def test_a_job_with_no_location_survives_a_failed_source(self):
+        self.build([post(location="")])
+        doc, _ = self.build([], Acme="failed")
+        self.assertEqual(len(doc["jobs"]), 1)
+
     def test_details_are_where_the_page_looks(self):
         text = "About the role\nAs an intern you will plan campaigns with the marketing team and report on how each one performed over the summer.\n" \
                "Requirements\n- Pursuing a degree in Marketing\n- Strong writing skills"

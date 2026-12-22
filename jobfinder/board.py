@@ -495,6 +495,8 @@ def read_previous(data_dir: Path) -> tuple[dict[str, dict], dict[str, dict]]:
     ids = [m["id"] for m in doc.get("majors", [])]
     jobs = {}
     for r in doc.get("jobs", []):
+        r.setdefault("l", [])  # empty fields are left out of the published file
+        r.setdefault("p", "")
         r["m"] = [ids[i] for i in r.get("m", []) if i < len(ids)]
         if "a" in r:
             r["a"] = [ids[i] for i in r["a"] if i < len(ids)]
