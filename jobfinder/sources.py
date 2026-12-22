@@ -2213,6 +2213,10 @@ def fetch_description(url: str) -> str:
     return ""
 
 
+_ORACLE_JOB = re.compile(r"https://([^/]+oraclecloud\.com)/hcmUI/CandidateExperience/[^/]+/sites/([^/]+)/(?:job|requisitions/preview)/(\w+)")
+_WORKABLE_JOB = re.compile(r"apply\.workable\.com/([\w-]+)/j/(\w+)")
+
+
 def fetch_posted_date(url: str) -> str:
     """The posted date from a posting's own page, for postings whose source gave
     none. Hiring systems with an API are asked directly."""
@@ -2228,6 +2232,14 @@ def fetch_posted_date(url: str) -> str:
                      if j.get("id") == info["id"]), "")
     if info and info["ats"] == "workday":
         return _date_from_iso(_workday_detail(info["host"], info["tenant"], info["site"], info["path"]).get("startDate"))
+    m = _ORACLE_JOB.match(url)
+    if m:
+        d = get_json(f'https://{m[1]}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true'
+                     f'&finder=ById;Id=%22{m[3]}%22,siteNumber={m[2]}', timeout=30)
+        return _date_from_iso(((d.get("items") or [{}])[0]).get("ExternalPostedStartDate"))
+    m = _WORKABLE_JOB.search(url)
+    if m:
+        return _date_from_iso(get_json(f"https://apply.workable.com/api/v2/accounts/{m[1]}/jobs/{m[2]}", timeout=30).get("published"))
     if ".icims.com/" in url and "in_iframe=" not in url:
         url += ("&" if "?" in url else "?") + "in_iframe=1"  # the page around the frame has no posting data
     return fetch_page_posting(url)[1]
@@ -2273,7 +2285,8 @@ def _ld_location(posting: dict) -> str:
 
 
 _ITEMPROP_DATE = re.compile(r'itemprop="datePosted"[^>]*?content="([^"]+)"')
-_JSON_DATE = re.compile(r'"datePosted"\s*:\s*"([^"]+)"')
+_JSON_DATE = re.compile(r'"(?:datePosted|postingStartTimestampUTC)"\s*:\s*"([^"]+)"')
+_SHOWN_DATE = re.compile(r"(?i)(?:posting (?:start )?date|date posted|posted on)\s*:?\s*(\d{1,2}/\d{1,2}/\d{2,4}|[A-Z][a-z]{2,8} \d{1,2}, \d{4})")
 
 
 def _page_date(page: str, posting: dict) -> str:
@@ -2283,6 +2296,14 @@ def _page_date(page: str, posting: dict) -> str:
         d = _plausible_date(_date_from_iso(raw))
         if d:
             return d
+    # Dates written on the page: SuccessFactors ("Posting Start Date: 10/12/26"), "Date Posted: September 9, 2026"
+    m = _SHOWN_DATE.search(html_to_text(page))
+    if m:
+        for f in ("%m/%d/%y", "%m/%d/%Y", "%B %d, %Y", "%b %d, %Y"):
+            try:
+                return _plausible_date(dt.datetime.strptime(m.group(1), f).date().isoformat())
+            except ValueError:
+                pass
     return ""
 
 

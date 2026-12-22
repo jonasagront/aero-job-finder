@@ -31,7 +31,7 @@ from .util import job_key
 
 DETAIL_FILES = 32
 MAX_AGE = 7          # days after its posting date that a job leaves the site
-CHECK_SECONDS = 120  # time a scan may spend opening links from lists to see whether the job is closed
+CHECK_SECONDS = 240  # time a scan may spend opening links from lists: is the job closed, and when was it really posted
 # Hiring systems whose direct links don't open: Paycor shows "The page you are looking for no longer
 # exists" for open jobs unless the page sits inside the employer's own site
 DEAD_LINK_HOSTS = ("recruitingbypaycor.com",)
@@ -510,7 +510,8 @@ def read_previous(data_dir: Path) -> tuple[dict[str, dict], dict[str, dict]]:
 
 def collect(raw: list[dict], states: dict[str, str], majors: list[dict], old: dict[str, dict], old_det: dict[str, dict],
             today: dt.date, lists: set[str], entry_sources: set[str], blocked: tuple[str, ...] = (),
-            is_aero=None, names: dict[str, str] | None = None) -> tuple[list[dict], dict[str, dict], Counter]:
+            is_aero=None, names: dict[str, str] | None = None,
+            known: dict[str, str] | None = None) -> tuple[list[dict], dict[str, dict], Counter]:
     """This scan's jobs merged with the ones already published. states: source -> ok | partial | failed | skipped."""
     why = Counter()
     jobs: dict[str, dict] = {}
@@ -549,8 +550,8 @@ def collect(raw: list[dict], states: dict[str, str], majors: list[dict], old: di
         jobs[rec["k"]] = rec
         details[rec["k"]] = det
     for k in list(jobs):
-        jobs[k]["p"] = dates[k]
-        if _days(today, dates[k]) > MAX_AGE:
+        jobs[k]["p"] = min(dates[k], (known or {}).get(k, dates[k]))
+        if _days(today, jobs[k]["p"]) > MAX_AGE:
             del jobs[k]
             why["posted too long ago"] += 1
     # Lists give no text; keep what an earlier scan knew about the same job
@@ -582,14 +583,29 @@ def collect(raw: list[dict], states: dict[str, str], majors: list[dict], old: di
     return out, {r["k"]: details[r["k"]] for r in out}, why
 
 
-def closed_keys(jobs: list[dict], lists: set[str], is_closed, seconds: float = CHECK_SECONDS) -> tuple[set[str], int]:
+def check_links(jobs: list[dict], lists: set[str], is_closed, date_of, known: dict[str, str],
+                seconds: float = CHECK_SECONDS) -> tuple[set[str], int]:
     """(keys of jobs whose own page says they're gone, how many were checked). Only jobs from lists and
-    job boards: an employer's own career site was just read, so its jobs are open. Workday goes last,
-    since it rate-limits. Whatever isn't reached in time stays."""
-    todo = sorted((r for r in jobs if r["s"] in lists), key=lambda r: "myworkday" in r["u"])
+    job boards: an employer's own career site was just read, so its jobs are open. A list's date can be
+    the day the list noticed the job, so the employer's own date is looked up once and kept in known.
+    Workday goes last, since it rate-limits. Whatever isn't reached in time stays."""
+    todo = sorted((r for r in jobs if r["s"] in lists), key=lambda r: ("myworkday" in r["u"], r["k"] in known))
     gone, n = set(), 0
-    pool = ThreadPoolExecutor(max_workers=16)
-    futs = {pool.submit(is_closed, r["u"]): r["k"] for r in todo}
+
+    def check(r: dict) -> bool:
+        if is_closed(r["u"]):
+            return True
+        if r["k"] not in known:
+            try:
+                d = date_of(r["u"])
+            except Exception:  # noqa: BLE001 - a page that can't be read keeps the list's date
+                return False
+            if d:
+                known[r["k"]] = min(d, r["p"])
+        return False
+
+    pool = ThreadPoolExecutor(max_workers=24)
+    futs = {pool.submit(check, r): r["k"] for r in todo}
     try:
         for f in as_completed(futs, timeout=seconds):
             n += 1
@@ -658,18 +674,29 @@ def write_feeds(jobs: list[dict], majors: list[dict], now: dt.datetime, folder: 
 
 def build(raw: list[dict], status: list[dict], root: Path, now: dt.datetime, lists: set[str], entry_sources: set[str],
           blocked: tuple[str, ...], site_url: str, site_name: str, is_aero=None, names: dict[str, str] | None = None,
-          is_closed=None) -> str:
+          is_closed=None, date_of=None) -> str:
     """Everything above, in order. Returns a line for the scan's log."""
     majors = load_majors(root / "majors.toml")
     docs = root / "docs"
     old, old_det = read_previous(docs / "data")
     states = {s["name"]: ("skipped" if s.get("waiting") else "failed" if not s["ok"]
                           else "partial" if not s.get("complete", True) else "ok") for s in status}
+    known_file = root / "data" / "board_dates.json"  # key -> the employer's own posting date
+    try:
+        known = json.loads(known_file.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        known = {}
     jobs, details, why = collect(raw, states, majors, old, old_det, now.date(), lists, entry_sources, blocked, is_aero,
-                                 {k.lower(): v for k, v in (names or {}).items()})
+                                 {k.lower(): v for k, v in (names or {}).items()}, known)
     if is_closed:
-        gone, n = closed_keys(jobs, lists, is_closed)
-        jobs = [r for r in jobs if r["k"] not in gone]
+        gone, n = check_links(jobs, lists, is_closed, date_of or (lambda u: ""), known)
+        known_file.parent.mkdir(parents=True, exist_ok=True)
+        known_file.write_text(json.dumps({k: d for k, d in sorted(known.items()) if _days(now.date(), d) <= 400}, indent=0), encoding="utf-8")
+        for r in jobs:
+            r["p"] = min(r["p"], known.get(r["k"], r["p"]))
+        old_ones = {r["k"] for r in jobs if _days(now.date(), r["p"]) > MAX_AGE}
+        why["really posted earlier, per the employer"] = len(old_ones)
+        jobs = sorted((r for r in jobs if r["k"] not in gone | old_ones), key=lambda r: (r["p"], r["f"], r["k"]), reverse=True)
         details = {r["k"]: details[r["k"]] for r in jobs}
         why[f"closed on the employer's site ({n} links checked)"] = len(gone)
     still = sum(1 for r in old.values() if r.get("p") and _days(now.date(), r["p"]) <= MAX_AGE)

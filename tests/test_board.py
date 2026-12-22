@@ -140,10 +140,18 @@ class Site(unittest.TestCase):
     def test_links_that_do_not_open_are_left_out(self):
         self.assertEqual(self.build([post(url="https://recruitingbypaycor.com/career/JobIntroduction.action?id=1")])[0]["jobs"], [])
 
+    def test_the_employers_date_wins_and_is_remembered(self):
+        raw = [post(source_id="List")]
+        args = ([{"name": "List", "ok": True}], self.root, NOW, {"List"}, set(), (), "https://x.test/", "Jobs")
+        board.build(raw, *args, is_closed=lambda u: False, date_of=lambda u: "2026-10-12")
+        self.assertEqual(json.loads((self.root / "docs/data/jobs.json").read_text(encoding="utf-8"))["jobs"], [])
+        board.build(raw, *args)  # next scan, employer's page not opened again
+        self.assertEqual(json.loads((self.root / "docs/data/jobs.json").read_text(encoding="utf-8"))["jobs"], [])
+
     def test_closed_list_jobs_are_found(self):
         jobs = [{"k": "a", "s": "List", "u": "https://x.test/a"}, {"k": "b", "s": "List", "u": "https://x.test/b"},
                 {"k": "c", "s": "Acme", "u": "https://x.test/a"}]
-        self.assertEqual(board.closed_keys(jobs, {"List"}, lambda u: u.endswith("a")), ({"a"}, 2))
+        self.assertEqual(board.check_links(jobs, {"List"}, lambda u: u.endswith("a"), lambda u: "", {}), ({"a"}, 2))
 
     def test_details_are_where_the_page_looks(self):
         text = "About the role\nAs an intern you will plan campaigns with the marketing team and report on how each one performed over the summer.\n" \
