@@ -158,37 +158,6 @@
  },
  "runs": [
   {
-   "date": "2026-12-01",
-   "boards": [
-    {
-     "source": "Astroscale",
-     "kind": "bamboohr",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 1
-    },
-    {
-     "source": "AtkinsRéalis",
-     "kind": "workday",
-     "in_scope": 2,
-     "found": 2,
-     "misses": [],
-     "read": "full list of every opening",
-     "openings": 2000
-    },
-    {
-     "source": "10x Genomics",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
-  {
    "date": "2026-12-02",
    "boards": [
     {
@@ -1508,6 +1477,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "boards": []
   }
  ]
 }
