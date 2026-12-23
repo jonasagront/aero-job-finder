@@ -159,38 +159,6 @@
    "date": "2026-11-30",
    "boards": [
     {
-     "source": "Astranis",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 163
-    },
-    {
-     "source": "Astroforge",
-     "kind": "gem",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 17
-    },
-    {
-     "source": "Archer",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 79
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "boards": [
-    {
      "source": "Astrolab",
      "kind": "pinpoint",
      "in_scope": 1,
@@ -1530,6 +1498,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "boards": []
   },
   {
    "date": "2026-12-23",
