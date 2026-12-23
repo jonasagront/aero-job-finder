@@ -1,25 +1,25 @@
-# 56 new internships, 2 deadlines soon, 178 sources failing (Dec 23)
+# 62 new internships, 2 deadlines soon, 178 sources failing (Dec 23)
 
 ## New since the last digest (best fits first)
 
 - **90** AeroVironment: [Summer 2027 Autonomy & Robotics Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551) · Moorpark, CA · posted 2026-12-22 · All engineering
 - **88** AeroVironment: [Mechanical Engineering Intern - Space Technologies](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Mechanical-Engineering-Intern---Space-Technologies_9247) · Albuquerque, NM · posted 2026-12-22 · All engineering
 - **88** AeroVironment: [Mechanical Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Petaluma-CA/Mechanical-Engineering-Intern_9038) · Petaluma, CA · posted 2026-12-22 · All engineering
+- **82** Overview Energy: [Mechanical Engineering Intern](https://jobs.ashbyhq.com/overviewenergy/15c4733e-c3ac-43c1-8cf6-d2442b67b0aa) · Ashburn HQ · posted 2026-12-23 · All engineering
 - **80** Crane: [Operations Analyst Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) · Lynnwood, Washington · posted 2026-12-22 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **79** AeroVironment: [Manufacturing Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Petaluma-CA/Manufacturing-Engineering-Intern_8792) · Petaluma, CA · posted 2026-12-22 · All engineering
 - **79** AeroVironment: [Manufacturing Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Manufacturing-Engineering-Intern_8795) · Simi Valley, CA · posted 2026-12-22 · All engineering
 - **78** AeroVironment: [GNC / Autonomy Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/GNC---Autonomy-Engineering-Intern_9222) · Simi Valley, CA · posted 2026-12-22 · Summer 2027
+- **76** REGENT (regent): [Hydrodynamics Engineering Intern](https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130) · North Kingstown, Rhode Island, USA · posted 2026-12-23 · All engineering
 - **75** Radiance Technologies: [Mechanical Engineer Intern](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631) · Huntsville, AL · posted 2026-12-22 · All engineering
-- **72** Parsons: [Co-op Trainee (Mechanical Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh/Co-op-Trainee--Mechanical-Engineering---Saudi-National-_R189694) · SA - Riyadh · posted 2026-12-22 · All engineering
+- **71** Sandia National Laboratories: [Intern, Technical Undergraduate Year Round - HED Experiments, Onsite](https://sandia.jobs/ADB42BB89B064526A9E6400EA4D32F1425) · Albuquerque, NM, USA · posted 2026-12-23 · All engineering _(uncertain: Field taken from the majors the description lists)_
+- **69** Overview Energy: [Embedded Systems Intern](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849) · Ashburn HQ · posted 2026-12-23 · All engineering
 - **68** AeroVironment: [Electrical Engineering Intern - Space Technologies](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Electrical-Engineering-Intern---Space-Technologies_9256) · Albuquerque, NM · posted 2026-12-22 · All engineering
 - **68** Cobot: [Robotics Integration Engineering Intern](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa) · Santa Clara · posted 2026-12-22 · All engineering
-- **67** Oshkosh Corporation: [Motorsports Internship](https://interninsider.me/internships/oshkosh-corporation/motorsports-internship-56cb203a-0a36-4dfd-8879-f586536caf7b) · New Hudson, Michigan, United States · listed 2026-12-19 on RacerJobs (motorsport job board) · Motorsports
-- **66** AeroVironment: [Electrical Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Electrical-Engineering-Intern_8788) · Simi Valley, CA · posted 2026-12-22 · Summer 2027
-- **65** AeroVironment: [Systems Engineering Intern - Space Technologies](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Systems-Engineering-Intern---Space-Technologies_9250) · Albuquerque, NM · posted 2026-12-22 · All engineering
-- **65** AeroVironment: [Test Product Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Test-Product-Engineering-Intern_8537) · Simi Valley, CA · posted 2026-12-22 · Summer 2027
-- ...and 41 more
+- **67** AeroVironment: [Test Product Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Test-Product-Engineering-Intern_8537) · Simi Valley, CA · posted 2026-12-22 · Summer 2027
+- ...and 47 more
 
-All 67 newly found (11 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 77 newly found (15 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -48,8 +48,6 @@ All 67 newly found (11 only in All opportunities): https://jonasagront.github.io
 - Boston Dynamics: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-23) — check by hand: https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics
 - Brookhaven National Laboratory: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-23) — check by hand: https://bnl.wd1.myworkdayjobs.com/Externa
 - Austal USA: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-23) — check by hand: https://austalusa.wd1.myworkdayjobs.com/Austal
-- Airbus: dropped from about 20 postings to 2
-- GE Appliances: dropped from about 6 postings to 0
 - 7 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/
