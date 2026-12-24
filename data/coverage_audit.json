@@ -162,37 +162,6 @@
  },
  "runs": [
   {
-   "date": "2026-12-03",
-   "boards": [
-    {
-     "source": "BAE Systems",
-     "kind": "phenom",
-     "in_scope": 27,
-     "found": 27,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 74
-    },
-    {
-     "source": "BETA Technologies",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 126
-    },
-    {
-     "source": "Mii",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    }
-   ]
-  },
-  {
    "date": "2026-12-04",
    "boards": [
     {
@@ -1458,6 +1427,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "boards": []
   }
  ]
 }
