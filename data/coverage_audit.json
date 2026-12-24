@@ -8,7 +8,7 @@
   "Niantic Spatial": "2026-11-20",
   "10x Genomics": "2026-12-22",
   "ALSO": "2026-11-20",
-  "Atomic Semi": "2026-12-22",
+  "Atomic Semi": "2026-12-24",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
   "Archer": "2026-12-22",
@@ -154,40 +154,11 @@
   "Corbion": "2026-12-22",
   "Cornerstone Research Group": "2026-12-22",
   "Corning": "2026-12-23",
-  "Cowboy Space": "2026-12-23"
+  "Cowboy Space": "2026-12-23",
+  "Craig Technologies": "2026-12-24",
+  "Crane": "2026-12-24"
  },
  "runs": [
-  {
-   "date": "2026-12-03",
-   "boards": [
-    {
-     "source": "Auterion",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 28
-    },
-    {
-     "source": "Avery Dennison",
-     "kind": "smartrecruiters",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 15
-    },
-    {
-     "source": "Caterpillar Inc.",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    }
-   ]
-  },
   {
    "date": "2026-12-03",
    "boards": [
@@ -1455,6 +1426,36 @@
   {
    "date": "2026-12-24",
    "boards": []
+  },
+  {
+   "date": "2026-12-24",
+   "boards": [
+    {
+     "source": "Craig Technologies",
+     "kind": "paycor",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "Crane",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Atomic Semi",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
   }
  ]
 }
