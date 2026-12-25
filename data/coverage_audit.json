@@ -165,38 +165,6 @@
    "date": "2026-12-04",
    "boards": [
     {
-     "source": "BRINC",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 28
-    },
-    {
-     "source": "BWXT",
-     "kind": "successfactors",
-     "in_scope": 10,
-     "found": 10,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 18
-    },
-    {
-     "source": "Archer",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 75
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "boards": [
-    {
      "source": "Badger Meter",
      "kind": "workday",
      "in_scope": 0,
@@ -1430,6 +1398,10 @@
   },
   {
    "date": "2026-12-24",
+   "boards": []
+  },
+  {
+   "date": "2026-12-25",
    "boards": []
   }
  ]
