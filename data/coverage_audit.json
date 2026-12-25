@@ -23,7 +23,7 @@
   "Pivotal Software": "2026-11-22",
   "Advanced Space": "2026-11-22",
   "AeroVironment": "2026-11-22",
-  "AnySignal": "2026-12-23",
+  "AnySignal": "2026-12-25",
   "ADT": "2026-11-23",
   "Aerotech": "2026-11-23",
   "Continental": "2026-11-23",
@@ -162,40 +162,11 @@
   "Cubic (cubic_global_careers)": "2026-12-25",
   "Cyvl": "2026-12-25",
   "Curtiss-Wright": "2026-12-25",
-  "Dawn Aerospace": "2026-12-25"
+  "Dawn Aerospace": "2026-12-25",
+  "Daimler Truck": "2026-12-25",
+  "Dedalus Labs": "2026-12-25"
  },
  "runs": [
-  {
-   "date": "2026-12-05",
-   "boards": [
-    {
-     "source": "Base Power",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 207
-    },
-    {
-     "source": "Bastion Technologies",
-     "kind": "applicantpro",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 0
-    },
-    {
-     "source": "AnySignal",
-     "kind": "lever",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-12-05",
    "boards": [
@@ -1405,6 +1376,36 @@
      "found": 0,
      "misses": [],
      "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "boards": [
+    {
+     "source": "Daimler Truck",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Dedalus Labs",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 4
+    },
+    {
+     "source": "AnySignal",
+     "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
     }
    ]
   }
