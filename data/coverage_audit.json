@@ -171,37 +171,6 @@
    "date": "2026-12-06",
    "boards": [
     {
-     "source": "Bedrock Robotics",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 63
-    },
-    {
-     "source": "Bell",
-     "kind": "taleo",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 3
-    },
-    {
-     "source": "Atomic Semi",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "boards": [
-    {
      "source": "Benchmark Space Systems",
      "kind": "breezy",
      "in_scope": 0,
@@ -1377,6 +1346,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "boards": []
   },
   {
    "date": "2026-12-26",
