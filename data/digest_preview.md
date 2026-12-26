@@ -1,4 +1,4 @@
-# 53 new internships, 2 deadlines soon, 65 sources failing (Dec 26)
+# 51 new internships, 2 deadlines soon, 67 sources failing (Dec 26)
 
 ## New since the last digest (best fits first)
 
@@ -13,13 +13,13 @@
 - **60** MIT Lincoln Laboratory: [Optical Engineer Intern](https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering _(uncertain: The source says Summer 2027; the description says Jan–Dec 2026)_
 - **59** MIT Lincoln Laboratory: [Summer Research Program Intern - Multiple Teams](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **58** MIT Lincoln Laboratory: [Research Program Microelectronics Intern - Advanced Imager Technology Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · Summer 2027 _(uncertain: Field taken from the majors the description lists)_
-- **57** Hubbell: [Test Engineering Intern](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors) · St. Louis, MO · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
+- **57** Hubbell: [2027 Summer Intern: Test Engineering](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/) · St. Louis, MO, US, 63146 · posted 2026-12-14 · All engineering
 - **53** Yazaki: [Electrical Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors) · Canton, MI · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **51** Yazaki: [Electric Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors) · Canton, MI · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **49** MIT Lincoln Laboratory: [Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · Summer 2027
-- ...and 38 more
+- ...and 36 more
 
-All 128 newly found (75 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 122 newly found (71 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -28,6 +28,7 @@ All 128 newly found (75 only in All opportunities): https://jonasagront.github.i
 
 ## Collection problems
 
+- Airbus: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
 - Philips: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://philips.wd3.myworkdayjobs.com/jobs-and-careers
 - ASML: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://asml.wd3.myworkdayjobs.com/asmlext1
 - Carnegie Mellon University: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://cmu.wd5.myworkdayjobs.com/cmu
@@ -35,6 +36,7 @@ All 128 newly found (75 only in All opportunities): https://jonasagront.github.i
 - Fresenius Medical Care: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme
 - Hitachi: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://gtsgbu.wd3.myworkdayjobs.com/Careers
 - Heidelberg Materials: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site
+- Lanteris Space Systems (lanterisspace): failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace
 - KION Group: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://kiongroup.wd3.myworkdayjobs.com/KION_SCS
 - Delta Faucet: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://masco.wd1.myworkdayjobs.com/deltafaucet
 - Michelin: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://michelinhr.wd3.myworkdayjobs.com/Michelin
@@ -46,11 +48,7 @@ All 128 newly found (75 only in All opportunities): https://jonasagront.github.i
 - General Dynamics Mission Systems: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdms.icims.com/jobs/search?ss=1&searchKeyword=intern
 - General Dynamics OTS: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gd-ots.icims.com/jobs/search?ss=1&searchKeyword=intern
 - MAG Aerospace: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-magaero.icims.com/jobs/search?ss=1&searchKeyword=intern
-- Joby Aviation: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern
-- Peraton: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=intern
-- ABB: dropped from about 30 postings to 2
-- Adobe: dropped from about 5 postings to 0
 - Jacobs: dropped from about 50 postings to 0
-- 100 sources read only partly this run (postings they didn't return are kept, not treated as closed)
+- 99 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/

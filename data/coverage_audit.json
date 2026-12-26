@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-12-24",
+  "10x Genomics": "2026-12-26",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2026-12-26",
   "AMCA": "2026-11-21",
@@ -166,39 +166,11 @@
   "Daimler Truck": "2026-12-25",
   "Dedalus Labs": "2026-12-25",
   "Danaher Corporation": "2026-12-26",
-  "Defense Unicorns": "2026-12-26"
+  "Defense Unicorns": "2026-12-26",
+  "Defense Unicorns (defenseunicorns)": "2026-12-26",
+  "Dell Technologies": "2026-12-26"
  },
  "runs": [
-  {
-   "date": "2026-12-06",
-   "boards": [
-    {
-     "source": "Bloom Energy",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Blue Canyon Technologies",
-     "kind": "bamboohr",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 0
-    },
-    {
-     "source": "10x Genomics",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-12-07",
    "boards": [
@@ -1347,6 +1319,37 @@
     {
      "source": "Atomic Semi",
      "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "boards": [
+    {
+     "source": "Defense Unicorns (defenseunicorns)",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 34
+    },
+    {
+     "source": "Dell Technologies",
+     "kind": "oracle",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 10
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
      "in_scope": 0,
      "found": 0,
      "misses": [],
