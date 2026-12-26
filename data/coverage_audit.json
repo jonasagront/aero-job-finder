@@ -168,37 +168,6 @@
  },
  "runs": [
   {
-   "date": "2026-12-05",
-   "boards": [
-    {
-     "source": "Battelle",
-     "kind": "workable",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 0
-    },
-    {
-     "source": "Bechtel",
-     "kind": "phenom",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 2
-    },
-    {
-     "source": "Caterpillar Inc.",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    }
-   ]
-  },
-  {
    "date": "2026-12-06",
    "boards": [
     {
@@ -1408,6 +1377,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "boards": []
   }
  ]
 }
