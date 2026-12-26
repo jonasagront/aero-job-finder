@@ -1,4 +1,4 @@
-# 36 new internships, 2 deadlines soon, 65 sources failing (Dec 26)
+# 53 new internships, 2 deadlines soon, 65 sources failing (Dec 26)
 
 ## New since the last digest (best fits first)
 
@@ -7,19 +7,19 @@
 - **73** MIT Lincoln Laboratory: [Summer Research Program Intern - Transportation Safety and Resilience Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **66** MIT Lincoln Laboratory: [Summer Research Program Intern - Systems & Architectures, Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-(Group-03-31)-MA-02420/1434252800/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **66** MIT Lincoln Laboratory: [Summer Research Program Intern - Air Traffic Control Systems, Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
+- **62** Endeavour: [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) · Remote in USA · listed 2026-12-16 on Simplify Summer 2027 list · All engineering
 - **62** MIT Lincoln Laboratory: [Summer Research Program Intern - Advanced Undersea Systems and Technology Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **62** MIT Lincoln Laboratory: [Rapid Prototyping Electrical Engineer Co-op - Group](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **60** MIT Lincoln Laboratory: [Optical Engineer Intern](https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering _(uncertain: The source says Summer 2027; the description says Jan–Dec 2026)_
 - **59** MIT Lincoln Laboratory: [Summer Research Program Intern - Multiple Teams](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **58** MIT Lincoln Laboratory: [Research Program Microelectronics Intern - Advanced Imager Technology Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · Summer 2027 _(uncertain: Field taken from the majors the description lists)_
+- **57** Hubbell: [Test Engineering Intern](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors) · St. Louis, MO · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **53** Yazaki: [Electrical Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors) · Canton, MI · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **51** Yazaki: [Electric Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors) · Canton, MI · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **49** MIT Lincoln Laboratory: [Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · Summer 2027
-- **48** Jacobs: [Geospatial Surveying Intern - Summer 2027](https://jacobs.jobs/B5745EB2D38B4A2D9CDF79C4CB05710B25) · Fort Worth, TX, USA · posted 2026-12-22 · All engineering
-- **48** MIT Lincoln Laboratory: [Summer Research Program Intern - Embedded and AI Systems Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
-- ...and 21 more
+- ...and 38 more
 
-All 64 newly found (28 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 128 newly found (75 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -48,10 +48,9 @@ All 64 newly found (28 only in All opportunities): https://jonasagront.github.io
 - MAG Aerospace: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-magaero.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Joby Aviation: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Peraton: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=intern
-- Firefly Aerospace: dropped from about 25 postings to 2
 - ABB: dropped from about 30 postings to 2
 - Adobe: dropped from about 5 postings to 0
-- intern-list.com: dropped from about 16178 postings to 33
+- Jacobs: dropped from about 50 postings to 0
 - 100 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/
