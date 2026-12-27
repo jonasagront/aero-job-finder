@@ -1,4 +1,4 @@
-# 51 new internships, 2 deadlines soon, 67 sources failing (Dec 26)
+# 46 new internships, 2 deadlines soon, 66 sources failing (Dec 27)
 
 ## New since the last digest (best fits first)
 
@@ -17,18 +17,17 @@
 - **53** Yazaki: [Electrical Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors) · Canton, MI · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **51** Yazaki: [Electric Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors) · Canton, MI · listed 2026-12-26 on Simplify Summer 2027 list · All engineering
 - **49** MIT Lincoln Laboratory: [Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors) · Lexington, MA · listed 2026-12-26 on Simplify Summer 2027 list · Summer 2027
-- ...and 36 more
+- ...and 31 more
 
-All 122 newly found (71 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 110 newly found (64 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
-- 2027-01-06 (11 days): DOE Science Undergraduate Laboratory Internships (SULI), Summer 2027 — https://wdts.orau.gov/suli/Account/Login
-- 2027-01-11 (16 days): AFRL Scholars, Summer 2027 — https://afrlscholars.usra.edu/students/
+- 2027-01-06 (10 days): DOE Science Undergraduate Laboratory Internships (SULI), Summer 2027 — https://wdts.orau.gov/suli/Account/Login
+- 2027-01-11 (15 days): AFRL Scholars, Summer 2027 — https://afrlscholars.usra.edu/students/
 
 ## Collection problems
 
-- Airbus: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
 - Philips: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://philips.wd3.myworkdayjobs.com/jobs-and-careers
 - ASML: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-26) — check by hand: https://asml.wd3.myworkdayjobs.com/asmlext1
 - Carnegie Mellon University: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://cmu.wd5.myworkdayjobs.com/cmu
@@ -48,6 +47,7 @@ All 122 newly found (71 only in All opportunities): https://jonasagront.github.i
 - General Dynamics Mission Systems: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdms.icims.com/jobs/search?ss=1&searchKeyword=intern
 - General Dynamics OTS: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gd-ots.icims.com/jobs/search?ss=1&searchKeyword=intern
 - MAG Aerospace: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-magaero.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Joby Aviation: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Jacobs: dropped from about 50 postings to 0
 - 99 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
