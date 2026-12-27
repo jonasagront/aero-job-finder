@@ -1,4 +1,4 @@
-# 17 new internships, 2 deadlines soon, 70 sources failing (Dec 27)
+# 10 new internships, 2 deadlines soon, 60 sources failing (Dec 27)
 
 ## New since the last digest (best fits first)
 
@@ -9,17 +9,11 @@
 - **62** GlobalFoundries: [Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604617) · USA - New York - Malta · posted 2026-12-16 · All engineering
 - **55** Lanteris Space Systems (lanterisspace): [Intern, RF Communication Systems Engineering](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--RF-Communication-Systems-Engineering_R24616) · Palo Alto, CA · posted 2026-12-16 · Summer 2027
 - **52** GlobalFoundries: [US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656) · USA - Vermont - Essex Junction · posted 2026-12-17 · All engineering
-- **46** Hubbell: [2027 Summer Intern: Engineering - Product Development](https://careers.hubbell.com/job/Solon-2027-Summer-Intern-Engineering-Product-Development-OH-44139/1421652200/) · Solon, OH, US, 44139 · posted 2026-12-14 · All engineering
-- **46** Hubbell: [2027 Summer Intern: Engineering - Product Development](https://careers.hubbell.com/job/Solon-2027-Summer-Intern-Engineering-Product-Development-OH-44139/1421651400/) · Solon, OH, US, 44139 · posted 2026-12-14 · All engineering
 - **43** ASML: [Internship - Logistics Time Studies](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147) · Wilton, CT, USA · posted 2026-12-25 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **43** Lanteris Space Systems (lanterisspace): [Intern, RF Design Engineering](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--RF-Design-Engineering_R24660) · San Jose, CA · posted 2026-12-18 · All engineering
-- **41** Huntington Ingalls Industries (jobs.hii-tsd.com): [Technology & Intelligence Summer Intern- Hawaii (Technical Intern)- 30763](https://jobs.hii-tsd.com/job/Honolulu%2C-HI-Technology-&-Intelligence-Summer-Intern-Hawaii-%28Technical-Intern%29-30763-Hawa/1452749900/) · Honolulu, HI, Hawaii, United States · posted 2026-12-19 · All engineering
-- **38** Hubbell: [2027 Summer Intern: Engineering - PLM Transformation](https://careers.hubbell.com/job/Shelton-2027-Summer-Intern-Engineering-PLM-Transformation-CT-06484-4300/1421649700/) · Shelton, CT, US, 06484-4300 · posted 2026-12-14 · All engineering
-- **38** Hubbell: [2027 Summer Intern: Engineering - PLM Transformation](https://careers.hubbell.com/job/Manchester-2027-Summer-Intern-Engineering-PLM-Transformation-NH-03109-5311/1421648800/) · Manchester, NH, US, 03109-5311 · posted 2026-12-14 · All engineering
-- **38** Hubbell: [Engineering Co-Op (Summer 2027)](https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Summer-2027%29-AL-35094/1452301500/) · Leeds, AL, US, 35094 · posted 2026-12-18 · All engineering
-- ...and 2 more
+- **36** Testsigma: [Graduate Trainee - Solution Engineering3 days agoBengaluru0 - 1 years Part time](https://testsigma.keka.com/careers/jobdetails/101766) ·  · listed 2026-12-25 on Accel portfolio board · All engineering _(uncertain: Full description not loaded)_
 
-All 33 newly found (16 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 22 newly found (12 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -38,17 +32,18 @@ All 33 newly found (16 only in All opportunities): https://jonasagront.github.io
 - NXP Semiconductors: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://nxp.wd3.myworkdayjobs.com/careers
 - Plexus: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://plexus.wd5.myworkdayjobs.com/Plexus_Careers
 - AtkinsRéalis: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-27) — check by hand: https://slihrms.wd3.myworkdayjobs.com/careers
-- Bombardier: failed — <urlopen error timed out> (last worked 2026-12-27) — check by hand: https://jobs.bombardier.com/search/?q=intern
-- Mitsubishi Power: failed — <urlopen error timed out> (last worked 2026-12-27) — check by hand: https://mhicareers.com/search/?q=intern
-- Paccar: failed — <urlopen error timed out> (last worked 2026-12-27) — check by hand: https://jobs.paccar.com/search/?q=intern
-- Landis+Gyr: failed — <urlopen error timed out> (last worked 2026-12-27) — check by hand: https://careers.landisgyr.com/search/?q=intern
-- QinetiQ: failed — <urlopen error timed out> (last worked 2026-12-27) — check by hand: https://careers.qinetiq.com/search/?q=intern
-- Rolls-Royce Motorcars: failed — <urlopen error timed out> (last worked 2026-12-27) — check by hand: https://jobs.bmwgroup.com/search/?q=intern
-- Corbion: failed — <urlopen error timed out> (last worked 2026-12-27) — check by hand: https://jobs.corbion.com/search/?q=intern
 - General Dynamics Mission Systems: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdms.icims.com/jobs/search?ss=1&searchKeyword=intern
 - General Dynamics OTS: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gd-ots.icims.com/jobs/search?ss=1&searchKeyword=intern
 - MAG Aerospace: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-magaero.icims.com/jobs/search?ss=1&searchKeyword=intern
-- Leidos: dropped from about 10 postings to 0
+- Joby Aviation: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Peraton: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Iridium: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-iridium.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Cirrus Aircraft: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-cirrusaircraft.icims.com/jobs/search?ss=1&searchKeyword=intern
+- General Dynamics Electric Boat: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdeb.icims.com/jobs/search?ss=1&searchKeyword=intern
+- General Dynamics Bath Iron Works: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdbiw.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Sierra Lobo: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://jobs-sierralobo.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Leidos: dropped from about 5 postings to 0
+- intern-list.com: dropped from about 16132 postings to 700
 - 71 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/

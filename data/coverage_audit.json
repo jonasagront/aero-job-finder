@@ -8,7 +8,7 @@
   "Niantic Spatial": "2026-11-20",
   "10x Genomics": "2026-12-26",
   "ALSO": "2026-11-20",
-  "Atomic Semi": "2026-12-26",
+  "Atomic Semi": "2026-12-27",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
   "Archer": "2026-12-27",
@@ -174,40 +174,11 @@
   "Delta Faucet": "2026-12-27",
   "Diligent Robotics": "2026-12-27",
   "Disney": "2026-12-27",
-  "Distributed Spectrum": "2026-12-27"
+  "Distributed Spectrum": "2026-12-27",
+  "Divergent": "2026-12-27",
+  "Diversified Automation": "2026-12-27"
  },
  "runs": [
-  {
-   "date": "2026-12-08",
-   "boards": [
-    {
-     "source": "BorgWarner",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Bosch",
-     "kind": "smartrecruiters",
-     "in_scope": 10,
-     "found": 10,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 231
-    },
-    {
-     "source": "Archer",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 77
-    }
-   ]
-  },
   {
    "date": "2026-12-09",
    "boards": [
@@ -1335,6 +1306,37 @@
      "found": 0,
      "misses": [],
      "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "boards": [
+    {
+     "source": "Divergent",
+     "kind": "greenhouse",
+     "in_scope": 1,
+     "found": 1,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 141
+    },
+    {
+     "source": "Diversified Automation",
+     "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 5
+    },
+    {
+     "source": "Atomic Semi",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
     }
    ]
   }
