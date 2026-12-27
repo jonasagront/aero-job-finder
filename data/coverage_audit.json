@@ -23,7 +23,7 @@
   "Pivotal Software": "2026-11-22",
   "Advanced Space": "2026-11-22",
   "AeroVironment": "2026-11-22",
-  "AnySignal": "2026-12-25",
+  "AnySignal": "2026-12-27",
   "ADT": "2026-11-23",
   "Aerotech": "2026-11-23",
   "Continental": "2026-11-23",
@@ -170,39 +170,11 @@
   "Defense Unicorns (defenseunicorns)": "2026-12-26",
   "Dell Technologies": "2026-12-26",
   "Dell Technologies (External)": "2026-12-27",
-  "Dexterity": "2026-12-27"
+  "Dexterity": "2026-12-27",
+  "Delta Faucet": "2026-12-27",
+  "Diligent Robotics": "2026-12-27"
  },
  "runs": [
-  {
-   "date": "2026-12-07",
-   "boards": [
-    {
-     "source": "Bluestaq",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 14
-    },
-    {
-     "source": "Boeing",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Caterpillar Inc.",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    }
-   ]
-  },
   {
    "date": "2026-12-07",
    "boards": [
@@ -1357,6 +1329,36 @@
      "misses": [],
      "read": "full list, no title filter",
      "openings": 68
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "boards": [
+    {
+     "source": "Delta Faucet",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Diligent Robotics",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 2
+    },
+    {
+     "source": "AnySignal",
+     "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
     }
    ]
   }
