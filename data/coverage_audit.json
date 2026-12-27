@@ -176,36 +176,6 @@
  },
  "runs": [
   {
-   "date": "2026-12-07",
-   "boards": [
-    {
-     "source": "Boeing (intern site)",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Bombardier",
-     "kind": "successfactors",
-     "in_scope": 2,
-     "found": 2,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 84
-    },
-    {
-     "source": "Atomic Semi",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
-  {
    "date": "2026-12-08",
    "boards": [
     {
@@ -1361,6 +1331,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "boards": []
   }
  ]
 }
