@@ -35,7 +35,7 @@
   "Bio-Techne": "2026-11-23",
   "AirCapture": "2026-11-24",
   "Airbus": "2026-11-24",
-  "Caterpillar Inc.": "2026-12-25",
+  "Caterpillar Inc.": "2026-12-27",
   "Albedo": "2026-11-24",
   "Allegion": "2026-11-24",
   "Johnson Controls": "2026-11-24",
@@ -172,39 +172,11 @@
   "Dell Technologies (External)": "2026-12-27",
   "Dexterity": "2026-12-27",
   "Delta Faucet": "2026-12-27",
-  "Diligent Robotics": "2026-12-27"
+  "Diligent Robotics": "2026-12-27",
+  "Disney": "2026-12-27",
+  "Distributed Spectrum": "2026-12-27"
  },
  "runs": [
-  {
-   "date": "2026-12-08",
-   "boards": [
-    {
-     "source": "Boom Supersonic",
-     "kind": "rippling",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 1
-    },
-    {
-     "source": "Booz Allen Hamilton",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "10x Genomics",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-12-08",
    "boards": [
@@ -1335,6 +1307,36 @@
   {
    "date": "2026-12-27",
    "boards": []
+  },
+  {
+   "date": "2026-12-27",
+   "boards": [
+    {
+     "source": "Disney",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Distributed Spectrum",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 15
+    },
+    {
+     "source": "Caterpillar Inc.",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    }
+   ]
   }
  ]
 }
