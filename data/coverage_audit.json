@@ -8,7 +8,7 @@
   "Niantic Spatial": "2026-11-20",
   "10x Genomics": "2026-12-28",
   "ALSO": "2026-11-20",
-  "Atomic Semi": "2026-12-27",
+  "Atomic Semi": "2026-12-28",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
   "Archer": "2026-12-27",
@@ -178,39 +178,11 @@
   "Divergent": "2026-12-27",
   "Diversified Automation": "2026-12-27",
   "DoorDash": "2026-12-28",
-  "Dow": "2026-12-28"
+  "Dow": "2026-12-28",
+  "Draper": "2026-12-28",
+  "DwyerOmega": "2026-12-28"
  },
  "runs": [
-  {
-   "date": "2026-12-10",
-   "boards": [
-    {
-     "source": "Bright Machines",
-     "kind": "lever",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 11
-    },
-    {
-     "source": "Brookhaven National Laboratory",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Caterpillar Inc.",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "boards": [
@@ -1308,6 +1280,36 @@
     {
      "source": "10x Genomics",
      "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "boards": [
+    {
+     "source": "Draper",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "DwyerOmega",
+     "kind": "paylocity",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 39
+    },
+    {
+     "source": "Atomic Semi",
+     "kind": "ashby",
      "in_scope": 0,
      "found": 0,
      "misses": [],

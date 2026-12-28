@@ -1,4 +1,4 @@
-# 27 new internships, 2 deadlines soon, 62 sources failing (Dec 28)
+# 37 new internships, 2 deadlines soon, 59 sources failing (Dec 28)
 
 ## New since the last digest (best fits first)
 
@@ -9,17 +9,17 @@
 - **87** NVIDIA: [Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670) · US, CA, Santa Clara; US, TX, Remote · posted 2026-12-16 · All engineering
 - **83** NVIDIA: [Applied Physics ML Research Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) · US, CA, Santa Clara · posted 2026-12-15 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **78** NVIDIA: [Advanced Cooling Research Intern, Data Center Engineering - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Advanced-Cooling-Research-Intern--Data-Center-Engineering---Summer-2027_JR2031616) · US, CA, Santa Clara; US, TX, Austin; US, OH, Remote · posted 2026-12-16 · All engineering
-- **77** GlobalFoundries: [Site Design / Space Planning Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Site-Design---Space-Planning-Intern--Summer-2027-_JR-2604653) · USA - New York - Malta · posted 2026-12-21 · All engineering
 - **77** Johnson Controls: [Air Cooled Chiller Engineering Intern](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314) · New Freedom-Pennsylvania-United States of America · posted 2026-12-14 · All engineering
-- **62** GlobalFoundries: [Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604613) · USA - New York - Malta · posted 2026-12-16 · All engineering
-- **62** GlobalFoundries: [Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604617) · USA - New York - Malta · posted 2026-12-16 · All engineering
+- **75** Legrand: [Mechanical Engineer Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2382) · Concord, NC, United States · posted 2026-12-28 · All engineering
+- **70** WSP: [Mechanical Engineering Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586) · Boston, MA, United States · posted 2026-12-28 · All engineering
+- **64** Intuitive Surgical: [Reinforcement Learning Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000169163197) · Sunnyvale, CA · listed 2026-12-28 on Simplify Summer 2027 list · All engineering
+- **62** Intuitive Surgical: [Reinforcement Learning Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000169163197-reinforcement-learning-engineer-intern) · Sunnyvale, CA, United States · posted 2026-12-28 · All engineering
 - **62** KLA (UR): [Mechanical Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Mechanical-Engineering-Intern_2643790) · USA-CA-Milpitas-KLA · posted 2026-12-22 · All engineering
-- **54** Motorola: [Upgrade Operations Engineering 2027 Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-2027-Intern_R71544-1) · Greater Chicago Area, More... · posted 2026-12-15 · All engineering
-- **52** GlobalFoundries: [US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656) · USA - Vermont - Essex Junction · posted 2026-12-17 · All engineering
-- **51** KLA (UR): [Field Service Internship](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Field-Service-Internship_2643690) · Austin, TX · posted 2026-12-16 · All engineering
-- ...and 12 more
+- **61** Howmet Aerospace: [Intern & Co-op – Electrical/Controls Engineer - Whitehall, MI (2027)](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121345) · Whitehall, MI, United States · posted 2026-12-28 · Summer 2027
+- **61** WSP: [Mechanical Engineering Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613) · San Diego, CA, United States · posted 2026-12-28 · All engineering
+- ...and 22 more
 
-All 42 newly found (15 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 64 newly found (27 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -40,6 +40,7 @@ All 42 newly found (15 only in All opportunities): https://jonasagront.github.io
 - Plexus: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://plexus.wd5.myworkdayjobs.com/Plexus_Careers
 - Samsung (Samsung_Careers): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-27) — check by hand: https://sec.wd3.myworkdayjobs.com/Samsung_Careers
 - AtkinsRéalis: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-27) — check by hand: https://slihrms.wd3.myworkdayjobs.com/careers
+- Eaton: failed — HTTP 429 (last worked 2026-12-28) — check by hand: https://eaton.eightfold.ai/careers
 - General Dynamics Mission Systems: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdms.icims.com/jobs/search?ss=1&searchKeyword=intern
 - General Dynamics OTS: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gd-ots.icims.com/jobs/search?ss=1&searchKeyword=intern
 - MAG Aerospace: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-magaero.icims.com/jobs/search?ss=1&searchKeyword=intern
@@ -47,7 +48,6 @@ All 42 newly found (15 only in All opportunities): https://jonasagront.github.io
 - Peraton: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Iridium: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-iridium.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Cirrus Aircraft: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-cirrusaircraft.icims.com/jobs/search?ss=1&searchKeyword=intern
-- General Dynamics Electric Boat: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdeb.icims.com/jobs/search?ss=1&searchKeyword=intern
 - 36 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/
