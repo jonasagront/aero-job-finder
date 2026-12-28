@@ -1,4 +1,4 @@
-# 10 new internships, 2 deadlines soon, 60 sources failing (Dec 27)
+# 12 new internships, 2 deadlines soon, 60 sources failing (Dec 28)
 
 ## New since the last digest (best fits first)
 
@@ -11,14 +11,16 @@
 - **52** GlobalFoundries: [US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656) · USA - Vermont - Essex Junction · posted 2026-12-17 · All engineering
 - **43** ASML: [Internship - Logistics Time Studies](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147) · Wilton, CT, USA · posted 2026-12-25 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **43** Lanteris Space Systems (lanterisspace): [Intern, RF Design Engineering](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--RF-Design-Engineering_R24660) · San Jose, CA · posted 2026-12-18 · All engineering
+- **38** OceanFirst Bank: [Department Intern - Data and Engineering](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700) · Red Bank, NJ · listed 2026-12-27 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
+- **38** OceanFirst Bank: [Data and Engineering Intern - Data and Engineering](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) · Red Bank, NJ · listed 2026-12-27 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
 - **36** Testsigma: [Graduate Trainee - Solution Engineering3 days agoBengaluru0 - 1 years Part time](https://testsigma.keka.com/careers/jobdetails/101766) ·  · listed 2026-12-25 on Accel portfolio board · All engineering _(uncertain: Full description not loaded)_
 
-All 22 newly found (12 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 23 newly found (11 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
-- 2027-01-06 (10 days): DOE Science Undergraduate Laboratory Internships (SULI), Summer 2027 — https://wdts.orau.gov/suli/Account/Login
-- 2027-01-11 (15 days): AFRL Scholars, Summer 2027 — https://afrlscholars.usra.edu/students/
+- 2027-01-06 (9 days): DOE Science Undergraduate Laboratory Internships (SULI), Summer 2027 — https://wdts.orau.gov/suli/Account/Login
+- 2027-01-11 (14 days): AFRL Scholars, Summer 2027 — https://afrlscholars.usra.edu/students/
 
 ## Collection problems
 
@@ -42,8 +44,6 @@ All 22 newly found (12 only in All opportunities): https://jonasagront.github.io
 - General Dynamics Electric Boat: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdeb.icims.com/jobs/search?ss=1&searchKeyword=intern
 - General Dynamics Bath Iron Works: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdbiw.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Sierra Lobo: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://jobs-sierralobo.icims.com/jobs/search?ss=1&searchKeyword=intern
-- Leidos: dropped from about 5 postings to 0
-- intern-list.com: dropped from about 16132 postings to 700
 - 71 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/
