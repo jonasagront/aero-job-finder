@@ -11,7 +11,7 @@
   "Atomic Semi": "2026-12-28",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
-  "Archer": "2026-12-27",
+  "Archer": "2026-12-29",
   "ASML": "2026-11-21",
   "AST SpaceMobile": "2026-11-21",
   "Modernizing Medicine": "2026-11-21",
@@ -180,39 +180,11 @@
   "DoorDash": "2026-12-28",
   "Dow": "2026-12-28",
   "Draper": "2026-12-28",
-  "DwyerOmega": "2026-12-28"
+  "DwyerOmega": "2026-12-28",
+  "Duke Energy": "2026-12-29",
+  "Dynetics": "2026-12-29"
  },
  "runs": [
-  {
-   "date": "2026-12-11",
-   "boards": [
-    {
-     "source": "Brunswick",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Built Robotics",
-     "kind": "workable",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 0
-    },
-    {
-     "source": "10x Genomics",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "boards": [
@@ -1314,6 +1286,37 @@
      "found": 0,
      "misses": [],
      "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "boards": [
+    {
+     "source": "Duke Energy",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "Dynetics",
+     "kind": "smartrecruiters",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "Archer",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 67
     }
    ]
   }
