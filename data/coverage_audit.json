@@ -190,10 +190,6 @@
  },
  "runs": [
   {
-   "date": "2026-12-14",
-   "boards": []
-  },
-  {
    "date": "2026-12-15",
    "boards": [
     {
@@ -1264,6 +1260,10 @@
      "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "boards": []
   },
   {
    "date": "2026-12-30",
