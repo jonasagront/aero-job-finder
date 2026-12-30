@@ -193,36 +193,6 @@
    "date": "2026-12-13",
    "boards": [
     {
-     "source": "CAE",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "CSX",
-     "kind": "oracle",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "same searches with higher page caps, no title filter",
-     "openings": 0
-    },
-    {
-     "source": "Atomic Semi",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "boards": [
-    {
      "source": "CX2",
      "kind": "lever",
      "in_scope": 0,
@@ -1324,6 +1294,10 @@
      "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "boards": []
   }
  ]
 }
