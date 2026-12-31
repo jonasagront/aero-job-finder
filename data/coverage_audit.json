@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-12-28",
+  "10x Genomics": "2026-12-31",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2026-12-31",
   "AMCA": "2026-11-21",
@@ -188,39 +188,11 @@
   "E-Space": "2026-12-29",
   "Eaton": "2026-12-29",
   "Eight Sleep": "2026-12-31",
-  "Eikon Therapeutics": "2026-12-31"
+  "Eikon Therapeutics": "2026-12-31",
+  "Elbit America": "2026-12-31",
+  "Electra Aero": "2026-12-31"
  },
  "runs": [
-  {
-   "date": "2026-12-16",
-   "boards": [
-    {
-     "source": "Cadence Design Systems (University_Talent)",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Carbon Robotics",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 6
-    },
-    {
-     "source": "Caterpillar Inc.",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    }
-   ]
-  },
   {
    "date": "2026-12-16",
    "boards": [
@@ -1248,6 +1220,37 @@
   {
    "date": "2026-12-31",
    "boards": []
+  },
+  {
+   "date": "2026-12-31",
+   "boards": [
+    {
+     "source": "Elbit America",
+     "kind": "workable",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "Electra Aero",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 27
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
   }
  ]
 }

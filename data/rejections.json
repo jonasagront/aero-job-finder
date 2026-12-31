@@ -1,27 +1,28 @@
 {
  "date": "2026-12-31",
- "read": 43626,
- "kept": 1038,
+ "read": 54336,
+ "kept": 1057,
  "counts": {
   "title and link checks": {
-   "not an internship": 16754,
-   "not an engineering role": 11657,
-   "not engineering (title)": 1771,
-   "not engineering (title or majors listed)": 1064,
-   "graduate-student role": 719,
-   "full-time, new-grad or trade role (not a student program)": 69
+   "not an internship": 16747,
+   "not an engineering role": 12394,
+   "not engineering (title or majors listed)": 2450,
+   "not engineering (title)": 1786,
+   "graduate-student role": 892,
+   "full-time, new-grad or trade role (not a student program)": 90,
+   "full-time role (student-sounding title)": 2
   },
   "basic checks": {
-   "posting too old": 4579,
-   "outside the U.S.": 166,
+   "posting too old": 4859,
+   "outside the U.S.": 212,
+   "not for students (skillbridge)": 115,
    "not engineering": 103,
-   "not for students (skillbridge)": 84,
-   "not for students (high school)": 8,
-   "not for students (postdoc*)": 4,
+   "not for students (high school)": 16,
+   "not for students (postdoc*)": 5,
    "not for students (transitioning service member*)": 2
   },
   "other": {
-   "lead (no company link) at a company outside aerospace and motorsport": 3416
+   "lead (no company link) at a company outside aerospace and motorsport": 10028
   }
  },
  "examples": {
@@ -81,39 +82,39 @@
     "source": "AeroVironment"
    },
    {
+    "company": "AeroVironment",
+    "title": "Data Analytics and GenAI Intern",
+    "url": "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+    "source": "AeroVironment"
+   },
+   {
+    "company": "AeroVironment",
+    "title": "Data Analytics and GenAI Intern",
+    "url": "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
+    "source": "AeroVironment"
+   },
+   {
+    "company": "AeroVironment",
+    "title": "Finance Intern",
+    "url": "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Finance-Intern_9606",
+    "source": "AeroVironment"
+   },
+   {
     "company": "Draper",
     "title": "UI/UX Design Intern (Summer 2027)",
     "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1",
     "source": "Draper"
    },
    {
-    "company": "Moog",
-    "title": "Intern, Software Engineering",
-    "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102",
-    "source": "Moog"
-   },
-   {
-    "company": "NASA Jet Propulsion Laboratory",
-    "title": "Business Administration Academic Part Time Intern",
-    "url": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Academic-Part-Time-Intern_R6089",
-    "source": "NASA Jet Propulsion Laboratory"
-   },
-   {
     "company": "Lockheed Martin",
-    "title": "Software Engineering Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257928",
+    "title": "Finance Summer Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478356121",
     "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
-    "title": "Classified Cyber Security Intern- Orlando, FL",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364883",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Software Engineer Intern - Summer 2027",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477783255",
+    "title": "IT Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360365",
     "source": "Lockheed Martin"
    }
   ],
@@ -304,14 +305,14 @@
   "full-time, new-grad or trade role (not a student program)": [
    {
     "company": "Eaton",
-    "title": "Apprentice. IT. Infrastructure Admin Program",
-    "url": "https://eaton.eightfold.ai/careers/job/687239705382",
+    "title": "Leadership Development Program - Factory Operations Leadership Management Trainee",
+    "url": "https://eaton.eightfold.ai/careers/job/687240406144",
     "source": "Eaton"
    },
    {
     "company": "Eaton",
-    "title": "Leadership Development Program - Factory Operations Leadership Management Trainee",
-    "url": "https://eaton.eightfold.ai/careers/job/687240406144",
+    "title": "Apprentice. IT. Infrastructure Admin Program",
+    "url": "https://eaton.eightfold.ai/careers/job/687239705382",
     "source": "Eaton"
    },
    {
@@ -495,6 +496,12 @@
    {
     "company": "SpaceX",
     "title": "Accountant, Revenue",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8988950002?gh_jid=8988950002",
+    "source": "SpaceX"
+   },
+   {
+    "company": "SpaceX",
+    "title": "Accountant, Revenue",
     "url": "https://boards.greenhouse.io/spacex/jobs/8998133002?gh_jid=8998133002",
     "source": "SpaceX"
    },
@@ -502,12 +509,6 @@
     "company": "SpaceX",
     "title": "Accountant, Revenue",
     "url": "https://boards.greenhouse.io/spacex/jobs/8991908002?gh_jid=8991908002",
-    "source": "SpaceX"
-   },
-   {
-    "company": "SpaceX",
-    "title": "Accountant, Revenue",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8988950002?gh_jid=8988950002",
     "source": "SpaceX"
    },
    {
@@ -525,13 +526,13 @@
    {
     "company": "SpaceX",
     "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934419002?gh_jid=8934419002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934411002?gh_jid=8934411002",
     "source": "SpaceX"
    },
    {
     "company": "SpaceX",
     "title": "Account Executive, Geo Enterprise",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8934411002?gh_jid=8934411002",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934419002?gh_jid=8934419002",
     "source": "SpaceX"
    },
    {
@@ -577,154 +578,210 @@
     "source": "SpaceX"
    }
   ],
+  "full-time role (student-sounding title)": [
+   {
+    "company": "Hitachi Energy",
+    "title": "Graduate Engineering Trainee",
+    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/Graduate-Engineering-Trainee_R0147831",
+    "source": "Hitachi Energy"
+   },
+   {
+    "company": "Hitachi Energy",
+    "title": "Management Trainee - UAE National",
+    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Abu-Dhabi-Abu-Dhabi-United-Arab-Emirates/Management-Trainee---UAE-National_R0152479",
+    "source": "Hitachi Energy"
+   }
+  ],
   "lead (no company link) at a company outside aerospace and motorsport": [
    {
-    "company": "Thermagia Engineering",
-    "title": "Application Engineering Intern",
-    "url": "https://www.google.com/search?q=Thermagia+Engineering+%22Application+Engineering+Intern%22",
+    "company": "City and County of San Francisco",
+    "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (Level 2)",
+    "url": "https://www.google.com/search?q=City+and+County+of+San+Francisco+%22San+Francisco+Municipal+Transportation+Agency+Student+Intern+Program%2C+Summer+2027+%E2%80%93+5381+Engineering+Intern+%28Level+2%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Thermagia Engineering",
-    "title": "Electrical Engineering Intern",
-    "url": "https://www.google.com/search?q=Thermagia+Engineering+%22Electrical+Engineering+Intern%22",
+    "company": "City and County of San Francisco",
+    "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (Level 2)",
+    "url": "https://www.google.com/search?q=City+and+County+of+San+Francisco+%22San+Francisco+Municipal+Transportation+Agency+Student+Intern+Program%2C+Summer+2027+%E2%80%93+5381+Engineering+Intern+%28Level+2%29%22",
     "source": "intern-list.com"
    },
    {
-    "company": "WSP in the U.S.",
-    "title": "Lighting Intern- Summer 2027",
-    "url": "https://www.google.com/search?q=WSP+in+the+U.S.+%22Lighting+Intern-+Summer+2027%22",
+    "company": "StructaLink Group",
+    "title": "Materials Engineering Intern",
+    "url": "https://www.google.com/search?q=StructaLink+Group+%22Materials+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "WSP in the U.S.",
-    "title": "Lighting Intern- Summer 2027",
-    "url": "https://www.google.com/search?q=WSP+in+the+U.S.+%22Lighting+Intern-+Summer+2027%22",
+    "company": "Lewoint",
+    "title": "Pre-Construction Internship",
+    "url": "https://www.google.com/search?q=Lewoint+%22Pre-Construction+Internship%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "2027 Construction Intern - Huntsville, AL",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%222027+Construction+Intern+-+Huntsville%2C+AL%22",
+    "company": "LotusWorks",
+    "title": "Chemical and Gas Commissioning Internship",
+    "url": "https://www.google.com/search?q=LotusWorks+%22Chemical+and+Gas+Commissioning+Internship%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Construction Intern Summer 2027 - San Diego",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Construction+Intern+Summer+2027+-+San+Diego%22",
+    "company": "RVi Planning + Landscape Architecture",
+    "title": "Civil Engineering Internship - Summer 2027",
+    "url": "https://www.google.com/search?q=RVi+Planning+%2B+Landscape+Architecture+%22Civil+Engineering+Internship+-+Summer+2027%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Summer 2027 Construction Intern - Albany",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Summer+2027+Construction+Intern+-+Albany%22",
+    "company": "Timmons Group",
+    "title": "Civil Engineering Internship - Summer 2027",
+    "url": "https://www.google.com/search?q=Timmons+Group+%22Civil+Engineering+Internship+-+Summer+2027%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Summer 2027 Construction Intern - Boston",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Summer+2027+Construction+Intern+-+Boston%22",
+    "company": "Timmons Group",
+    "title": "Civil Engineering Internship - Summer 2027",
+    "url": "https://www.google.com/search?q=Timmons+Group+%22Civil+Engineering+Internship+-+Summer+2027%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Construction Intern (Austin)",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Construction+Intern+%28Austin%29%22",
+    "company": "Timmons Group",
+    "title": "Civil Engineering Internship - Summer 2027",
+    "url": "https://www.google.com/search?q=Timmons+Group+%22Civil+Engineering+Internship+-+Summer+2027%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Construction Intern (Dallas)",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Construction+Intern+%28Dallas%29%22",
+    "company": "R.T. Moore",
+    "title": "Field Engineering Intern",
+    "url": "https://www.google.com/search?q=R.T.+Moore+%22Field+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Spring 2027 Construction Intern - Miami",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Spring+2027+Construction+Intern+-+Miami%22",
+    "company": "Hazen and Sawyer",
+    "title": "Water/Wastewater Engineering Internship",
+    "url": "https://www.google.com/search?q=Hazen+and+Sawyer+%22Water%2FWastewater+Engineering+Internship%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "2027 Construction Intern - Memphis",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%222027+Construction+Intern+-+Memphis%22",
+    "company": "Hazen and Sawyer",
+    "title": "Water / Wastewater Engineering Internship",
+    "url": "https://www.google.com/search?q=Hazen+and+Sawyer+%22Water+%2F+Wastewater+Engineering+Internship%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Spring 2027 Construction Intern - Cincinnati",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Spring+2027+Construction+Intern+-+Cincinnati%22",
+    "company": "Hazen and Sawyer",
+    "title": "General Water/Wastewater Engineering Internship",
+    "url": "https://www.google.com/search?q=Hazen+and+Sawyer+%22General+Water%2FWastewater+Engineering+Internship%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Summer 2027 Construction Intern - Buffalo",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Summer+2027+Construction+Intern+-+Buffalo%22",
+    "company": "Encorus Group",
+    "title": "Structural Engineering Intern",
+    "url": "https://www.google.com/search?q=Encorus+Group+%22Structural+Engineering+Intern%22",
     "source": "intern-list.com"
    },
    {
-    "company": "Turner Construction Company",
-    "title": "Spring 2027 Construction Intern - Tampa",
-    "url": "https://www.google.com/search?q=Turner+Construction+Company+%22Spring+2027+Construction+Intern+-+Tampa%22",
+    "company": "McKinstry",
+    "title": "Construction Project Engineer Intern",
+    "url": "https://www.google.com/search?q=McKinstry+%22Construction+Project+Engineer+Intern%22",
     "source": "intern-list.com"
    }
   ],
-  "not for students (high school)": [
+  "not engineering": [
    {
-    "company": "GE Aerospace",
-    "title": "High School Manufacturing Co-op – Path to Full-Time Hire",
-    "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Jacksonville/High-School-Manufacturing-Co-op---Path-to-Full-Time-Hire_R5043917-1",
-    "source": "GE Aerospace"
+    "company": "AeroVironment",
+    "title": "Summer 2027 Software Engineering Intern",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550",
+    "source": "AeroVironment"
    },
    {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (WA) - Engineering (US Persons)",
-    "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121344",
-    "source": "Honeywell Aerospace"
+    "company": "AeroVironment",
+    "title": "Software Engineering Intern",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Software-Engineering-Intern_8613",
+    "source": "AeroVironment"
    },
    {
-    "company": "Phoenix Contact",
-    "title": "Manufacturing Co-Op - High School Students",
-    "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/7817228003",
-    "source": "Mechanical engineering internships list"
+    "company": "AeroVironment",
+    "title": "Software Quality Assurance Engineering Intern",
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586",
+    "source": "AeroVironment"
    },
    {
-    "company": "Los Alamos National Laboratory",
-    "title": "Undergraduate and Graduating High School Senior Internship - Professional/Non-Technical",
-    "url": "https://lanl.jobs/search/jobdetails/undergraduate-and-graduating-high-school-senior-internship-professional-non-technical/3a2d2d32-d692-462a-97d2-3d8e4839fc4d",
-    "source": "Los Alamos National Laboratory"
+    "company": "Airbus",
+    "title": "ACOLS21 Intern",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-BC/ACOLS21-Intern_JR10468598",
+    "source": "Airbus"
    },
    {
-    "company": "Los Alamos National Laboratory",
-    "title": "Undergraduate and Graduating High School Senior Internship - Physical Sciences",
-    "url": "https://lanl.jobs/search/jobdetails/undergraduate-and-graduating-high-school-senior-internship-physical-sciences/be28b7f1-37de-47b7-bbf5-c7ed462d065a",
-    "source": "Los Alamos National Laboratory"
+    "company": "Lockheed Martin",
+    "title": "AI Factory Apps team-Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478549532",
+    "source": "Lockheed Martin"
    },
    {
-    "company": "Los Alamos National Laboratory",
-    "title": "Undergraduate and Graduating High School Senior Internship - Computational Sciences",
-    "url": "https://lanl.jobs/search/jobdetails/undergraduate-and-graduating-high-school-senior-internship-computational-sciences/b26bc7e6-63be-4d27-8838-912369425ef2",
-    "source": "Los Alamos National Laboratory"
+    "company": "Lockheed Martin",
+    "title": "AI Factory Apps Team-Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
+    "source": "Lockheed Martin"
    },
    {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (AZ) - Assembly & Test Technician (US Persons)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28AZ%29+-+Assembly+%26+Test+Technician+%28US+Persons%29%22",
-    "source": "intern-list.com"
+    "company": "Lockheed Martin",
+    "title": "Contracts Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478384815",
+    "source": "Lockheed Martin"
    },
    {
-    "company": "Honeywell Aerospace",
-    "title": "High School Intern (AZ) - Machinist (US Persons)",
-    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28AZ%29+-+Machinist+%28US+Persons%29%22",
-    "source": "intern-list.com"
+    "company": "Lockheed Martin",
+    "title": "Software Engineering Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Software Engineering Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477724899",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "College Student - Technical - N3",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478409473",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Huntington Ingalls Industries",
+    "title": "PROCESS IMPROVEMENT ANALYST SKILLBRDIGE INTERN",
+    "url": "https://careers.huntingtoningalls.com/job/Newport-News-PROCESS-IMPROVEMENT-ANALYST-SKILLBRDIGE-INTERN-Virg/1339687800/",
+    "source": "Huntington Ingalls Industries"
+   },
+   {
+    "company": "Huntington Ingalls Industries",
+    "title": "PIPE FITTER TRAINEE - 3 WEEK UNPAID TRAINING PROGRAM (7AM-3:30PM)",
+    "url": "https://careers.huntingtoningalls.com/job/Newport-News-PIPE-FITTER-TRAINEE-3-WEEK-UNPAID-TRAINING-PROGRAM-%287AM-330PM%29-Virg/1443736800/",
+    "source": "Huntington Ingalls Industries"
+   },
+   {
+    "company": "Huntington Ingalls Industries",
+    "title": "DECK ELECTRICIAN - TRAINEE (2ND SHIFT)",
+    "url": "https://careers.huntingtoningalls.com/job/Newport-News-DECK-ELECTRICIAN-TRAINEE-%282ND-SHIFT%29-Virg/1443987500/",
+    "source": "Huntington Ingalls Industries"
    }
   ],
   "outside the U.S.": [
    {
-    "company": "GE Aerospace",
-    "title": "FLIGHT DECK Intern",
-    "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Subang/FLIGHT-DECK-Intern_R5042898-1",
-    "source": "GE Aerospace"
+    "company": "Airbus",
+    "title": "Metrology Test internship (d/f/m)",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg-Area/Metrology-Test-internship--d-f-m-_JR10442186",
+    "source": "Airbus"
    },
    {
     "company": "L3Harris",
@@ -813,12 +870,6 @@
   ],
   "posting too old": [
    {
-    "company": "Boeing (intern site)",
-    "title": "Boeing ALVA Summer 2027 Engineering Internship Program (Paid)",
-    "url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-ALVA-Summer-2027-Engineering-Internship-Program--Paid-_JR2026531081",
-    "source": "Boeing (intern site)"
-   },
-   {
     "company": "Draper",
     "title": "Contracts Closeout Intern (Summer 2027)",
     "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contracts-Closeout-Intern--Summer-2027-_JR003269",
@@ -829,18 +880,6 @@
     "title": "Contracts Intern (Summer 2027)",
     "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contracts-Intern--Summer-2027-_JR003270",
     "source": "Draper"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "IT Health Digital Solutions / AI Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477363194",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Aviation Management Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
-    "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
@@ -856,6 +895,18 @@
    },
    {
     "company": "Lockheed Martin",
+    "title": "IT Health Digital Solutions / AI Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477363194",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
+    "title": "Aviation Management Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996476828877",
+    "source": "Lockheed Martin"
+   },
+   {
+    "company": "Lockheed Martin",
     "title": "College Student - Non-Technical - N3",
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996477803350",
     "source": "Lockheed Martin"
@@ -863,13 +914,13 @@
    {
     "company": "Lockheed Martin",
     "title": "Detail Asmb Trainee",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478126442",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478145603",
     "source": "Lockheed Martin"
    },
    {
     "company": "Lockheed Martin",
     "title": "Detail Asmb Trainee",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478145603",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478126442",
     "source": "Lockheed Martin"
    },
    {
@@ -901,98 +952,12 @@
     "title": "Manufacturing Engineer Intern - Mechanical",
     "url": "https://eaton.eightfold.ai/careers/job/687240043647",
     "source": "Eaton"
-   }
-  ],
-  "not engineering": [
-   {
-    "company": "AeroVironment",
-    "title": "Summer 2027 Software Engineering Intern",
-    "url": "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550",
-    "source": "AeroVironment"
    },
    {
-    "company": "AeroVironment",
-    "title": "Software Engineering Intern",
-    "url": "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Software-Engineering-Intern_8613",
-    "source": "AeroVironment"
-   },
-   {
-    "company": "AeroVironment",
-    "title": "Software Quality Assurance Engineering Intern",
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586",
-    "source": "AeroVironment"
-   },
-   {
-    "company": "Draper",
-    "title": "Acoustic and Vibration Technologies Intern (Summer 2027)",
-    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1",
-    "source": "Draper"
-   },
-   {
-    "company": "Sierra Nevada Corporation",
-    "title": "AI Intern (Summer 2027)",
-    "url": "https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254",
-    "source": "Sierra Nevada Corporation"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Contracts Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478384815",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Software Engineering Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "Software Engineering Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "AI Factory Apps Team-Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "AI Factory Apps team-Intern",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478549532",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477724899",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Lockheed Martin",
-    "title": "College Student - Technical - N3",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478409473",
-    "source": "Lockheed Martin"
-   },
-   {
-    "company": "Huntington Ingalls Industries",
-    "title": "PROCESS IMPROVEMENT ANALYST SKILLBRDIGE INTERN",
-    "url": "https://careers.huntingtoningalls.com/job/Newport-News-PROCESS-IMPROVEMENT-ANALYST-SKILLBRDIGE-INTERN-Virg/1339687800/",
-    "source": "Huntington Ingalls Industries"
-   },
-   {
-    "company": "Huntington Ingalls Industries",
-    "title": "PIPE FITTER TRAINEE - 3 WEEK UNPAID TRAINING PROGRAM (7AM-3:30PM)",
-    "url": "https://careers.huntingtoningalls.com/job/Newport-News-PIPE-FITTER-TRAINEE-3-WEEK-UNPAID-TRAINING-PROGRAM-%287AM-330PM%29-Virg/1443736800/",
-    "source": "Huntington Ingalls Industries"
+    "company": "Eaton",
+    "title": "Intern, Field Service Representative (4 to 12-month) - Dartmouth, NS",
+    "url": "https://eaton.eightfold.ai/careers/job/687239381346",
+    "source": "Eaton"
    }
   ],
   "not for students (skillbridge)": [
@@ -1125,6 +1090,104 @@
     "title": "Postdoctoral Research Associate in Experimental and Computational Geomechanics, Subsurface Fluid Flow, and Superhot Geothermal Well Integrity",
     "url": "https://www.google.com/search?q=Los+Alamos+National+Laboratory+%22Postdoctoral+Research+Associate+in+Experimental+and+Computational+Geomechanics%2C+Subsurface+Fluid+Flow%2C+and+Superhot+Geothermal+Well+Integrity%22",
     "source": "intern-list.com"
+   },
+   {
+    "company": "NASA Jet Propulsion Laboratory",
+    "title": "JPL Postdoc: Remote Sensing of WildFires",
+    "url": "https://www.google.com/search?q=NASA+Jet+Propulsion+Laboratory+%22JPL+Postdoc%3A+Remote+Sensing+of+WildFires%22",
+    "source": "intern-list.com"
+   }
+  ],
+  "not for students (high school)": [
+   {
+    "company": "Phoenix Contact",
+    "title": "Manufacturing Co-Op - High School Students",
+    "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/7817228003",
+    "source": "Mechanical engineering internships list"
+   },
+   {
+    "company": "Los Alamos National Laboratory",
+    "title": "Undergraduate and Graduating High School Senior Internship - Professional/Non-Technical",
+    "url": "https://lanl.jobs/search/jobdetails/undergraduate-and-graduating-high-school-senior-internship-professional-non-technical/3a2d2d32-d692-462a-97d2-3d8e4839fc4d",
+    "source": "Los Alamos National Laboratory"
+   },
+   {
+    "company": "Los Alamos National Laboratory",
+    "title": "Undergraduate and Graduating High School Senior Internship - Physical Sciences",
+    "url": "https://lanl.jobs/search/jobdetails/undergraduate-and-graduating-high-school-senior-internship-physical-sciences/be28b7f1-37de-47b7-bbf5-c7ed462d065a",
+    "source": "Los Alamos National Laboratory"
+   },
+   {
+    "company": "Los Alamos National Laboratory",
+    "title": "Undergraduate and Graduating High School Senior Internship - Computational Sciences",
+    "url": "https://lanl.jobs/search/jobdetails/undergraduate-and-graduating-high-school-senior-internship-computational-sciences/b26bc7e6-63be-4d27-8838-912369425ef2",
+    "source": "Los Alamos National Laboratory"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (AZ) - Assembly & Test Technician (US Persons)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28AZ%29+-+Assembly+%26+Test+Technician+%28US+Persons%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (AZ) - Machinist (US Persons)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28AZ%29+-+Machinist+%28US+Persons%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (WA) - Engineering (US Persons)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28WA%29+-+Engineering+%28US+Persons%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (AZ) - Engineering (US Persons)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28AZ%29+-+Engineering+%28US+Persons%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (KS) – Manufacturing (US Persons)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28KS%29+%E2%80%93+Manufacturing+%28US+Persons%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (FL) - Engineering (US Citizens)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28FL%29+-+Engineering+%28US+Citizens%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (KS) - Engineering (US Persons)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28KS%29+-+Engineering+%28US+Persons%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (Glendale, AZ) - Engineering (US Citizens)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28Glendale%2C+AZ%29+-+Engineering+%28US+Citizens%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (NC) - Engineering (US Persons)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28NC%29+-+Engineering+%28US+Persons%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "Honeywell Aerospace",
+    "title": "High School Intern (NC03) - Assembly & Test Technician (US Persons)",
+    "url": "https://www.google.com/search?q=Honeywell+Aerospace+%22High+School+Intern+%28NC03%29+-+Assembly+%26+Test+Technician+%28US+Persons%29%22",
+    "source": "intern-list.com"
+   },
+   {
+    "company": "GE Aerospace",
+    "title": "High School Manufacturing Co-op – Path to Full-Time Hire",
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Jacksonville/High-School-Manufacturing-Co-op---Path-to-Full-Time-Hire_R5043917-1",
+    "source": "GE Aerospace"
    }
   ]
  }
