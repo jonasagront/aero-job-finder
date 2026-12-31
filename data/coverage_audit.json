@@ -8,7 +8,7 @@
   "Niantic Spatial": "2026-11-20",
   "10x Genomics": "2026-12-28",
   "ALSO": "2026-11-20",
-  "Atomic Semi": "2026-12-28",
+  "Atomic Semi": "2026-12-31",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
   "Archer": "2026-12-29",
@@ -186,39 +186,11 @@
   "BAE Systems (25771)": "2026-12-29",
   "Dyson": "2026-12-29",
   "E-Space": "2026-12-29",
-  "Eaton": "2026-12-29"
+  "Eaton": "2026-12-29",
+  "Eight Sleep": "2026-12-31",
+  "Eikon Therapeutics": "2026-12-31"
  },
  "runs": [
-  {
-   "date": "2026-12-15",
-   "boards": [
-    {
-     "source": "Cadence Design Systems (Univ_Careers)",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Cadillac Formula 1 Team",
-     "kind": "workable",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 14
-    },
-    {
-     "source": "10x Genomics",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-12-16",
    "boards": [
@@ -1272,6 +1244,37 @@
   {
    "date": "2026-12-30",
    "boards": []
+  },
+  {
+   "date": "2026-12-31",
+   "boards": [
+    {
+     "source": "Eight Sleep",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 35
+    },
+    {
+     "source": "Eikon Therapeutics",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 16
+    },
+    {
+     "source": "Atomic Semi",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
   }
  ]
 }
