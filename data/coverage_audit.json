@@ -195,37 +195,6 @@
    "date": "2026-12-16",
    "boards": [
     {
-     "source": "7-Eleven",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Canyon AeroConnect",
-     "kind": "bamboohr",
-     "in_scope": 2,
-     "found": 2,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 6
-    },
-    {
-     "source": "Archer",
-     "kind": "greenhouse",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 81
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "boards": [
-    {
      "source": "Cadence Design Systems (University_Talent)",
      "kind": "workday",
      "in_scope": 0,
@@ -1275,6 +1244,10 @@
      "error": "HTTP 404"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "boards": []
   }
  ]
 }
