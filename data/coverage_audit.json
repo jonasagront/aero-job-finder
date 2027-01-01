@@ -23,7 +23,7 @@
   "Pivotal Software": "2026-11-22",
   "Advanced Space": "2026-11-22",
   "AeroVironment": "2026-11-22",
-  "AnySignal": "2026-12-29",
+  "AnySignal": "2027-01-01",
   "ADT": "2026-11-23",
   "Aerotech": "2026-11-23",
   "Continental": "2026-11-23",
@@ -192,39 +192,11 @@
   "Elbit America": "2026-12-31",
   "Electra Aero": "2026-12-31",
   "Elroy Air": "2027-01-01",
-  "Embraer": "2027-01-01"
+  "Embraer": "2027-01-01",
+  "Emerson": "2027-01-01",
+  "Ensign-Bickford Aerospace & Defense": "2027-01-01"
  },
  "runs": [
-  {
-   "date": "2026-12-17",
-   "boards": [
-    {
-     "source": "Carpenter Technology",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "CesiumAstro",
-     "kind": "lever",
-     "in_scope": 1,
-     "found": 1,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 469
-    },
-    {
-     "source": "AnySignal",
-     "kind": "lever",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "boards": [
@@ -1253,6 +1225,36 @@
      "misses": [],
      "read": "full list, no title filter",
      "openings": 66
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "boards": [
+    {
+     "source": "Emerson",
+     "kind": "oracle",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "same searches with higher page caps, no title filter",
+     "openings": 22
+    },
+    {
+     "source": "Ensign-Bickford Aerospace & Defense",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "AnySignal",
+     "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
     }
    ]
   }

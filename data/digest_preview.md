@@ -1,25 +1,25 @@
-# 22 new internships, 2 deadlines soon, 197 sources failing (Jan 1)
+# 26 new internships, 2 deadlines soon, 63 sources failing (Jan 1)
 
 ## New since the last digest (best fits first)
 
-- **89** Oshkosh: [Engineer Intern - Mechanical (Summer 2027)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Orlando-Florida-United-States/Engineering-Intern---Mechanical--Summer-2027-_R49823) · Orlando, Florida, United States · posted 2026-12-30 · All engineering
-- **80** Crane: [Design Engineer Co-op](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Spartanburg-South-Carolina/Design-Engineer-Co-op_JR102425) · Spartanburg, South Carolina · posted 2026-12-30 · All engineering
-- **70** Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) · Long Beach, CA · posted 2026-12-30 · Summer 2027
-- **56** Crane: [Quality Engineering Co-op](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Spartanburg-South-Carolina/Quality-Engineering-Co-op_JR102424) · Spartanburg, South Carolina · posted 2026-12-30 · All engineering
-- **53** Moog: [Intern, Mechanical Engineering](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Torrance-CA/Intern--Mechanical-Engineering_R-26-22026) · Torrance, CA · posted 2026-12-30 · All engineering
+- **75** Northrop Grumman: [2027 Process & Product Engineer Intern - Redondo Beach CA](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623) · United States-California-Manhattan Beach · posted 2027-01-01 · All engineering
+- **69** Marvell: [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/VN---Da-Nang/Analog-Design-Intern_2604583) · VN - Da Nang · posted 2027-01-01 · All engineering _(uncertain: Field taken from the majors the description lists)_
+- **57** Textron: [2027 Intern - Integration Test Engineer (Marine) - New Orleans, LA](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342674&lang=en) · US-Louisiana-New Orleans · posted 2027-01-01 · All engineering
+- **56** Textron: [2027 Intern - Manufacturing Engineer (Marine) - New Orleans, LA](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342646&lang=en) · US-Louisiana-New Orleans · posted 2027-01-01 · All engineering
+- **55** Texas Instruments: [Manufacturing Technician Intern (Lehi, UT)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020931) · Lehi, UT, United States · posted 2027-01-01 · All engineering
+- **55** Texas Instruments: [Manufacturing Technician Intern (Dallas/Richardson, TX)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020934) · Dallas, TX, United States · posted 2027-01-01 · All engineering
+- **55** Texas Instruments: [Manufacturing Technician Intern (South Portland, ME)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020936) · South Portland, ME, United States · posted 2027-01-01 · All engineering
 - **52** Hexcel: [Instructional Design Intern](https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/job/USA---UT---Salt-Lake-City-Fibers/Instructional-Design-Intern_R020968) · USA - UT - Salt Lake City Fibers · posted 2026-12-31 · Summer 2027
+- **50** Textron: [2027 Internship - Continuous Improvement Leader](https://www.google.com/search?q=Textron+%222027+Internship+-+Continuous+Improvement+Leader%22) · Wichita, KS, United States · listed 2026-12-31 on intern-list.com · All engineering
+- **50** Textron: [2027 Summer Intern - Supplier Quality - Fort Worth, TX](https://www.google.com/search?q=Textron+%222027+Summer+Intern+-+Supplier+Quality+-+Fort+Worth%2C+TX%22) · Fort Worth, TX, United States · listed 2026-12-31 on intern-list.com · All engineering
 - **49** SetPoint Medical: [Electrical Engineering Intern/Co-op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279) · Valencia, Santa Clarita, CA · listed 2026-12-19 on Simplify Summer 2027 list · All engineering
-- **48** Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://rocketlabcorp.com/careers/positions/spacecraft-operations-intern-summer-2027-long-beach-ca-8246867003/) · Long Beach, CA, USA · listed 2026-12-31 on Space Capital job board · Summer 2027 _(uncertain: Full description not loaded)_
 - **48** Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://rocketlabcorp.com/careers/positions/spacecraft-operations-intern-summer-2027-littleton-co-8246878003/) · Littleton, CO, USA · listed 2026-12-31 on Space Capital job board · Summer 2027 _(uncertain: Full description not loaded)_
-- **48** Rolls-Royce: [Intern, Customer Operations](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Customer-Operations_JR6165498) · Seletar (SG-SE) · posted 2026-12-30 · All engineering _(uncertain: Field taken from the majors the description lists)_
+- **48** Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://rocketlabcorp.com/careers/positions/spacecraft-operations-intern-summer-2027-long-beach-ca-8246867003/) · Long Beach, CA, USA · listed 2026-12-31 on Space Capital job board · Summer 2027 _(uncertain: Full description not loaded)_
+- **47** Marvell: [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Analog-Design-Intern_2604469) · Ho Chi Minh · posted 2027-01-01 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **47** SetPoint Medical: [Systems Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293) · Valencia, Santa Clarita, CA · listed 2026-12-19 on Simplify Summer 2027 list · All engineering
-- **46** Dalio Family Office: [Knowledge Engineer Intern](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004) · Westport, CT · listed 2026-12-30 on Simplify Summer 2027 list · All engineering
-- **43** Crane: [Manufacturing Engineering Co-op](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Spartanburg-South-Carolina/Manufacturing-Engineering-Co-op_JR102426) · Spartanburg, South Carolina · posted 2026-12-30 · All engineering _(uncertain: Full description not loaded)_
-- **41** Kinetic Vision: [Hardware Embedded Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321199122_1&requisitionId=9201321199122_1) · Cincinnati, OH · listed 2026-12-30 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
-- **41** Kinetic Vision: [Firmware Embedded Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201418758664_305&requisitionId=9201418758664_305) · Cincinnati, OH · listed 2026-12-30 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
-- ...and 7 more
+- ...and 11 more
 
-All 30 newly found (8 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 34 newly found (8 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -28,27 +28,34 @@ All 30 newly found (8 only in All opportunities): https://jonasagront.github.io/
 
 ## Collection problems
 
-- Caterpillar: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
-- Medtronic: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers
-- Stryker: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://stryker.wd1.myworkdayjobs.com/StrykerCareers
-- 3M: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://3m.wd1.myworkdayjobs.com/Search
-- GE Vernova: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite
-- GE HealthCare: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite
-- Applied Materials: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://amat.wd1.myworkdayjobs.com/External
-- Carrier: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://carrier.wd5.myworkdayjobs.com/jobs
-- Rockwell Automation: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation
-- Intel: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://intel.wd1.myworkdayjobs.com/External
-- Abbott: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://abbott.wd5.myworkdayjobs.com/abbottcareers
-- Dow: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://dow.wd1.myworkdayjobs.com/ExternalCareers
-- Jabil: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://jabil.wd5.myworkdayjobs.com/Jabil_Careers
-- Carpenter Technology: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://cartech.wd5.myworkdayjobs.com/CTCExternal
-- The Toro Company: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://ttc.wd1.myworkdayjobs.com/toro_external_careers
-- GE Appliances: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://haier.wd3.myworkdayjobs.com/ge_appliances
-- BorgWarner: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers
-- Brunswick: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://brunswick.wd1.myworkdayjobs.com/search
-- Hitachi Energy: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://hitachi.wd1.myworkdayjobs.com/hitachi
-- ABB: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://abb.wd3.myworkdayjobs.com/external_career_page
-- intern-list.com: dropped from about 15934 postings to 2170
-- 5 sources read only partly this run (postings they didn't return are kept, not treated as closed)
+- Airbus: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
+- Thales: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://thales.wd3.myworkdayjobs.com/Careers
+- CAE: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://cae.wd3.myworkdayjobs.com/career
+- Carnegie Mellon University: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://cmu.wd5.myworkdayjobs.com/cmu
+- Dell Technologies (External): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://dell.wd1.myworkdayjobs.com/External
+- Hitachi: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://gtsgbu.wd3.myworkdayjobs.com/Careers
+- KION Group: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://kiongroup.wd3.myworkdayjobs.com/KION_SCS
+- Mii: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://mii.wd5.myworkdayjobs.com/universityrecruiting
+- NXP Semiconductors: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://nxp.wd3.myworkdayjobs.com/careers
+- Plexus: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://plexus.wd5.myworkdayjobs.com/Plexus_Careers
+- Roche: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://roche.wd3.myworkdayjobs.com/roche-ext
+- Samsung (Samsung_Careers): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-30) — check by hand: https://sec.wd3.myworkdayjobs.com/Samsung_Careers
+- AtkinsRéalis: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-30) — check by hand: https://slihrms.wd3.myworkdayjobs.com/careers
+- Valeo: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2026-12-31) — check by hand: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
+- General Dynamics Mission Systems: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdms.icims.com/jobs/search?ss=1&searchKeyword=intern
+- General Dynamics OTS: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gd-ots.icims.com/jobs/search?ss=1&searchKeyword=intern
+- MAG Aerospace: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-magaero.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Joby Aviation: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Peraton: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=intern
+- Iridium: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-iridium.icims.com/jobs/search?ss=1&searchKeyword=intern
+- ABB: dropped from about 37 postings to 3
+- ASML: dropped from about 59 postings to 1
+- Fresenius Medical Care: dropped from about 5 postings to 0
+- Johnson Controls: dropped from about 31 postings to 0
+- LabCorp: dropped from about 17 postings to 0
+- Magna: dropped from about 6 postings to 0
+- Motorola: dropped from about 24 postings to 1
+- NVIDIA: dropped from about 5 postings to 0
+- 69 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/
