@@ -11,7 +11,7 @@
   "Atomic Semi": "2026-12-31",
   "AMCA": "2026-11-21",
   "AMD": "2026-11-21",
-  "Archer": "2026-12-29",
+  "Archer": "2027-01-01",
   "ASML": "2026-11-21",
   "AST SpaceMobile": "2026-11-21",
   "Modernizing Medicine": "2026-11-21",
@@ -190,39 +190,11 @@
   "Eight Sleep": "2026-12-31",
   "Eikon Therapeutics": "2026-12-31",
   "Elbit America": "2026-12-31",
-  "Electra Aero": "2026-12-31"
+  "Electra Aero": "2026-12-31",
+  "Elroy Air": "2027-01-01",
+  "Embraer": "2027-01-01"
  },
  "runs": [
-  {
-   "date": "2026-12-16",
-   "boards": [
-    {
-     "source": "Cadence Design Systems (University_Talent_Intern)",
-     "kind": "workday",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
-    },
-    {
-     "source": "Castelion",
-     "kind": "greenhouse",
-     "in_scope": 2,
-     "found": 2,
-     "misses": [],
-     "read": "full list, no title filter",
-     "openings": 274
-    },
-    {
-     "source": "Atomic Semi",
-     "kind": "ashby",
-     "in_scope": 0,
-     "found": 0,
-     "misses": [],
-     "error": "HTTP 404"
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "boards": [
@@ -1249,6 +1221,38 @@
      "found": 0,
      "misses": [],
      "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "boards": [
+    {
+     "source": "Elroy Air",
+     "kind": "lever",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 7
+    },
+    {
+     "source": "Embraer",
+     "kind": "breezy",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 0
+    },
+    {
+     "source": "Archer",
+     "kind": "greenhouse",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 66
     }
    ]
   }
