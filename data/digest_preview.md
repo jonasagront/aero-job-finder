@@ -1,4 +1,4 @@
-# 26 new internships, 2 deadlines soon, 63 sources failing (Jan 1)
+# 23 new internships, 2 deadlines soon, 63 sources failing (Jan 1)
 
 ## New since the last digest (best fits first)
 
@@ -9,17 +9,17 @@
 - **55** Texas Instruments: [Manufacturing Technician Intern (Lehi, UT)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020931) · Lehi, UT, United States · posted 2027-01-01 · All engineering
 - **55** Texas Instruments: [Manufacturing Technician Intern (Dallas/Richardson, TX)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020934) · Dallas, TX, United States · posted 2027-01-01 · All engineering
 - **55** Texas Instruments: [Manufacturing Technician Intern (South Portland, ME)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020936) · South Portland, ME, United States · posted 2027-01-01 · All engineering
+- **54** PSC by Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://www.google.com/search?q=PSC+by+Rocket+Lab+%22Spacecraft+Operations+Intern+Summer+2027%22) · Long Beach, CA, United States · listed 2027-01-01 on intern-list.com · Summer 2027
 - **52** Hexcel: [Instructional Design Intern](https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/job/USA---UT---Salt-Lake-City-Fibers/Instructional-Design-Intern_R020968) · USA - UT - Salt Lake City Fibers · posted 2026-12-31 · Summer 2027
-- **50** Textron: [2027 Internship - Continuous Improvement Leader](https://www.google.com/search?q=Textron+%222027+Internship+-+Continuous+Improvement+Leader%22) · Wichita, KS, United States · listed 2026-12-31 on intern-list.com · All engineering
-- **50** Textron: [2027 Summer Intern - Supplier Quality - Fort Worth, TX](https://www.google.com/search?q=Textron+%222027+Summer+Intern+-+Supplier+Quality+-+Fort+Worth%2C+TX%22) · Fort Worth, TX, United States · listed 2026-12-31 on intern-list.com · All engineering
-- **49** SetPoint Medical: [Electrical Engineering Intern/Co-op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279) · Valencia, Santa Clarita, CA · listed 2026-12-19 on Simplify Summer 2027 list · All engineering
-- **48** Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://rocketlabcorp.com/careers/positions/spacecraft-operations-intern-summer-2027-littleton-co-8246878003/) · Littleton, CO, USA · listed 2026-12-31 on Space Capital job board · Summer 2027 _(uncertain: Full description not loaded)_
-- **48** Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://rocketlabcorp.com/careers/positions/spacecraft-operations-intern-summer-2027-long-beach-ca-8246867003/) · Long Beach, CA, USA · listed 2026-12-31 on Space Capital job board · Summer 2027 _(uncertain: Full description not loaded)_
+- **50** Textron: [2027 Summer Intern - Supplier Quality - Fort Worth, TX](https://www.google.com/search?q=Textron+%222027+Summer+Intern+-+Supplier+Quality+-+Fort+Worth%2C+TX%22) · Fort Worth, TX, United States · listed 2027-01-01 on intern-list.com · All engineering
+- **50** Textron: [2027 Internship - Continuous Improvement Leader](https://www.google.com/search?q=Textron+%222027+Internship+-+Continuous+Improvement+Leader%22) · Wichita, KS, United States · listed 2027-01-01 on intern-list.com · All engineering
+- **48** Textron: [Spring Co-Op - Maintenance Engineer](https://www.google.com/search?q=Textron+%22Spring+Co-Op+-+Maintenance+Engineer%22) · Wichita, KS, United States · listed 2027-01-01 on intern-list.com · All engineering
 - **47** Marvell: [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Analog-Design-Intern_2604469) · Ho Chi Minh · posted 2027-01-01 · All engineering _(uncertain: Field taken from the majors the description lists)_
-- **47** SetPoint Medical: [Systems Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293) · Valencia, Santa Clarita, CA · listed 2026-12-19 on Simplify Summer 2027 list · All engineering
-- ...and 11 more
+- **46** ASTM International: [Additive Manufacturing Materials Data Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) · West Conshohocken, PA; United States · listed 2027-01-01 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
+- **46** Textron: [2027 Summer Intern - Engineering - AVR Partnership](https://www.google.com/search?q=Textron+%222027+Summer+Intern+-+Engineering+-+AVR+Partnership%22) · Fort Worth, TX, United States · listed 2027-01-01 on intern-list.com · Summer 2027
+- ...and 8 more
 
-All 34 newly found (8 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 32 newly found (9 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -48,14 +48,11 @@ All 34 newly found (8 only in All opportunities): https://jonasagront.github.io/
 - Joby Aviation: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Peraton: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Iridium: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-iridium.icims.com/jobs/search?ss=1&searchKeyword=intern
-- ABB: dropped from about 37 postings to 3
+- ABB: dropped from about 36 postings to 3
 - ASML: dropped from about 59 postings to 1
 - Fresenius Medical Care: dropped from about 5 postings to 0
-- Johnson Controls: dropped from about 31 postings to 0
-- LabCorp: dropped from about 17 postings to 0
-- Magna: dropped from about 6 postings to 0
-- Motorola: dropped from about 24 postings to 1
-- NVIDIA: dropped from about 5 postings to 0
+- Johnson Controls: dropped from about 16 postings to 0
+- LabCorp: dropped from about 11 postings to 0
 - 69 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/
