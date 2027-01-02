@@ -6,7 +6,7 @@
   "ABB": "2026-11-20",
   "AECOM": "2026-11-20",
   "Niantic Spatial": "2026-11-20",
-  "10x Genomics": "2026-12-31",
+  "10x Genomics": "2027-01-02",
   "ALSO": "2026-11-20",
   "Atomic Semi": "2027-01-02",
   "AMCA": "2026-11-21",
@@ -198,13 +198,11 @@
   "Entegris": "2027-01-01",
   "Epia Neuro": "2027-01-01",
   "Entrust": "2027-01-02",
-  "Epirus": "2027-01-02"
+  "Epirus": "2027-01-02",
+  "Etched": "2027-01-02",
+  "Everest": "2027-01-02"
  },
  "runs": [
-  {
-   "date": "2026-12-18",
-   "boards": []
-  },
   {
    "date": "2026-12-18",
    "boards": []
@@ -1281,6 +1279,36 @@
     {
      "source": "Atomic Semi",
      "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "HTTP 404"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "boards": [
+    {
+     "source": "Etched",
+     "kind": "ashby",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "read": "full list, no title filter",
+     "openings": 129
+    },
+    {
+     "source": "Everest",
+     "kind": "workday",
+     "in_scope": 0,
+     "found": 0,
+     "misses": [],
+     "error": "Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page)"
+    },
+    {
+     "source": "10x Genomics",
+     "kind": "greenhouse",
      "in_scope": 0,
      "found": 0,
      "misses": [],

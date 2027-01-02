@@ -1,25 +1,15 @@
-# 22 new internships, 2 deadlines soon, 56 sources failing (Jan 2)
+# 6 new internships, 2 deadlines soon, 53 sources failing (Jan 2)
 
 ## New since the last digest (best fits first)
 
 - **87** MIT Lincoln Laboratory: [CAD Design Specialist CO-OP | Group 07-71 | June - November 2027](https://careers.ll.mit.edu/job/Lexington-CAD-Design-Specialist-CO-OP-Group-07-71-June-November-2027-MA-02420/1391103300/) · Lexington, MA, US · posted 2027-01-02 · Summer 2027 _(uncertain: Field taken from the majors the description lists)_
-- **75** Northrop Grumman: [2027 Process & Product Engineer Intern - Redondo Beach CA](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623) · United States-California-Manhattan Beach · posted 2027-01-01 · All engineering
-- **57** Textron: [2027 Intern - Integration Test Engineer (Marine) - New Orleans, LA](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342674&lang=en) · US-Louisiana-New Orleans · posted 2027-01-01 · All engineering
-- **56** Textron: [2027 Intern - Manufacturing Engineer (Marine) - New Orleans, LA](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342646&lang=en) · US-Louisiana-New Orleans · posted 2027-01-01 · All engineering
-- **55** Texas Instruments: [Manufacturing Technician Intern (Lehi, UT)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020931) · Lehi, UT, United States · posted 2027-01-01 · All engineering
-- **55** Texas Instruments: [Manufacturing Technician Intern (Dallas/Richardson, TX)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020934) · Dallas, TX, United States · posted 2027-01-01 · All engineering
-- **55** Texas Instruments: [Manufacturing Technician Intern (South Portland, ME)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020936) · South Portland, ME, United States · posted 2027-01-01 · All engineering
-- **54** PSC by Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://www.google.com/search?q=PSC+by+Rocket+Lab+%22Spacecraft+Operations+Intern+Summer+2027%22) · Long Beach, CA, United States · listed 2027-01-01 on intern-list.com · Summer 2027
-- **50** Textron: [2027 Summer Intern - Supplier Quality - Fort Worth, TX](https://www.google.com/search?q=Textron+%222027+Summer+Intern+-+Supplier+Quality+-+Fort+Worth%2C+TX%22) · Fort Worth, TX, United States · listed 2027-01-01 on intern-list.com · All engineering
-- **50** Textron: [2027 Internship - Continuous Improvement Leader](https://www.google.com/search?q=Textron+%222027+Internship+-+Continuous+Improvement+Leader%22) · Wichita, KS, United States · listed 2027-01-01 on intern-list.com · All engineering
 - **48** Textron: [Spring Co-Op - Maintenance Engineer](https://www.google.com/search?q=Textron+%22Spring+Co-Op+-+Maintenance+Engineer%22) · Wichita, KS, United States · listed 2027-01-01 on intern-list.com · All engineering
-- **47** Marvell: [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Analog-Design-Intern_2604469) · Ho Chi Minh · posted 2027-01-01 · All engineering _(uncertain: Field taken from the majors the description lists)_
-- **46** ASTM International: [Additive Manufacturing Materials Data Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) · West Conshohocken, PA; United States · listed 2027-01-01 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
+- **46** CLO Virtual Fashion: [R&D Intern](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) · United States · listed 2027-01-01 on Simplify Summer 2027 list · All engineering
 - **46** Textron: [2027 Summer Intern - Engineering - AVR Partnership](https://www.google.com/search?q=Textron+%222027+Summer+Intern+-+Engineering+-+AVR+Partnership%22) · Fort Worth, TX, United States · listed 2027-01-01 on intern-list.com · Summer 2027
 - **46** Textron: [2027 Internship - Avionics and Electrical Systems Engineer](https://www.google.com/search?q=Textron+%222027+Internship+-+Avionics+and+Electrical+Systems+Engineer%22) · Wichita, KS, United States · listed 2027-01-01 on intern-list.com · All engineering
-- ...and 7 more
+- **43** Hubbell: [2027 Summer Intern: Engineering - Utility Automation](https://careers.hubbell.com/job/Boonton-2027-Summer-Intern-Engineering-Utility-Automation-NJ-07005/1427575300/) · Boonton, NJ, US, 07005 · posted 2027-01-02 · All engineering
 
-All 27 newly found (5 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 8 newly found (2 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
@@ -32,7 +22,7 @@ All 27 newly found (5 only in All opportunities): https://jonasagront.github.io/
 - Dell Technologies (External): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://dell.wd1.myworkdayjobs.com/External
 - Hitachi: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://gtsgbu.wd3.myworkdayjobs.com/Careers
 - Mii: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://mii.wd5.myworkdayjobs.com/universityrecruiting
-- nVent: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://nvent.wd5.myworkdayjobs.com/nVent
+- nVent: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://nvent.wd5.myworkdayjobs.com/nVent
 - NXP Semiconductors: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://nxp.wd3.myworkdayjobs.com/careers
 - Plexus: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://plexus.wd5.myworkdayjobs.com/Plexus_Careers
 - General Dynamics Mission Systems: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-gdms.icims.com/jobs/search?ss=1&searchKeyword=intern
