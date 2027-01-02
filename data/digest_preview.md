@@ -1,4 +1,4 @@
-# 23 new internships, 2 deadlines soon, 63 sources failing (Jan 1)
+# 22 new internships, 2 deadlines soon, 62 sources failing (Jan 2)
 
 ## New since the last digest (best fits first)
 
@@ -10,27 +10,26 @@
 - **55** Texas Instruments: [Manufacturing Technician Intern (Dallas/Richardson, TX)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020934) · Dallas, TX, United States · posted 2027-01-01 · All engineering
 - **55** Texas Instruments: [Manufacturing Technician Intern (South Portland, ME)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020936) · South Portland, ME, United States · posted 2027-01-01 · All engineering
 - **54** PSC by Rocket Lab: [Spacecraft Operations Intern Summer 2027](https://www.google.com/search?q=PSC+by+Rocket+Lab+%22Spacecraft+Operations+Intern+Summer+2027%22) · Long Beach, CA, United States · listed 2027-01-01 on intern-list.com · Summer 2027
-- **52** Hexcel: [Instructional Design Intern](https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/job/USA---UT---Salt-Lake-City-Fibers/Instructional-Design-Intern_R020968) · USA - UT - Salt Lake City Fibers · posted 2026-12-31 · Summer 2027
 - **50** Textron: [2027 Summer Intern - Supplier Quality - Fort Worth, TX](https://www.google.com/search?q=Textron+%222027+Summer+Intern+-+Supplier+Quality+-+Fort+Worth%2C+TX%22) · Fort Worth, TX, United States · listed 2027-01-01 on intern-list.com · All engineering
 - **50** Textron: [2027 Internship - Continuous Improvement Leader](https://www.google.com/search?q=Textron+%222027+Internship+-+Continuous+Improvement+Leader%22) · Wichita, KS, United States · listed 2027-01-01 on intern-list.com · All engineering
 - **48** Textron: [Spring Co-Op - Maintenance Engineer](https://www.google.com/search?q=Textron+%22Spring+Co-Op+-+Maintenance+Engineer%22) · Wichita, KS, United States · listed 2027-01-01 on intern-list.com · All engineering
 - **47** Marvell: [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Analog-Design-Intern_2604469) · Ho Chi Minh · posted 2027-01-01 · All engineering _(uncertain: Field taken from the majors the description lists)_
 - **46** ASTM International: [Additive Manufacturing Materials Data Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) · West Conshohocken, PA; United States · listed 2027-01-01 on Simplify Summer 2027 list · All engineering _(uncertain: Full description not loaded)_
 - **46** Textron: [2027 Summer Intern - Engineering - AVR Partnership](https://www.google.com/search?q=Textron+%222027+Summer+Intern+-+Engineering+-+AVR+Partnership%22) · Fort Worth, TX, United States · listed 2027-01-01 on intern-list.com · Summer 2027
-- ...and 8 more
+- **46** Textron: [2027 Internship - Avionics and Electrical Systems Engineer](https://www.google.com/search?q=Textron+%222027+Internship+-+Avionics+and+Electrical+Systems+Engineer%22) · Wichita, KS, United States · listed 2027-01-01 on intern-list.com · All engineering
+- ...and 7 more
 
-All 32 newly found (9 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
+All 26 newly found (4 only in All opportunities): https://jonasagront.github.io/aero-job-finder/classic/#unread
 
 ## Program deadlines in the next 3 weeks (verified on the official pages)
 
-- 2027-01-06 (5 days): DOE Science Undergraduate Laboratory Internships (SULI), Summer 2027 — https://wdts.orau.gov/suli/Account/Login
-- 2027-01-11 (10 days): AFRL Scholars, Summer 2027 — https://afrlscholars.usra.edu/students/
+- 2027-01-06 (4 days): DOE Science Undergraduate Laboratory Internships (SULI), Summer 2027 — https://wdts.orau.gov/suli/Account/Login
+- 2027-01-11 (9 days): AFRL Scholars, Summer 2027 — https://afrlscholars.usra.edu/students/
 
 ## Collection problems
 
-- Airbus: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://ag.wd3.myworkdayjobs.com/Airbus
-- Thales: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://thales.wd3.myworkdayjobs.com/Careers
-- CAE: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://cae.wd3.myworkdayjobs.com/career
+- Thales: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://thales.wd3.myworkdayjobs.com/Careers
+- CAE: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (last worked 2027-01-01) — check by hand: https://cae.wd3.myworkdayjobs.com/career
 - Carnegie Mellon University: failed — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://cmu.wd5.myworkdayjobs.com/cmu
 - Dell Technologies (External): stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://dell.wd1.myworkdayjobs.com/External
 - Hitachi: stale — Workday is rate-limiting the scan's server right now: skipped this run (its postings from the last run stay on the page) (never worked) — check by hand: https://gtsgbu.wd3.myworkdayjobs.com/Careers
@@ -48,11 +47,9 @@ All 32 newly found (9 only in All opportunities): https://jonasagront.github.io/
 - Joby Aviation: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Peraton: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=intern
 - Iridium: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-iridium.icims.com/jobs/search?ss=1&searchKeyword=intern
-- ABB: dropped from about 36 postings to 3
-- ASML: dropped from about 59 postings to 1
+- Cirrus Aircraft: stale — <urlopen error [Errno -2] Name or service not known> (last worked 2026-12-17) — check by hand: https://careers-cirrusaircraft.icims.com/jobs/search?ss=1&searchKeyword=intern
+- ASML: dropped from about 28 postings to 1
 - Fresenius Medical Care: dropped from about 5 postings to 0
-- Johnson Controls: dropped from about 16 postings to 0
-- LabCorp: dropped from about 11 postings to 0
-- 69 sources read only partly this run (postings they didn't return are kept, not treated as closed)
+- 70 sources read only partly this run (postings they didn't return are kept, not treated as closed)
 
 Full page: https://jonasagront.github.io/aero-job-finder/classic/
